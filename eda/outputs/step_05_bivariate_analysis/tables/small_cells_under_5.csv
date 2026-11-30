@@ -1,151 +1,129 @@
 ﻿pair,row_category,column_category,count
-violacao × faixa_etaria_da_vitima,INTEGRIDADE>FÍSICA>MAUS TRATOS,13 ANOS,1
-violacao × faixa_etaria_da_vitima,INTEGRIDADE>FÍSICA>MAUS TRATOS,18 A 19 ANOS,1
-violacao × faixa_etaria_da_vitima,INTEGRIDADE>FÍSICA>OUTROS,12 ANOS,3
-violacao × faixa_etaria_da_vitima,INTEGRIDADE>FÍSICA>OUTROS,14 ANOS,4
-violacao × faixa_etaria_da_vitima,INTEGRIDADE>FÍSICA>OUTROS,16 ANOS,1
-violacao × faixa_etaria_da_vitima,INTEGRIDADE>NEGLIGÊNCIA,13 ANOS,3
-violacao × faixa_etaria_da_vitima,INTEGRIDADE>NEGLIGÊNCIA,45 A 49 ANOS,4
-violacao × faixa_etaria_da_vitima,INTEGRIDADE>PSÍQUICA>AMEAÇA OU COAÇÃO,17 ANOS,2
-violacao × faixa_etaria_da_vitima,INTEGRIDADE>PSÍQUICA>AMEAÇA OU COAÇÃO,MENOS DE 01 ANO,1
-violacao × faixa_etaria_da_vitima,INTEGRIDADE>PSÍQUICA>CONSTRANGIMENTO,17 ANOS,4
-violacao × faixa_etaria_da_vitima,INTEGRIDADE>PSÍQUICA>CONSTRANGIMENTO,45 A 49 ANOS,2
-violacao × faixa_etaria_da_vitima,INTEGRIDADE>PSÍQUICA>CONSTRANGIMENTO,MENOS DE 01 ANO,3
-violacao × faixa_etaria_da_vitima,INTEGRIDADE>PSÍQUICA>EXPOSIÇÃO,18 A 19 ANOS,2
-violacao × faixa_etaria_da_vitima,INTEGRIDADE>PSÍQUICA>EXPOSIÇÃO,45 A 49 ANOS,4
-violacao × faixa_etaria_da_vitima,LIBERDADE>DIREITOS INDIVIDUAIS>SEQUESTRO,MENOS DE 01 ANO,3
-violacao × faixa_etaria_da_vitima,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - INTERNACIONAL,12 ANOS,3
-violacao × faixa_etaria_da_vitima,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - INTERNACIONAL,14 ANOS,4
-violacao × faixa_etaria_da_vitima,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - INTERNACIONAL,17 ANOS,4
-violacao × faixa_etaria_da_vitima,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - INTERNACIONAL,20 A 24 ANOS,2
-violacao × faixa_etaria_da_vitima,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - INTERNACIONAL,35 A 39 ANOS,1
-violacao × faixa_etaria_da_vitima,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - NACIONAL,20 A 24 ANOS,2
-violacao × faixa_etaria_da_vitima,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - INTERNACIONAL,13 ANOS,3
-violacao × faixa_etaria_da_vitima,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - INTERNACIONAL,16 ANOS,3
-violacao × faixa_etaria_da_vitima,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - NACIONAL,17 ANOS,2
-violacao × faixa_etaria_da_vitima,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - NACIONAL,45 A 49 ANOS,1
-violacao × faixa_etaria_da_vitima,LIBERDADE>SEXUAL>FÍSICA>EXPLORAÇÃO SEXUAL,18 A 19 ANOS,3
-violacao × faixa_etaria_da_vitima,LIBERDADE>SEXUAL>FÍSICA>EXPLORAÇÃO SEXUAL,30 A 34 ANOS,3
-violacao × genero_da_vitima,INTEGRIDADE>FÍSICA>EXPOSIÇÃO DE RISCO À SAÚDE,INTERSEXO,1
-violacao × genero_da_vitima,INTEGRIDADE>FÍSICA>MAUS TRATOS,INTERSEXO,1
-violacao × genero_da_vitima,INTEGRIDADE>NEGLIGÊNCIA,INTERSEXO,1
-violacao × genero_da_vitima,INTEGRIDADE>PSÍQUICA>CONSTRANGIMENTO,INTERSEXO,1
-violacao × genero_da_vitima,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - NACIONAL,INTERSEXO,2
-violacao × genero_da_vitima,LIBERDADE>SEXUAL>FÍSICA>ESTUPRO,INTERSEXO,1
-violacao × genero_da_vitima,LIBERDADE>SEXUAL>FÍSICA>ESTUPRO,NÃO INFORMADO,1
-violacao × genero_da_vitima,LIBERDADE>SEXUAL>FÍSICA>EXPLORAÇÃO SEXUAL,INTERSEXO,1
-violacao × genero_da_vitima,LIBERDADE>SEXUAL>FÍSICA>EXPLORAÇÃO SEXUAL,NÃO INFORMADO,3
-violacao × raca_cor_da_vitima,INTEGRIDADE>FÍSICA>OUTROS,AMARELA,2
-violacao × raca_cor_da_vitima,INTEGRIDADE>FÍSICA>OUTROS,INDÍGENA,4
-violacao × raca_cor_da_vitima,INTEGRIDADE>PSÍQUICA>AMEAÇA OU COAÇÃO,INDÍGENA,4
-violacao × raca_cor_da_vitima,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - NACIONAL,INDÍGENA,1
-violacao × raca_cor_da_vitima,LIBERDADE>SEXUAL>FÍSICA>EXPLORAÇÃO SEXUAL,PRETA,3
-violacao × grupo_vulneravel,INTEGRIDADE>FÍSICA>EXPOSIÇÃO DE RISCO À SAÚDE,VIOLÊNCIA CONTRA PESSOA IDOSA,3
-violacao × grupo_vulneravel,INTEGRIDADE>FÍSICA>EXPOSIÇÃO DE RISCO À SAÚDE,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,3
-violacao × grupo_vulneravel,INTEGRIDADE>FÍSICA>MAUS TRATOS,VIOLAÇÃO DE DIREITOS HUMANOS,3
-violacao × grupo_vulneravel,INTEGRIDADE>FÍSICA>MAUS TRATOS,VIOLÊNCIA CONTRA PESSOA IDOSA,2
-violacao × grupo_vulneravel,INTEGRIDADE>FÍSICA>MAUS TRATOS,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,4
-violacao × grupo_vulneravel,INTEGRIDADE>FÍSICA>MAUS TRATOS,VIOLÊNCIA CONTRA POPULAÇÃO LGBTQIA+,2
-violacao × grupo_vulneravel,INTEGRIDADE>FÍSICA>OUTROS,VIOLAÇÃO DE DIREITOS HUMANOS,1
-violacao × grupo_vulneravel,INTEGRIDADE>FÍSICA>OUTROS,VIOLÊNCIA CONTRA PESSOA EM SITUAÇÃO DE RUA,1
-violacao × grupo_vulneravel,INTEGRIDADE>FÍSICA>OUTROS,VIOLÊNCIA CONTRA PESSOA IDOSA,1
-violacao × grupo_vulneravel,INTEGRIDADE>NEGLIGÊNCIA,VIOLÊNCIA CONTRA PESSOA EM SITUAÇÃO DE RUA,1
-violacao × grupo_vulneravel,INTEGRIDADE>NEGLIGÊNCIA,VIOLÊNCIA CONTRA PESSOA IDOSA,2
-violacao × grupo_vulneravel,INTEGRIDADE>PSÍQUICA>AMEAÇA OU COAÇÃO,VIOLÊNCIA CONTRA PESSOA EM SITUAÇÃO DE RUA,1
-violacao × grupo_vulneravel,INTEGRIDADE>PSÍQUICA>AMEAÇA OU COAÇÃO,VIOLÊNCIA CONTRA PESSOA IDOSA,3
-violacao × grupo_vulneravel,INTEGRIDADE>PSÍQUICA>AMEAÇA OU COAÇÃO,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,3
-violacao × grupo_vulneravel,INTEGRIDADE>PSÍQUICA>CONSTRANGIMENTO,VIOLAÇÃO DE DIREITOS HUMANOS,3
-violacao × grupo_vulneravel,INTEGRIDADE>PSÍQUICA>CONSTRANGIMENTO,VIOLÊNCIA CONTRA PESSOA IDOSA,2
-violacao × grupo_vulneravel,INTEGRIDADE>PSÍQUICA>CONSTRANGIMENTO,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,4
-violacao × grupo_vulneravel,INTEGRIDADE>PSÍQUICA>EXPOSIÇÃO,VIOLAÇÃO DE DIREITOS HUMANOS,4
-violacao × grupo_vulneravel,INTEGRIDADE>PSÍQUICA>EXPOSIÇÃO,VIOLÊNCIA CONTRA PESSOA IDOSA,3
-violacao × grupo_vulneravel,INTEGRIDADE>PSÍQUICA>EXPOSIÇÃO,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,2
-violacao × grupo_vulneravel,INTEGRIDADE>PSÍQUICA>TORTURA PSÍQUICA,VIOLAÇÃO DE DIREITOS HUMANOS,2
-violacao × grupo_vulneravel,INTEGRIDADE>PSÍQUICA>TORTURA PSÍQUICA,VIOLÊNCIA CONTRA PESSOA IDOSA,3
-violacao × grupo_vulneravel,INTEGRIDADE>PSÍQUICA>TORTURA PSÍQUICA,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,3
-violacao × grupo_vulneravel,LIBERDADE>DIREITOS INDIVIDUAIS>SEQUESTRO,VIOLAÇÃO DE DIREITOS HUMANOS,2
-violacao × grupo_vulneravel,LIBERDADE>DIREITOS INDIVIDUAIS>SEQUESTRO,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,2
-violacao × grupo_vulneravel,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - INTERNACIONAL,VIOLÊNCIA CONTRA PESSOA COM DEFICIÊNCIA,2
-violacao × grupo_vulneravel,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - INTERNACIONAL,VIOLÊNCIA CONTRA POPULAÇÃO LGBTQIA+,4
-violacao × grupo_vulneravel,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - INTERNACIONAL,VIOLÊNCIA CONTRA PESSOA EM SITUAÇÃO DE RUA,1
-violacao × grupo_vulneravel,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - INTERNACIONAL,VIOLÊNCIA CONTRA PESSOA IDOSA,3
-violacao × grupo_vulneravel,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - NACIONAL,VIOLAÇÃO DE DIREITOS HUMANOS,3
-violacao × grupo_vulneravel,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - NACIONAL,VIOLÊNCIA CONTRA PESSOA EM SITUAÇÃO DE RUA,3
-violacao × grupo_vulneravel,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - NACIONAL,VIOLÊNCIA CONTRA PESSOA IDOSA,1
-violacao × grupo_vulneravel,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - NACIONAL,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,3
-violacao × grupo_vulneravel,LIBERDADE>SEXUAL>FÍSICA>EXPLORAÇÃO SEXUAL,VIOLAÇÃO DE DIREITOS HUMANOS,2
-violacao × grupo_vulneravel,LIBERDADE>SEXUAL>FÍSICA>EXPLORAÇÃO SEXUAL,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,1
-violacao × relacao_vitima_suspeito,INTEGRIDADE>FÍSICA>EXPOSIÇÃO DE RISCO À SAÚDE,AVÔ(Ó),4
-violacao × relacao_vitima_suspeito,INTEGRIDADE>FÍSICA>MAUS TRATOS,AMIGO(A),2
-violacao × relacao_vitima_suspeito,INTEGRIDADE>FÍSICA>MAUS TRATOS,LÍDER RELIGIOSO(A),1
-violacao × relacao_vitima_suspeito,INTEGRIDADE>FÍSICA>MAUS TRATOS,VIZINHO(A),3
-violacao × relacao_vitima_suspeito,INTEGRIDADE>FÍSICA>OUTROS,AMIGO(A),2
-violacao × relacao_vitima_suspeito,INTEGRIDADE>FÍSICA>OUTROS,NÃO SE APLICA,4
-violacao × relacao_vitima_suspeito,INTEGRIDADE>FÍSICA>OUTROS,VIZINHO(A),3
-violacao × relacao_vitima_suspeito,INTEGRIDADE>PSÍQUICA>AMEAÇA OU COAÇÃO,AVÔ(Ó),2
-violacao × relacao_vitima_suspeito,INTEGRIDADE>PSÍQUICA>AMEAÇA OU COAÇÃO,LÍDER RELIGIOSO(A),1
-violacao × relacao_vitima_suspeito,INTEGRIDADE>PSÍQUICA>AMEAÇA OU COAÇÃO,NÃO SABE INFORMAR,3
-violacao × relacao_vitima_suspeito,INTEGRIDADE>PSÍQUICA>AMEAÇA OU COAÇÃO,OUTROS FAMILIARES,3
-violacao × relacao_vitima_suspeito,INTEGRIDADE>PSÍQUICA>AMEAÇA OU COAÇÃO,PAI,1
-violacao × relacao_vitima_suspeito,INTEGRIDADE>PSÍQUICA>CONSTRANGIMENTO,AMIGO(A),2
-violacao × relacao_vitima_suspeito,INTEGRIDADE>PSÍQUICA>CONSTRANGIMENTO,PAI,4
-violacao × relacao_vitima_suspeito,INTEGRIDADE>PSÍQUICA>EXPOSIÇÃO,AMIGO(A),4
-violacao × relacao_vitima_suspeito,INTEGRIDADE>PSÍQUICA>EXPOSIÇÃO,OUTROS FAMILIARES,3
-violacao × relacao_vitima_suspeito,LIBERDADE>DIREITOS INDIVIDUAIS>SEQUESTRO,EMPREGADOR/PATRÃO (HIERARQUICAMENTE SUPERIOR),2
-violacao × relacao_vitima_suspeito,LIBERDADE>DIREITOS INDIVIDUAIS>SEQUESTRO,IRMÃO(Ã),4
-violacao × relacao_vitima_suspeito,LIBERDADE>DIREITOS INDIVIDUAIS>SEQUESTRO,VIZINHO(A),1
-violacao × relacao_vitima_suspeito,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - INTERNACIONAL,AMIGO(A),2
-violacao × relacao_vitima_suspeito,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - INTERNACIONAL,AVÔ(Ó),3
-violacao × relacao_vitima_suspeito,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - INTERNACIONAL,EMPREGADOR/PATRÃO (HIERARQUICAMENTE SUPERIOR),1
-violacao × relacao_vitima_suspeito,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - INTERNACIONAL,IRMÃO(Ã),4
-violacao × relacao_vitima_suspeito,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - INTERNACIONAL,MÃE,4
-violacao × relacao_vitima_suspeito,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - INTERNACIONAL,PAI,2
-violacao × relacao_vitima_suspeito,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - NACIONAL,EMPREGADOR/PATRÃO (HIERARQUICAMENTE SUPERIOR),1
-violacao × relacao_vitima_suspeito,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - NACIONAL,OUTROS FAMILIARES,4
-violacao × relacao_vitima_suspeito,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - INTERNACIONAL,PAI,4
-violacao × relacao_vitima_suspeito,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - INTERNACIONAL,VIZINHO(A),3
-violacao × relacao_vitima_suspeito,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - NACIONAL,CUNHADO(A),1
-violacao × relacao_vitima_suspeito,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - NACIONAL,IRMÃO(Ã),2
-violacao × relacao_vitima_suspeito,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - NACIONAL,VIZINHO(A),2
-violacao × relacao_vitima_suspeito,LIBERDADE>SEXUAL>FÍSICA>EXPLORAÇÃO SEXUAL,PAI,4
-violacao × denuncia_emergencial,INTEGRIDADE>FÍSICA>MAUS TRATOS,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,4
-violacao × denuncia_emergencial,INTEGRIDADE>FÍSICA>OUTROS,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,2
-violacao × denuncia_emergencial,INTEGRIDADE>NEGLIGÊNCIA,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,3
-violacao × denuncia_emergencial,INTEGRIDADE>PSÍQUICA>AMEAÇA OU COAÇÃO,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,3
-violacao × denuncia_emergencial,INTEGRIDADE>PSÍQUICA>CONSTRANGIMENTO,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,2
-violacao × denuncia_emergencial,INTEGRIDADE>PSÍQUICA>EXPOSIÇÃO,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,4
-violacao × denuncia_emergencial,INTEGRIDADE>PSÍQUICA>TORTURA PSÍQUICA,VÍTIMA EM SANGRAMENTO,1
-violacao × denuncia_emergencial,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - INTERNACIONAL,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,1
-violacao × denuncia_emergencial,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - NACIONAL,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,1
-violacao × denuncia_emergencial,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - NACIONAL,VÍTIMA EM SANGRAMENTO,1
-violacao × denuncia_emergencial,LIBERDADE>SEXUAL>FÍSICA>EXPLORAÇÃO SEXUAL,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,4
-violacao × denuncia_emergencial,OTHER,VÍTIMA EM SANGRAMENTO,3
-violacao × uf,INTEGRIDADE>FÍSICA>MAUS TRATOS,DF,4
-violacao × uf,INTEGRIDADE>FÍSICA>MAUS TRATOS,MS,1
-violacao × uf,INTEGRIDADE>FÍSICA>OUTROS,AM,1
-violacao × uf,INTEGRIDADE>FÍSICA>OUTROS,BA,1
-violacao × uf,INTEGRIDADE>FÍSICA>OUTROS,GO,1
-violacao × uf,INTEGRIDADE>FÍSICA>OUTROS,MS,4
-violacao × uf,INTEGRIDADE>FÍSICA>OUTROS,PE,3
-violacao × uf,INTEGRIDADE>FÍSICA>OUTROS,PR,3
-violacao × uf,INTEGRIDADE>NEGLIGÊNCIA,DF,4
-violacao × uf,INTEGRIDADE>PSÍQUICA>AMEAÇA OU COAÇÃO,CE,4
-violacao × uf,INTEGRIDADE>PSÍQUICA>AMEAÇA OU COAÇÃO,PE,4
-violacao × uf,INTEGRIDADE>PSÍQUICA>CONSTRANGIMENTO,MS,4
-violacao × uf,INTEGRIDADE>PSÍQUICA>CONSTRANGIMENTO,RN,2
-violacao × uf,INTEGRIDADE>PSÍQUICA>EXPOSIÇÃO,DF,4
-violacao × uf,INTEGRIDADE>PSÍQUICA>EXPOSIÇÃO,RN,3
-violacao × uf,LIBERDADE>DIREITOS INDIVIDUAIS>SEQUESTRO,AM,2
-violacao × uf,LIBERDADE>DIREITOS INDIVIDUAIS>SEQUESTRO,DF,1
-violacao × uf,LIBERDADE>DIREITOS INDIVIDUAIS>SEQUESTRO,GO,3
-violacao × uf,LIBERDADE>DIREITOS INDIVIDUAIS>SEQUESTRO,MS,4
-violacao × uf,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - INTERNACIONAL,DF,2
-violacao × uf,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - INTERNACIONAL,PR,1
-violacao × uf,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE CRIANÇAS - NACIONAL,MS,3
-violacao × uf,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - INTERNACIONAL,AM,4
-violacao × uf,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - INTERNACIONAL,MS,3
-violacao × uf,LIBERDADE>DIREITOS INDIVIDUAIS>TRÁFICO DE PESSOAS - INTERNACIONAL,RN,2
-violacao × uf,LIBERDADE>SEXUAL>FÍSICA>EXPLORAÇÃO SEXUAL,DF,1
+violacao_especie × faixa_etaria_da_vitima,AMEAÇA OU COAÇÃO,17 ANOS,2
+violacao_especie × faixa_etaria_da_vitima,AMEAÇA OU COAÇÃO,MENOS DE 01 ANO,1
+violacao_especie × faixa_etaria_da_vitima,CONDIÇÃO ANÁLOGA À DE ESCRAVO,12 ANOS,3
+violacao_especie × faixa_etaria_da_vitima,CONDIÇÃO ANÁLOGA À DE ESCRAVO,13 ANOS,4
+violacao_especie × faixa_etaria_da_vitima,CONSTRANGIMENTO,17 ANOS,4
+violacao_especie × faixa_etaria_da_vitima,CONSTRANGIMENTO,45 A 49 ANOS,2
+violacao_especie × faixa_etaria_da_vitima,CONSTRANGIMENTO,MENOS DE 01 ANO,3
+violacao_especie × faixa_etaria_da_vitima,EXPOSIÇÃO,18 A 19 ANOS,2
+violacao_especie × faixa_etaria_da_vitima,EXPOSIÇÃO,45 A 49 ANOS,4
+violacao_especie × faixa_etaria_da_vitima,FÍSICA,45 A 49 ANOS,1
+violacao_especie × faixa_etaria_da_vitima,MAUS TRATOS,13 ANOS,1
+violacao_especie × faixa_etaria_da_vitima,MAUS TRATOS,18 A 19 ANOS,1
+violacao_especie × faixa_etaria_da_vitima,NEGLIGÊNCIA,13 ANOS,3
+violacao_especie × faixa_etaria_da_vitima,NEGLIGÊNCIA,45 A 49 ANOS,4
+violacao_especie × faixa_etaria_da_vitima,OUTROS,12 ANOS,3
+violacao_especie × faixa_etaria_da_vitima,OUTROS,14 ANOS,4
+violacao_especie × faixa_etaria_da_vitima,OUTROS,16 ANOS,1
+violacao_especie × faixa_etaria_da_vitima,SEQUESTRO,MENOS DE 01 ANO,3
+violacao_especie × faixa_etaria_da_vitima,TRÁFICO DE CRIANÇAS,20 A 24 ANOS,4
+violacao_especie × faixa_etaria_da_vitima,TRÁFICO DE MULHERES,15 ANOS,4
+violacao_especie × faixa_etaria_da_vitima,TRÁFICO DE MULHERES,45 A 49 ANOS,1
+violacao_especie × genero_da_vitima,CONSTRANGIMENTO,INTERSEXO,1
+violacao_especie × genero_da_vitima,EXPOSIÇÃO DE RISCO À SAÚDE,INTERSEXO,1
+violacao_especie × genero_da_vitima,FÍSICA,INTERSEXO,3
+violacao_especie × genero_da_vitima,MAUS TRATOS,INTERSEXO,1
+violacao_especie × genero_da_vitima,NEGLIGÊNCIA,INTERSEXO,1
+violacao_especie × genero_da_vitima,OTHER,INTERSEXO,4
+violacao_especie × genero_da_vitima,TRÁFICO DE MULHERES,NÃO SE APLICA,4
+violacao_especie × raca_cor_da_vitima,AMEAÇA OU COAÇÃO,INDÍGENA,4
+violacao_especie × raca_cor_da_vitima,OUTROS,AMARELA,2
+violacao_especie × raca_cor_da_vitima,OUTROS,INDÍGENA,4
+violacao_especie × grupo_vulneravel,AMEAÇA OU COAÇÃO,VIOLÊNCIA CONTRA PESSOA EM SITUAÇÃO DE RUA,1
+violacao_especie × grupo_vulneravel,AMEAÇA OU COAÇÃO,VIOLÊNCIA CONTRA PESSOA IDOSA,3
+violacao_especie × grupo_vulneravel,AMEAÇA OU COAÇÃO,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,3
+violacao_especie × grupo_vulneravel,CONDIÇÃO ANÁLOGA À DE ESCRAVO,VIOLÊNCIA CONTRA PESSOA IDOSA,4
+violacao_especie × grupo_vulneravel,CONSTRANGIMENTO,VIOLAÇÃO DE DIREITOS HUMANOS,3
+violacao_especie × grupo_vulneravel,CONSTRANGIMENTO,VIOLÊNCIA CONTRA PESSOA IDOSA,2
+violacao_especie × grupo_vulneravel,CONSTRANGIMENTO,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,4
+violacao_especie × grupo_vulneravel,EXPOSIÇÃO,VIOLAÇÃO DE DIREITOS HUMANOS,4
+violacao_especie × grupo_vulneravel,EXPOSIÇÃO,VIOLÊNCIA CONTRA PESSOA IDOSA,3
+violacao_especie × grupo_vulneravel,EXPOSIÇÃO,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,2
+violacao_especie × grupo_vulneravel,EXPOSIÇÃO DE RISCO À SAÚDE,VIOLÊNCIA CONTRA PESSOA IDOSA,3
+violacao_especie × grupo_vulneravel,EXPOSIÇÃO DE RISCO À SAÚDE,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,3
+violacao_especie × grupo_vulneravel,FÍSICA,VIOLAÇÃO DE DIREITOS HUMANOS,2
+violacao_especie × grupo_vulneravel,FÍSICA,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,1
+violacao_especie × grupo_vulneravel,MAUS TRATOS,VIOLAÇÃO DE DIREITOS HUMANOS,3
+violacao_especie × grupo_vulneravel,MAUS TRATOS,VIOLÊNCIA CONTRA PESSOA IDOSA,2
+violacao_especie × grupo_vulneravel,MAUS TRATOS,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,4
+violacao_especie × grupo_vulneravel,MAUS TRATOS,VIOLÊNCIA CONTRA POPULAÇÃO LGBTQIA+,2
+violacao_especie × grupo_vulneravel,NEGLIGÊNCIA,VIOLÊNCIA CONTRA PESSOA EM SITUAÇÃO DE RUA,1
+violacao_especie × grupo_vulneravel,NEGLIGÊNCIA,VIOLÊNCIA CONTRA PESSOA IDOSA,2
+violacao_especie × grupo_vulneravel,OUTROS,VIOLAÇÃO DE DIREITOS HUMANOS,1
+violacao_especie × grupo_vulneravel,OUTROS,VIOLÊNCIA CONTRA PESSOA EM SITUAÇÃO DE RUA,1
+violacao_especie × grupo_vulneravel,OUTROS,VIOLÊNCIA CONTRA PESSOA IDOSA,1
+violacao_especie × grupo_vulneravel,SEQUESTRO,VIOLAÇÃO DE DIREITOS HUMANOS,2
+violacao_especie × grupo_vulneravel,SEQUESTRO,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,2
+violacao_especie × grupo_vulneravel,TORTURA PSÍQUICA,VIOLAÇÃO DE DIREITOS HUMANOS,2
+violacao_especie × grupo_vulneravel,TORTURA PSÍQUICA,VIOLÊNCIA CONTRA PESSOA IDOSA,3
+violacao_especie × grupo_vulneravel,TORTURA PSÍQUICA,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,3
+violacao_especie × grupo_vulneravel,TRÁFICO DE MULHERES,VIOLÊNCIA CONTRA PESSOA IDOSA,3
+violacao_especie × grupo_vulneravel,TRÁFICO DE MULHERES,VIOLÊNCIA CONTRA POPULAÇÃO LGBTQIA+,3
+violacao_especie × grupo_vulneravel,TRÁFICO DE PESSOAS,VIOLÊNCIA CONTRA PESSOA EM SITUAÇÃO DE RUA,4
+violacao_especie × grupo_vulneravel,TRÁFICO DE PESSOAS,VIOLÊNCIA CONTRA PESSOA IDOSA,4
+violacao_especie × relacao_vitima_suspeito,AMEAÇA OU COAÇÃO,AVÔ(Ó),2
+violacao_especie × relacao_vitima_suspeito,AMEAÇA OU COAÇÃO,LÍDER RELIGIOSO(A),1
+violacao_especie × relacao_vitima_suspeito,AMEAÇA OU COAÇÃO,NÃO INFORMADO,3
+violacao_especie × relacao_vitima_suspeito,AMEAÇA OU COAÇÃO,OUTROS FAMILIARES,3
+violacao_especie × relacao_vitima_suspeito,AMEAÇA OU COAÇÃO,PAI,1
+violacao_especie × relacao_vitima_suspeito,CONSTRANGIMENTO,AMIGO(A),2
+violacao_especie × relacao_vitima_suspeito,CONSTRANGIMENTO,PAI,4
+violacao_especie × relacao_vitima_suspeito,EXPOSIÇÃO,AMIGO(A),4
+violacao_especie × relacao_vitima_suspeito,EXPOSIÇÃO,OUTROS FAMILIARES,3
+violacao_especie × relacao_vitima_suspeito,EXPOSIÇÃO DE RISCO À SAÚDE,AVÔ(Ó),4
+violacao_especie × relacao_vitima_suspeito,MAUS TRATOS,AMIGO(A),2
+violacao_especie × relacao_vitima_suspeito,MAUS TRATOS,LÍDER RELIGIOSO(A),1
+violacao_especie × relacao_vitima_suspeito,MAUS TRATOS,VIZINHO(A),3
+violacao_especie × relacao_vitima_suspeito,OUTROS,AMIGO(A),2
+violacao_especie × relacao_vitima_suspeito,OUTROS,NÃO SE APLICA,4
+violacao_especie × relacao_vitima_suspeito,OUTROS,VIZINHO(A),3
+violacao_especie × relacao_vitima_suspeito,SEQUESTRO,EMPREGADOR/PATRÃO (HIERARQUICAMENTE SUPERIOR),2
+violacao_especie × relacao_vitima_suspeito,SEQUESTRO,IRMÃO(Ã),4
+violacao_especie × relacao_vitima_suspeito,SEQUESTRO,VIZINHO(A),1
+violacao_especie × relacao_vitima_suspeito,TRÁFICO DE CRIANÇAS,AMIGO(A),2
+violacao_especie × relacao_vitima_suspeito,TRÁFICO DE CRIANÇAS,EMPREGADOR/PATRÃO (HIERARQUICAMENTE SUPERIOR),2
+violacao_especie × relacao_vitima_suspeito,TRÁFICO DE CRIANÇAS,OUTROS FAMILIARES,4
+violacao_especie × relacao_vitima_suspeito,TRÁFICO DE MULHERES,OUTROS FAMILIARES,3
+violacao_especie × relacao_vitima_suspeito,TRÁFICO DE PESSOAS,CUNHADO(A),1
+violacao_especie × denuncia_emergencial,AMEAÇA OU COAÇÃO,SITUAÇÃO FLAGRANTE,3
+violacao_especie × denuncia_emergencial,CONDIÇÃO ANÁLOGA À DE ESCRAVO,SITUAÇÃO FLAGRANTE,2
+violacao_especie × denuncia_emergencial,CONSTRANGIMENTO,SITUAÇÃO FLAGRANTE,2
+violacao_especie × denuncia_emergencial,EXPOSIÇÃO,SITUAÇÃO FLAGRANTE,4
+violacao_especie × denuncia_emergencial,MAUS TRATOS,SITUAÇÃO FLAGRANTE,4
+violacao_especie × denuncia_emergencial,NEGLIGÊNCIA,SITUAÇÃO FLAGRANTE,3
+violacao_especie × denuncia_emergencial,OTHER,VÍTIMA EM SANGRAMENTO,3
+violacao_especie × denuncia_emergencial,OUTROS,SITUAÇÃO FLAGRANTE,2
+violacao_especie × denuncia_emergencial,TORTURA PSÍQUICA,VÍTIMA EM SANGRAMENTO,1
+violacao_especie × denuncia_emergencial,TRÁFICO DE CRIANÇAS,SITUAÇÃO FLAGRANTE,2
+violacao_especie × denuncia_emergencial,TRÁFICO DE PESSOAS,VÍTIMA EM SANGRAMENTO,1
+violacao_especie × uf,AMEAÇA OU COAÇÃO,CE,4
+violacao_especie × uf,AMEAÇA OU COAÇÃO,PE,4
+violacao_especie × uf,CONDIÇÃO ANÁLOGA À DE ESCRAVO,BA,4
+violacao_especie × uf,CONDIÇÃO ANÁLOGA À DE ESCRAVO,RJ,3
+violacao_especie × uf,CONDIÇÃO ANÁLOGA À DE ESCRAVO,RN,4
+violacao_especie × uf,CONDIÇÃO ANÁLOGA À DE ESCRAVO,RS,3
+violacao_especie × uf,CONSTRANGIMENTO,MS,4
+violacao_especie × uf,CONSTRANGIMENTO,RN,2
+violacao_especie × uf,EXPOSIÇÃO,DF,4
+violacao_especie × uf,EXPOSIÇÃO,RN,3
+violacao_especie × uf,FÍSICA,DF,2
+violacao_especie × uf,MAUS TRATOS,DF,4
+violacao_especie × uf,MAUS TRATOS,MS,1
+violacao_especie × uf,NEGLIGÊNCIA,DF,4
+violacao_especie × uf,OUTROS,AM,1
+violacao_especie × uf,OUTROS,BA,1
+violacao_especie × uf,OUTROS,GO,1
+violacao_especie × uf,OUTROS,MS,4
+violacao_especie × uf,OUTROS,PE,3
+violacao_especie × uf,OUTROS,PR,3
+violacao_especie × uf,SEQUESTRO,AM,2
+violacao_especie × uf,SEQUESTRO,DF,1
+violacao_especie × uf,SEQUESTRO,GO,3
+violacao_especie × uf,SEQUESTRO,MS,4
+violacao_especie × uf,TRÁFICO DE CRIANÇAS,MS,3
+violacao_especie × uf,TRÁFICO DE MULHERES,GO,1
+violacao_especie × uf,TRÁFICO DE MULHERES,MS,4
 grupo_vulneravel × faixa_etaria_da_vitima,VIOLAÇÃO DE DIREITOS HUMANOS,18 A 19 ANOS,2
 grupo_vulneravel × faixa_etaria_da_vitima,"VIOLÊNCIA CONTRA CIDADÃO, FAMÍLIA OU COMUNIDADE",CRIANÇA/ADOLESCENTE IDADE NÃO INFORMADA,3
 grupo_vulneravel × faixa_etaria_da_vitima,VIOLÊNCIA CONTRA PESSOA COM DEFICIÊNCIA,12 ANOS,1
@@ -154,18 +132,16 @@ grupo_vulneravel × faixa_etaria_da_vitima,VIOLÊNCIA CONTRA PESSOA EM SITUAÇÃ
 grupo_vulneravel × faixa_etaria_da_vitima,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,18 A 19 ANOS,3
 grupo_vulneravel × faixa_etaria_da_vitima,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,35 A 39 ANOS,4
 grupo_vulneravel × faixa_etaria_da_vitima,VIOLÊNCIA CONTRA POPULAÇÃO LGBTQIA+,30 A 34 ANOS,3
-relacao_vitima_suspeito × genero_da_vitima,OUTROS,INTERSEXO,1
-relacao_vitima_suspeito × faixa_etaria_da_vitima,AMIGO(A),16 ANOS,2
-relacao_vitima_suspeito × faixa_etaria_da_vitima,AMIGO(A),18 A 19 ANOS,2
-relacao_vitima_suspeito × faixa_etaria_da_vitima,AMIGO(A),30 A 34 ANOS,2
-relacao_vitima_suspeito × faixa_etaria_da_vitima,DESCONHECIDO(A),45 A 49 ANOS,2
-relacao_vitima_suspeito × faixa_etaria_da_vitima,NÃO SABE INFORMAR,18 A 19 ANOS,2
-relacao_vitima_suspeito × faixa_etaria_da_vitima,NÃO SABE INFORMAR,45 A 49 ANOS,3
-relacao_vitima_suspeito × faixa_etaria_da_vitima,NÃO SE APLICA,20 A 24 ANOS,4
-relacao_vitima_suspeito × faixa_etaria_da_vitima,OTHER,14 ANOS,2
-relacao_vitima_suspeito × faixa_etaria_da_vitima,OTHER,16 ANOS,1
-relacao_vitima_suspeito × faixa_etaria_da_vitima,PAI,MENOS DE 01 ANO,1
-relacao_vitima_suspeito × faixa_etaria_da_vitima,VIZINHO(A),35 A 39 ANOS,1
+relacao_vitima_suspeito_agrupada × genero_da_vitima,OUTROS,INTERSEXO,1
+relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,AMIGO/CONHECIDO,16 ANOS,2
+relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,AMIGO/CONHECIDO,18 A 19 ANOS,2
+relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,AMIGO/CONHECIDO,30 A 34 ANOS,2
+relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,AMIGO/CONHECIDO,MENOS DE 01 ANO,4
+relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,PARCEIRO ÍNTIMO,16 ANOS,1
+relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,PARCEIRO ÍNTIMO,30 A 34 ANOS,3
+relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,PARCEIRO ÍNTIMO,CRIANÇA/ADOLESCENTE IDADE NÃO INFORMADA,1
+relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,RELAÇÃO PROFISSIONAL,14 ANOS,2
+relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,RELAÇÃO PROFISSIONAL,MENOS DE 01 ANO,4
 genero_da_vitima × genero_do_suspeito,NÃO SE APLICA,NÃO INFORMADO,1
 faixa_etaria_da_vitima × faixa_etaria_do_suspeito,12 ANOS,20 A 24 ANOS,4
 faixa_etaria_da_vitima × faixa_etaria_do_suspeito,14 ANOS,20 A 24 ANOS,2
@@ -180,8 +156,8 @@ faixa_etaria_da_vitima × faixa_etaria_do_suspeito,30 A 34 ANOS,50 A 54 ANOS,3
 faixa_etaria_da_vitima × faixa_etaria_do_suspeito,45 A 49 ANOS,35 A 39 ANOS,1
 faixa_etaria_da_vitima × faixa_etaria_do_suspeito,CRIANÇA/ADOLESCENTE IDADE NÃO INFORMADA,75 A 79 ANOS,4
 faixa_etaria_da_vitima × faixa_etaria_do_suspeito,MENOS DE 01 ANO,60 A 64 ANOS,4
-denuncia_emergencial × cenario_da_violacao,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,CASA DA VÍTIMA,1
-denuncia_emergencial × cenario_da_violacao,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,NÃO SABE INFORMAR,2
-denuncia_emergencial × cenario_da_violacao,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,ÓRGÃOS PÚBLICOS,3
+denuncia_emergencial × cenario_da_violacao,SITUAÇÃO FLAGRANTE,CASA DA VÍTIMA,1
+denuncia_emergencial × cenario_da_violacao,SITUAÇÃO FLAGRANTE,NÃO INFORMADO,2
+denuncia_emergencial × cenario_da_violacao,SITUAÇÃO FLAGRANTE,ÓRGÃOS PÚBLICOS,3
 denuncia_emergencial × frequencia,RISCO IMINENTE DE MORTE DA VÍTIMA,SEMANALMENTE,3
-canal_de_atendimento × denuncia_emergencial,WEBCHAT,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,4
+canal_de_atendimento × denuncia_emergencial,WEBCHAT,SITUAÇÃO FLAGRANTE,4

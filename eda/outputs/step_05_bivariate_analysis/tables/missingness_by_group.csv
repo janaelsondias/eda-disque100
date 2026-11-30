@@ -11,9 +11,9 @@ genero_da_vitima,uf,AC,93,81,87.1
 genero_da_vitima,uf,AL,10,0,0.0
 genero_da_vitima,uf,AM,210,10,4.76
 genero_da_vitima,uf,AP,14,14,100.0
+genero_da_vitima,uf,ATENDIMENTO INTERROMPIDO,18,0,0.0
 genero_da_vitima,uf,BA,287,72,25.09
 genero_da_vitima,uf,CE,325,8,2.46
-genero_da_vitima,uf,DENUNCIANTE NÃO SOUBE INFORMAR,773,88,11.38
 genero_da_vitima,uf,DF,177,14,7.91
 genero_da_vitima,uf,ES,138,17,12.32
 genero_da_vitima,uf,GO,200,21,10.5
@@ -21,6 +21,7 @@ genero_da_vitima,uf,MA,56,0,0.0
 genero_da_vitima,uf,MG,975,322,33.03
 genero_da_vitima,uf,MS,191,7,3.66
 genero_da_vitima,uf,MT,39,34,87.18
+genero_da_vitima,uf,NÃO INFORMADO,773,88,11.38
 genero_da_vitima,uf,PA,74,45,60.81
 genero_da_vitima,uf,PB,41,11,26.83
 genero_da_vitima,uf,PE,231,20,8.66
@@ -46,7 +47,7 @@ genero_da_vitima,grupo_vulneravel,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁV
 genero_da_vitima,grupo_vulneravel,VIOLÊNCIA CONTRA POPULAÇÃO LGBTQIA+,193,12,6.22
 genero_da_vitima,denuncia_emergencial,NÃO,7646,1396,18.26
 genero_da_vitima,denuncia_emergencial,RISCO IMINENTE DE MORTE DA VÍTIMA,634,52,8.2
-genero_da_vitima,denuncia_emergencial,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,115,40,34.78
+genero_da_vitima,denuncia_emergencial,SITUAÇÃO FLAGRANTE,115,40,34.78
 genero_da_vitima,denuncia_emergencial,VÍTIMA EM SANGRAMENTO,5,0,0.0
 faixa_etaria_da_vitima,canal_de_atendimento,CARTA,1,1,100.0
 faixa_etaria_da_vitima,canal_de_atendimento,E-MAIL,641,7,1.09
@@ -60,9 +61,9 @@ faixa_etaria_da_vitima,uf,AC,93,0,0.0
 faixa_etaria_da_vitima,uf,AL,10,0,0.0
 faixa_etaria_da_vitima,uf,AM,210,0,0.0
 faixa_etaria_da_vitima,uf,AP,14,0,0.0
+faixa_etaria_da_vitima,uf,ATENDIMENTO INTERROMPIDO,18,0,0.0
 faixa_etaria_da_vitima,uf,BA,287,0,0.0
 faixa_etaria_da_vitima,uf,CE,325,8,2.46
-faixa_etaria_da_vitima,uf,DENUNCIANTE NÃO SOUBE INFORMAR,773,0,0.0
 faixa_etaria_da_vitima,uf,DF,177,0,0.0
 faixa_etaria_da_vitima,uf,ES,138,0,0.0
 faixa_etaria_da_vitima,uf,GO,200,19,9.5
@@ -70,6 +71,7 @@ faixa_etaria_da_vitima,uf,MA,56,0,0.0
 faixa_etaria_da_vitima,uf,MG,975,80,8.21
 faixa_etaria_da_vitima,uf,MS,191,7,3.66
 faixa_etaria_da_vitima,uf,MT,39,0,0.0
+faixa_etaria_da_vitima,uf,NÃO INFORMADO,773,0,0.0
 faixa_etaria_da_vitima,uf,PA,74,5,6.76
 faixa_etaria_da_vitima,uf,PB,41,4,9.76
 faixa_etaria_da_vitima,uf,PE,231,8,3.46
@@ -95,7 +97,7 @@ faixa_etaria_da_vitima,grupo_vulneravel,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VUL
 faixa_etaria_da_vitima,grupo_vulneravel,VIOLÊNCIA CONTRA POPULAÇÃO LGBTQIA+,193,3,1.55
 faixa_etaria_da_vitima,denuncia_emergencial,NÃO,7646,331,4.33
 faixa_etaria_da_vitima,denuncia_emergencial,RISCO IMINENTE DE MORTE DA VÍTIMA,634,39,6.15
-faixa_etaria_da_vitima,denuncia_emergencial,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,115,34,29.57
+faixa_etaria_da_vitima,denuncia_emergencial,SITUAÇÃO FLAGRANTE,115,34,29.57
 faixa_etaria_da_vitima,denuncia_emergencial,VÍTIMA EM SANGRAMENTO,5,0,0.0
 raca_cor_da_vitima,canal_de_atendimento,CARTA,1,1,100.0
 raca_cor_da_vitima,canal_de_atendimento,E-MAIL,641,41,6.4
@@ -109,9 +111,9 @@ raca_cor_da_vitima,uf,AC,93,0,0.0
 raca_cor_da_vitima,uf,AL,10,0,0.0
 raca_cor_da_vitima,uf,AM,210,3,1.43
 raca_cor_da_vitima,uf,AP,14,0,0.0
+raca_cor_da_vitima,uf,ATENDIMENTO INTERROMPIDO,18,0,0.0
 raca_cor_da_vitima,uf,BA,287,14,4.88
 raca_cor_da_vitima,uf,CE,325,63,19.38
-raca_cor_da_vitima,uf,DENUNCIANTE NÃO SOUBE INFORMAR,773,15,1.94
 raca_cor_da_vitima,uf,DF,177,0,0.0
 raca_cor_da_vitima,uf,ES,138,0,0.0
 raca_cor_da_vitima,uf,GO,200,17,8.5
@@ -119,6 +121,7 @@ raca_cor_da_vitima,uf,MA,56,0,0.0
 raca_cor_da_vitima,uf,MG,975,89,9.13
 raca_cor_da_vitima,uf,MS,191,7,3.66
 raca_cor_da_vitima,uf,MT,39,0,0.0
+raca_cor_da_vitima,uf,NÃO INFORMADO,773,15,1.94
 raca_cor_da_vitima,uf,PA,74,5,6.76
 raca_cor_da_vitima,uf,PB,41,13,31.71
 raca_cor_da_vitima,uf,PE,231,20,8.66
@@ -144,7 +147,7 @@ raca_cor_da_vitima,grupo_vulneravel,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNER�
 raca_cor_da_vitima,grupo_vulneravel,VIOLÊNCIA CONTRA POPULAÇÃO LGBTQIA+,193,3,1.55
 raca_cor_da_vitima,denuncia_emergencial,NÃO,7646,503,6.58
 raca_cor_da_vitima,denuncia_emergencial,RISCO IMINENTE DE MORTE DA VÍTIMA,634,257,40.54
-raca_cor_da_vitima,denuncia_emergencial,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,115,48,41.74
+raca_cor_da_vitima,denuncia_emergencial,SITUAÇÃO FLAGRANTE,115,48,41.74
 raca_cor_da_vitima,denuncia_emergencial,VÍTIMA EM SANGRAMENTO,5,0,0.0
 genero_do_suspeito,canal_de_atendimento,CARTA,1,1,100.0
 genero_do_suspeito,canal_de_atendimento,E-MAIL,641,68,10.61
@@ -158,9 +161,9 @@ genero_do_suspeito,uf,AC,93,0,0.0
 genero_do_suspeito,uf,AL,10,0,0.0
 genero_do_suspeito,uf,AM,210,4,1.9
 genero_do_suspeito,uf,AP,14,14,100.0
+genero_do_suspeito,uf,ATENDIMENTO INTERROMPIDO,18,9,50.0
 genero_do_suspeito,uf,BA,287,118,41.11
 genero_do_suspeito,uf,CE,325,227,69.85
-genero_do_suspeito,uf,DENUNCIANTE NÃO SOUBE INFORMAR,773,62,8.02
 genero_do_suspeito,uf,DF,177,49,27.68
 genero_do_suspeito,uf,ES,138,24,17.39
 genero_do_suspeito,uf,GO,200,14,7.0
@@ -168,6 +171,7 @@ genero_do_suspeito,uf,MA,56,0,0.0
 genero_do_suspeito,uf,MG,975,399,40.92
 genero_do_suspeito,uf,MS,191,153,80.1
 genero_do_suspeito,uf,MT,39,21,53.85
+genero_do_suspeito,uf,NÃO INFORMADO,773,62,8.02
 genero_do_suspeito,uf,PA,74,27,36.49
 genero_do_suspeito,uf,PB,41,4,9.76
 genero_do_suspeito,uf,PE,231,12,5.19
@@ -193,7 +197,7 @@ genero_do_suspeito,grupo_vulneravel,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNER�
 genero_do_suspeito,grupo_vulneravel,VIOLÊNCIA CONTRA POPULAÇÃO LGBTQIA+,193,28,14.51
 genero_do_suspeito,denuncia_emergencial,NÃO,7646,1786,23.36
 genero_do_suspeito,denuncia_emergencial,RISCO IMINENTE DE MORTE DA VÍTIMA,634,113,17.82
-genero_do_suspeito,denuncia_emergencial,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,115,10,8.7
+genero_do_suspeito,denuncia_emergencial,SITUAÇÃO FLAGRANTE,115,10,8.7
 genero_do_suspeito,denuncia_emergencial,VÍTIMA EM SANGRAMENTO,5,5,100.0
 faixa_etaria_do_suspeito,canal_de_atendimento,CARTA,1,1,100.0
 faixa_etaria_do_suspeito,canal_de_atendimento,E-MAIL,641,450,70.2
@@ -207,9 +211,9 @@ faixa_etaria_do_suspeito,uf,AC,93,0,0.0
 faixa_etaria_do_suspeito,uf,AL,10,0,0.0
 faixa_etaria_do_suspeito,uf,AM,210,7,3.33
 faixa_etaria_do_suspeito,uf,AP,14,14,100.0
+faixa_etaria_do_suspeito,uf,ATENDIMENTO INTERROMPIDO,18,9,50.0
 faixa_etaria_do_suspeito,uf,BA,287,124,43.21
 faixa_etaria_do_suspeito,uf,CE,325,257,79.08
-faixa_etaria_do_suspeito,uf,DENUNCIANTE NÃO SOUBE INFORMAR,773,364,47.09
 faixa_etaria_do_suspeito,uf,DF,177,68,38.42
 faixa_etaria_do_suspeito,uf,ES,138,24,17.39
 faixa_etaria_do_suspeito,uf,GO,200,38,19.0
@@ -217,6 +221,7 @@ faixa_etaria_do_suspeito,uf,MA,56,32,57.14
 faixa_etaria_do_suspeito,uf,MG,975,480,49.23
 faixa_etaria_do_suspeito,uf,MS,191,157,82.2
 faixa_etaria_do_suspeito,uf,MT,39,21,53.85
+faixa_etaria_do_suspeito,uf,NÃO INFORMADO,773,364,47.09
 faixa_etaria_do_suspeito,uf,PA,74,31,41.89
 faixa_etaria_do_suspeito,uf,PB,41,12,29.27
 faixa_etaria_do_suspeito,uf,PE,231,39,16.88
@@ -242,7 +247,7 @@ faixa_etaria_do_suspeito,grupo_vulneravel,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE V
 faixa_etaria_do_suspeito,grupo_vulneravel,VIOLÊNCIA CONTRA POPULAÇÃO LGBTQIA+,193,42,21.76
 faixa_etaria_do_suspeito,denuncia_emergencial,NÃO,7646,2987,39.07
 faixa_etaria_do_suspeito,denuncia_emergencial,RISCO IMINENTE DE MORTE DA VÍTIMA,634,190,29.97
-faixa_etaria_do_suspeito,denuncia_emergencial,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,115,29,25.22
+faixa_etaria_do_suspeito,denuncia_emergencial,SITUAÇÃO FLAGRANTE,115,29,25.22
 faixa_etaria_do_suspeito,denuncia_emergencial,VÍTIMA EM SANGRAMENTO,5,5,100.0
 raca_cor_do_suspeito,canal_de_atendimento,CARTA,1,1,100.0
 raca_cor_do_suspeito,canal_de_atendimento,E-MAIL,641,535,83.46
@@ -256,9 +261,9 @@ raca_cor_do_suspeito,uf,AC,93,0,0.0
 raca_cor_do_suspeito,uf,AL,10,0,0.0
 raca_cor_do_suspeito,uf,AM,210,17,8.1
 raca_cor_do_suspeito,uf,AP,14,14,100.0
+raca_cor_do_suspeito,uf,ATENDIMENTO INTERROMPIDO,18,9,50.0
 raca_cor_do_suspeito,uf,BA,287,156,54.36
 raca_cor_do_suspeito,uf,CE,325,262,80.62
-raca_cor_do_suspeito,uf,DENUNCIANTE NÃO SOUBE INFORMAR,773,459,59.38
 raca_cor_do_suspeito,uf,DF,177,80,45.2
 raca_cor_do_suspeito,uf,ES,138,43,31.16
 raca_cor_do_suspeito,uf,GO,200,74,37.0
@@ -266,6 +271,7 @@ raca_cor_do_suspeito,uf,MA,56,46,82.14
 raca_cor_do_suspeito,uf,MG,975,504,51.69
 raca_cor_do_suspeito,uf,MS,191,160,83.77
 raca_cor_do_suspeito,uf,MT,39,22,56.41
+raca_cor_do_suspeito,uf,NÃO INFORMADO,773,459,59.38
 raca_cor_do_suspeito,uf,PA,74,35,47.3
 raca_cor_do_suspeito,uf,PB,41,21,51.22
 raca_cor_do_suspeito,uf,PE,231,48,20.78
@@ -291,7 +297,7 @@ raca_cor_do_suspeito,grupo_vulneravel,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNE
 raca_cor_do_suspeito,grupo_vulneravel,VIOLÊNCIA CONTRA POPULAÇÃO LGBTQIA+,193,80,41.45
 raca_cor_do_suspeito,denuncia_emergencial,NÃO,7646,3705,48.46
 raca_cor_do_suspeito,denuncia_emergencial,RISCO IMINENTE DE MORTE DA VÍTIMA,634,336,53.0
-raca_cor_do_suspeito,denuncia_emergencial,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,115,41,35.65
+raca_cor_do_suspeito,denuncia_emergencial,SITUAÇÃO FLAGRANTE,115,41,35.65
 raca_cor_do_suspeito,denuncia_emergencial,VÍTIMA EM SANGRAMENTO,5,5,100.0
 motivacao,canal_de_atendimento,CARTA,1,0,0.0
 motivacao,canal_de_atendimento,E-MAIL,641,531,82.84
@@ -305,9 +311,9 @@ motivacao,uf,AC,93,82,88.17
 motivacao,uf,AL,10,6,60.0
 motivacao,uf,AM,210,102,48.57
 motivacao,uf,AP,14,13,92.86
+motivacao,uf,ATENDIMENTO INTERROMPIDO,18,14,77.78
 motivacao,uf,BA,287,166,57.84
 motivacao,uf,CE,325,199,61.23
-motivacao,uf,DENUNCIANTE NÃO SOUBE INFORMAR,773,597,77.23
 motivacao,uf,DF,177,136,76.84
 motivacao,uf,ES,138,81,58.7
 motivacao,uf,GO,200,76,38.0
@@ -315,6 +321,7 @@ motivacao,uf,MA,56,49,87.5
 motivacao,uf,MG,975,647,66.36
 motivacao,uf,MS,191,168,87.96
 motivacao,uf,MT,39,32,82.05
+motivacao,uf,NÃO INFORMADO,773,597,77.23
 motivacao,uf,PA,74,47,63.51
 motivacao,uf,PB,41,24,58.54
 motivacao,uf,PE,231,161,69.7
@@ -340,5 +347,5 @@ motivacao,grupo_vulneravel,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,90,2
 motivacao,grupo_vulneravel,VIOLÊNCIA CONTRA POPULAÇÃO LGBTQIA+,193,144,74.61
 motivacao,denuncia_emergencial,NÃO,7646,5227,68.36
 motivacao,denuncia_emergencial,RISCO IMINENTE DE MORTE DA VÍTIMA,634,422,66.56
-motivacao,denuncia_emergencial,SITUAÇÃO FLAGRANTE - ATÉ 24H DA OCORRÊNCIA - SEM FREQUÊNCIA,115,35,30.43
+motivacao,denuncia_emergencial,SITUAÇÃO FLAGRANTE,115,35,30.43
 motivacao,denuncia_emergencial,VÍTIMA EM SANGRAMENTO,5,2,40.0

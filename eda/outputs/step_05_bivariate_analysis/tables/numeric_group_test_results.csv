@@ -4,4 +4,4 @@ sl_quantidade_vitimas,grupo_vulneravel,Kruskal-Wallis,9,8401,923.9467720515225,3
 sl_quantidade_vitimas,violacao,Kruskal-Wallis,15,8211,161.31181328307431,3.865334159726833e-27,3.865334159726833e-27,True
 sl_quantidade_vitimas,cenario_da_violacao,Kruskal-Wallis,15,8401,622.2295709886481,9.844335921098534e-124,1.9688671842197068e-123,True
 sl_quantidade_vitimas,canal_de_atendimento,Kruskal-Wallis,8,8401,515.9787656028944,2.939513834283903e-107,4.4092707514258544e-107,True
-sl_quantidade_vitimas,uf,Kruskal-Wallis,15,7674,786.0923463412076,1.0428174417822265e-158,3.1284523253466796e-158,True
+sl_quantidade_vitimas,uf,Kruskal-Wallis,15,7692,769.6634365008939,3.394747141734639e-155,1.0184241425203916e-154,True
