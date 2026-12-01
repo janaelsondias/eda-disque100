@@ -1,16 +1,16 @@
 ﻿pair,finding_type,finding,interpretation
-violacao_especie × faixa_etaria_da_vitima,association,FDR p=5.487e-230; Cramér's V=0.115 (small),Describe the association and inspect standardized residuals; avoid causal language.
+violacao_especie × faixa_etaria_da_vitima_recodificada,sparse_table,24.17% of expected cells below 5,Do not rely on asymptotic chi-square inference; review category aggregation or an exact/Monte Carlo approach.
 violacao_especie × genero_da_vitima,sparse_table,18.67% of expected cells below 5,Do not rely on asymptotic chi-square inference; review category aggregation or an exact/Monte Carlo approach.
 violacao_especie × raca_cor_da_vitima,association,FDR p=8.076e-76; Cramér's V=0.113 (small),Describe the association and inspect standardized residuals; avoid causal language.
 violacao_especie × grupo_vulneravel,sparse_table,38.52% of expected cells below 5,Do not rely on asymptotic chi-square inference; review category aggregation or an exact/Monte Carlo approach.
-violacao_especie × relacao_vitima_suspeito,sparse_table,20.89% of expected cells below 5,Do not rely on asymptotic chi-square inference; review category aggregation or an exact/Monte Carlo approach.
+violacao_especie × relacao_vitima_suspeito_agrupada,association,FDR p=2.56e-110; Cramér's V=0.118 (small),Describe the association and inspect standardized residuals; avoid causal language.
 violacao_especie × denuncia_emergencial,sparse_table,38.33% of expected cells below 5,Do not rely on asymptotic chi-square inference; review category aggregation or an exact/Monte Carlo approach.
-violacao_especie × uf,association,FDR p=8.601e-117; Cramér's V=0.090 (negligible),Describe the association and inspect standardized residuals; avoid causal language.
-grupo_vulneravel × faixa_etaria_da_vitima,sparse_table,43.70% of expected cells below 5,Do not rely on asymptotic chi-square inference; review category aggregation or an exact/Monte Carlo approach.
+violacao_especie × uf,association,FDR p=9.556e-117; Cramér's V=0.090 (negligible),Describe the association and inspect standardized residuals; avoid causal language.
+grupo_vulneravel × faixa_etaria_da_vitima_recodificada,sparse_table,43.06% of expected cells below 5,Do not rely on asymptotic chi-square inference; review category aggregation or an exact/Monte Carlo approach.
 relacao_vitima_suspeito_agrupada × genero_da_vitima,sparse_table,17.14% of expected cells below 5,Do not rely on asymptotic chi-square inference; review category aggregation or an exact/Monte Carlo approach.
-relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,association,FDR p=0; Cramér's V=0.266 (small),Describe the association and inspect standardized residuals; avoid causal language.
+relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima_recodificada,sparse_table,17.86% of expected cells below 5,Do not rely on asymptotic chi-square inference; review category aggregation or an exact/Monte Carlo approach.
 genero_da_vitima × genero_do_suspeito,sparse_table,28.00% of expected cells below 5,Do not rely on asymptotic chi-square inference; review category aggregation or an exact/Monte Carlo approach.
-faixa_etaria_da_vitima × faixa_etaria_do_suspeito,sparse_table,24.89% of expected cells below 5,Do not rely on asymptotic chi-square inference; review category aggregation or an exact/Monte Carlo approach.
+faixa_etaria_da_vitima_recodificada × faixa_etaria_do_suspeito,sparse_table,33.33% of expected cells below 5,Do not rely on asymptotic chi-square inference; review category aggregation or an exact/Monte Carlo approach.
 denuncia_emergencial × cenario_da_violacao,sparse_table,41.67% of expected cells below 5,Do not rely on asymptotic chi-square inference; review category aggregation or an exact/Monte Carlo approach.
 denuncia_emergencial × frequencia,sparse_table,33.33% of expected cells below 5,Do not rely on asymptotic chi-square inference; review category aggregation or an exact/Monte Carlo approach.
 canal_de_atendimento × denuncia_emergencial,sparse_table,50.00% of expected cells below 5,Do not rely on asymptotic chi-square inference; review category aggregation or an exact/Monte Carlo approach.

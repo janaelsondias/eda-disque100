@@ -1,492 +1,504 @@
 ﻿column,category,count,percent_total
-canal_de_atendimento,PORTAL,29,0.35
-canal_de_atendimento,TELEGRAM,14,0.17
-canal_de_atendimento,CARTA,1,0.01
-denuncia_emergencial,VÍTIMA EM SANGRAMENTO,5,0.06
-denunciante,PESSOA EM SOFRIMENTO PSÍQUICO,6,0.07
-denunciante,PESSOA COM DEFICIÊNCIA MENTAL,4,0.05
-denunciante,O PRÓPRIO AGRESSOR,2,0.02
-cenario_da_violacao,ESTABELECIMENTO DE SAÚDE,39,0.46
-cenario_da_violacao,AMBIENTE DE LAZER/ESPORTE/ENTRETENIMENTO,37,0.44
-cenario_da_violacao,MANICÔMIO/HOSPITAL PSIQUIÁTRICO/CASA DE SAÚDE MENTAL,20,0.24
-cenario_da_violacao,"BAR, RESTAURANTE, LANCHONETE",18,0.21
-cenario_da_violacao,INSTITUIÇÃO DE ENSINO,16,0.19
-cenario_da_violacao,LOJA,13,0.15
-cenario_da_violacao,ÔNIBUS,13,0.15
-cenario_da_violacao,CENTRO DE REFERÊNCIA,8,0.1
-cenario_da_violacao,CASA NOTURNA,6,0.07
-cenario_da_violacao,UNIDADE PRISIONAL,6,0.07
-cenario_da_violacao,CLUBE ESPORTIVO,5,0.06
-cenario_da_violacao,TAXI/TRANSPORTE APLICATIVO,3,0.04
-cenario_da_violacao,TRANSPORTE AÉREO,2,0.02
-grupo_vulneravel,VIOLÊNCIA CONTRA PESSOA EM SITUAÇÃO DE RUA,16,0.19
-motivacao,PARA FINS DE ADOÇÃO,40,0.48
-motivacao,AGRAVANTE.COM HUMILHAÇÃO,36,0.43
-motivacao,COM HUMILHAÇÃO,32,0.38
-motivacao,MOTIVAÇÃO.PARA FINS DE ATIVIDADE ILÍCITA,31,0.37
-motivacao,MOTIVAÇÃO.PARA FINS DE ADOÇÃO,29,0.35
-motivacao,DA COABITAÇÃO/CONVIVÊNCIA FAMILIAR/RELAÇÃO AFETIVA,27,0.32
-motivacao,"POR MOTIVO VIL, TORPE, INSIDIOSO, CRUEL, À TRAIÇÃO, OU POR DINHEIRO",27,0.32
-motivacao,AGRAVANTE.DA COABITAÇÃO/CONVIVÊNCIA FAMILIAR/RELAÇÃO AFETIVA,25,0.3
-motivacao,DO AGRESSOR POSSUIR INFLUÊNCIA JUNTO ÀS AUTORIDADES LOCAIS,24,0.29
-motivacao,"AGRAVANTE.EM MEIO DIGITAL (INTERNET, REDES SOCIAIS, WHATSAPP, ETC)",24,0.29
-motivacao,PARA FINS DE EXPLORAÇÃO DO TRABALHO.DOMÉSTICO,21,0.25
-motivacao,PARA FINS DE EXPLORAÇÃO DO TRABALHO.INFORMAL,20,0.24
-motivacao,MOTIVAÇÃO.EM RAZÃO DE SER MULHER,20,0.24
-motivacao,MOTIVAÇÃO.PARA FINS DE REMOÇÃO DE ÓRGÃOS/TRÁFICO DE ÓRGÃOS,19,0.23
-motivacao,PARA FINS DE REMOÇÃO DE ÓRGÃOS/TRÁFICO DE ÓRGÃOS,17,0.2
-motivacao,EM RAZÃO DO SEXO BIOLÓGICO,14,0.17
-motivacao,PARA FINS DE EXPLORAÇÃO DO TRABALHO.COMÉRCIO/INDÚSTRIA,14,0.17
-motivacao,EM PÚBLICO OU POR MEIO QUE FACILITE A DIVULGAÇÃO/NO ÂMBITO DA INTERNET,14,0.17
-motivacao,NA FORMA DE AUXÍLIO/INSTIGAÇÃO/INDUZIMENTO/INCITAÇÃO,13,0.15
-motivacao,NA RELAÇÃO FAMILIAR,13,0.15
-motivacao,MOTIVAÇÃO.EM RAZÃO DE CONFLITO DE IDEIAS,11,0.13
-motivacao,"EM RAZÃO DE CONDIÇÕES FÍSICAS, SENSORIAIS, INTELECTUAIS OU MENTAIS",10,0.12
-motivacao,AGRAVANTE.EM RAZÃO DE SER POLICIAL/MILITAR/DEMAIS AGENTE DE SEGURANÇA PÚBLICA,9,0.11
-motivacao,"MOTIVAÇÃO.EM RAZÃO DE CONDIÇÕES FÍSICAS, SENSORIAIS, INTELECTUAIS OU MENTAIS",9,0.11
-motivacao,AGRAVANTE.POR VIOLÊNCIA INSTITUCIONAL,9,0.11
-motivacao,EM RAZÃO DE CONFLITO DE IDEIAS,8,0.1
-motivacao,MOTIVAÇÃO.PARA FINS DE EXPLORAÇÃO DO TRABALHO.OUTROS,8,0.1
-motivacao,MOTIVAÇÃO.PARA FINS DE EXPLORAÇÃO DO TRABALHO.COMÉRCIO/INDÚSTRIA,8,0.1
-motivacao,COM RESULTADO MORTE,7,0.08
-motivacao,PARA FINS DE EXPLORAÇÃO DO TRABALHO.OUTROS,7,0.08
-motivacao,POR VIOLÊNCIA INSTITUCIONAL,7,0.08
-motivacao,AGRAVANTE.RESULTANDO EM LESÃO,6,0.07
-motivacao,NA FORMA TENTADA,5,0.06
-motivacao,EM RAZÃO DE SER POLICIAL/MILITAR/DEMAIS AGENTE DE SEGURANÇA PÚBLICA,5,0.06
-motivacao,EM RAZÃO DE SER MULHER,5,0.06
-motivacao,MOTIVAÇÃO.EM RAZÃO DA PROFISSÃO,5,0.06
-motivacao,MOTIVAÇÃO.EM RAZÃO DE SER COMUNICADOR SOCIAL,5,0.06
-motivacao,RESULTANDO EM LESÃO GRAVÍSSIMA,4,0.05
-motivacao,VALENDO-SE DA HOSPITALIDADE,4,0.05
-motivacao,ELEMENTO CIRCUNSTANCIAL.NA FORMA CULPOSA,4,0.05
-motivacao,MOTIVAÇÃO.PARA FINS DE EXPLORAÇÃO DO TRABALHO.INFORMAL,4,0.05
-motivacao,AGRAVANTE.COM RESULTADO MORTE,4,0.05
-motivacao,MOTIVAÇÃO.EM RAZÃO DA ETNIA,4,0.05
-motivacao,NA FORMA CULPOSA,3,0.04
-motivacao,RESULTANDO EM LESÃO SEGUIDA DE MORTE,3,0.04
-motivacao,EM RAZÃO DA ORIGEM,3,0.04
-motivacao,EM RAZÃO DE QUAISQUER FORMAS DE DISCRIMINAÇÃO,3,0.04
-motivacao,AGRAVANTE.COM VÍTIMA EM SITUAÇÃO DE RUA,3,0.04
-motivacao,MOTIVAÇÃO.EM RAZÃO DA ORIGEM,3,0.04
-motivacao,MOTIVAÇÃO.PARA FINS DE EXPLORAÇÃO DO TRABALHO.DOMÉSTICO,3,0.04
-motivacao,AGRAVANTE.RESULTANDO EM LESÃO SEGUIDA DE MORTE,3,0.04
-motivacao,AGRAVANTE.EM PÚBLICO OU POR MEIO QUE FACILITE A DIVULGAÇÃO (EXCETO DIGITAL),3,0.04
-motivacao,AGRAVANTE.FALTA DE ACESSIBILIDADE.NA COMUNICAÇÃO,3,0.04
-motivacao,EM RAZÃO DA RELIGIÃO,2,0.02
-motivacao,FALTA DE ACESSIBILIDADE.NOS MEIOS DE TRANSPORTE,2,0.02
-motivacao,FALTA DE ACESSIBILIDADE.NO ESPAÇO URBANO,2,0.02
-motivacao,COM VÍTIMA EM SITUAÇÃO DE RUA,2,0.02
-motivacao,MOTIVAÇÃO.EM RAZÃO DE ORIENTAÇÃO SEXUAL,2,0.02
-motivacao,MOTIVAÇÃO.EM RAZÃO DE DISCURSO DE ÓDIO,2,0.02
-motivacao,COM FINS CORRETIVOS,1,0.01
-motivacao,EM RAZÃO DA PROFISSÃO,1,0.01
-motivacao,FALTA DE ACESSIBILIDADE.NO ESPAÇO EDIFICADO,1,0.01
-motivacao,FALTA DE ACESSIBILIDADE.NA COMUNICAÇÃO,1,0.01
-motivacao,EM RAZÃO DE RAÇA/COR,1,0.01
-motivacao,EM RAZÃO DE ORIENTAÇÃO SEXUAL/IDEOLOGIA DE GÊNERO,1,0.01
-motivacao,RESULTANDO EM LESÃO GRAVE,1,0.01
-motivacao,ELEMENTO CIRCUNSTANCIAL.NA FORMA DE AUXÍLIO/INSTIGAÇÃO/INDUZIMENTO/INCITAÇÃO,1,0.01
-motivacao,MOTIVAÇÃO.EM RAZÃO DE RAÇA/COR,1,0.01
-motivacao,MOTIVAÇÃO.EM RAZÃO DA RELAÇÃO DE ENSINO,1,0.01
-relacao_vitima_suspeito,OUTROS PROFISSIONAIS DA EDUCAÇÃO,27,0.32
-relacao_vitima_suspeito,PRESTADOR DE SERVIÇO,26,0.31
-relacao_vitima_suspeito,EX-NAMORADO(A),20,0.24
-relacao_vitima_suspeito,DIRETOR/GESTOR DE INSTITUIÇÃO,20,0.24
-relacao_vitima_suspeito,COMPANHEIRO(A),18,0.21
-relacao_vitima_suspeito,PADRASTO/MADRASTA,16,0.19
-relacao_vitima_suspeito,EX-COMPANHEIRO(A),15,0.18
-relacao_vitima_suspeito,PESSOA COM QUEM MANTÉM/MANTEVE CONVIVÊNCIA FAMILIAR,15,0.18
-relacao_vitima_suspeito,FAMILIARES,12,0.14
-relacao_vitima_suspeito,EMPREGADOR/PATRÃO(HIERARQUICAMENTE SUPERIOR),11,0.13
-relacao_vitima_suspeito,PRESTADOR(A) DE SERVIÇO,11,0.13
-relacao_vitima_suspeito,CUIDADOR(A),10,0.12
-relacao_vitima_suspeito,PROFESSOR(A),9,0.11
-relacao_vitima_suspeito,MORA NA MESMA RESIDÊNCIA MAS NÃO É FAMILIAR,7,0.08
-relacao_vitima_suspeito,EX-MARIDO,6,0.07
-relacao_vitima_suspeito,MESMO NÍVEL HIERÁRQUICO,6,0.07
-relacao_vitima_suspeito,NAMORADO(A),6,0.07
-relacao_vitima_suspeito,DIRETOR(A) DE ESCOLA,5,0.06
-relacao_vitima_suspeito,AMIGO(A) DA FAMÍLIA,4,0.05
-relacao_vitima_suspeito,EMPREGADO (HIERARQUICAMENTE INFERIOR),4,0.05
-relacao_vitima_suspeito,NETO(A),3,0.04
-relacao_vitima_suspeito,PADRINHO/MADRINHA,2,0.02
-violacao_especie,RETENÇÃO DE DOCUMENTOS,41,0.49
-violacao_especie,ASSÉDIO MORAL,41,0.49
-violacao_especie,ASSISTÊNCIA AOS DESAMPARADOS,33,0.39
-violacao_especie,VIOLÊNCIA INSTITUCIONAL,33,0.39
-violacao_especie,SAÚDE,31,0.37
-violacao_especie,RACISMO,31,0.37
-violacao_especie,EXTORSÃO MEDIANTE SEQUESTRO,29,0.35
-violacao_especie,IMPORTUNAÇÃO SEXUAL,29,0.35
-violacao_especie,TRABALHO INFANTIL,29,0.35
-violacao_especie,FALTA DE ACESSIBILIDADE,28,0.33
-violacao_especie,EM RAZÃO DE SER POLICIAL/MILITAR/DEMAIS AGENTE DE SEGURANÇA PÚBLICA,27,0.32
-violacao_especie,PRÁTICAS INSTITUCIONAIS QUE VIOLAM DIREITOS HUMANOS,24,0.29
-violacao_especie,DIFAMAÇÃO,22,0.26
-violacao_especie,CALÚNIA,21,0.25
-violacao_especie,ALIENAÇÃO PARENTAL,20,0.24
-violacao_especie,ACESSO À INFORMAÇÃO,16,0.19
-violacao_especie,EDUCAÇÃO,14,0.17
-violacao_especie,HOMICÍDIO,13,0.15
-violacao_especie,VIOLÊNCIA SEXUAL MEDIANTE FRAUDE,13,0.15
-violacao_especie,NEGLIGÊNCIA INTITUCIONAL,12,0.14
-violacao_especie,PATRIMÔNIO GENÉTICO,11,0.13
-violacao_especie,COLETIVO,9,0.11
-violacao_especie,ALIMENTAÇÃO,8,0.1
-violacao_especie,SITUAÇÃO DE RUA OU ABANDONO MATERIAL,8,0.1
-violacao_especie,MEMÓRIA E VERDADE,8,0.1
-violacao_especie,PROTEÇÃO À MATERNIDADE,8,0.1
-violacao_especie,LIVRE EXERCÍCIO DO PODER FAMILIAR,7,0.08
-violacao_especie,PARA FINS DE EXPLORAÇÃO DO TRABALHO,7,0.08
-violacao_especie,PATRIMÔNIO MATERIAL,6,0.07
-violacao_especie,LIBERDADE DE CONSCIÊNCIA E DE PENSAMENTO,6,0.07
-violacao_especie,ESTUPRO VIRTUAL,5,0.06
-violacao_especie,DISCRIMINAÇÃO,5,0.06
-violacao_especie,DIREITOS DE REPRODUÇÃO,5,0.06
-violacao_especie,CULTURAL,4,0.05
-violacao_especie,INCITAÇÃO AO SUICÍDIO,3,0.04
+canal_de_atendimento,WEBCHAT,9,0.71
+canal_de_atendimento,PORTAL,8,0.63
+canal_de_atendimento,TELEGRAM,3,0.24
+canal_de_atendimento,CARTA,1,0.08
+denuncia_emergencial,VÍTIMA EM SANGRAMENTO,1,0.08
+denunciante,PESSOA COM DEFICIÊNCIA MENTAL,2,0.16
+denunciante,PESSOA EM SOFRIMENTO PSÍQUICO,2,0.16
+denunciante,O PRÓPRIO AGRESSOR,1,0.08
+cenario_da_violacao,SERVIÇO DE ABRIGAMENTO,8,0.63
+cenario_da_violacao,AMBIENTE DE LAZER/ESPORTE/ENTRETENIMENTO,4,0.32
+cenario_da_violacao,ÔNIBUS,3,0.24
+cenario_da_violacao,INSTITUIÇÃO DE ENSINO,3,0.24
+cenario_da_violacao,"BAR, RESTAURANTE, LANCHONETE",2,0.16
+cenario_da_violacao,LOJA,2,0.16
+cenario_da_violacao,CENTRO DE REFERÊNCIA,2,0.16
+cenario_da_violacao,TRANSPORTE AÉREO,2,0.16
+cenario_da_violacao,CLUBE ESPORTIVO,1,0.08
+cenario_da_violacao,CASA NOTURNA,1,0.08
+cenario_da_violacao,MANICÔMIO/HOSPITAL PSIQUIÁTRICO/CASA DE SAÚDE MENTAL,1,0.08
+cenario_da_violacao,TAXI/TRANSPORTE APLICATIVO,1,0.08
+cenario_da_violacao,UNIDADE PRISIONAL,1,0.08
+grupo_vulneravel,VIOLÊNCIA CONTRA PESSOA IDOSA,5,0.38
+grupo_vulneravel,VIOLÊNCIA CONTRA PESSOA EM SITUAÇÃO DE RUA,3,0.23
+motivacao_limpa,PARA FINS DE REMOÇÃO DE ÓRGÃOS/TRÁFICO DE ÓRGÃOS,36,0.43
+motivacao_limpa,EM RAZÃO DE SER MULHER,25,0.3
+motivacao_limpa,"EM MEIO DIGITAL (INTERNET, REDES SOCIAIS, WHATSAPP, ETC)",24,0.29
+motivacao_limpa,EM RAZÃO DE CONFLITO DE IDEIAS,19,0.23
+motivacao_limpa,"EM RAZÃO DE CONDIÇÕES FÍSICAS, SENSORIAIS, INTELECTUAIS OU MENTAIS",19,0.23
+motivacao_limpa,POR VIOLÊNCIA INSTITUCIONAL,16,0.19
+motivacao_limpa,NA FORMA DE AUXÍLIO/INSTIGAÇÃO/INDUZIMENTO/INCITAÇÃO,14,0.17
+motivacao_limpa,EM RAZÃO DO SEXO BIOLÓGICO,14,0.17
+motivacao_limpa,EM PÚBLICO OU POR MEIO QUE FACILITE A DIVULGAÇÃO/NO ÂMBITO DA INTERNET,14,0.17
+motivacao_limpa,EM RAZÃO DE SER POLICIAL/MILITAR/DEMAIS AGENTE DE SEGURANÇA PÚBLICA,14,0.17
+motivacao_limpa,COM RESULTADO MORTE,11,0.13
+motivacao_limpa,FALTA DE ACESSIBILIDADE,9,0.11
+motivacao_limpa,NA FORMA CULPOSA,7,0.08
+motivacao_limpa,EM RAZÃO DA PROFISSÃO,6,0.07
+motivacao_limpa,RESULTANDO EM LESÃO SEGUIDA DE MORTE,6,0.07
+motivacao_limpa,EM RAZÃO DA ORIGEM,6,0.07
+motivacao_limpa,RESULTANDO EM LESÃO,6,0.07
+motivacao_limpa,NA FORMA TENTADA,5,0.06
+motivacao_limpa,COM VÍTIMA EM SITUAÇÃO DE RUA,5,0.06
+motivacao_limpa,EM RAZÃO DE SER COMUNICADOR SOCIAL,5,0.06
+motivacao_limpa,RESULTANDO EM LESÃO GRAVÍSSIMA,4,0.05
+motivacao_limpa,VALENDO-SE DA HOSPITALIDADE,4,0.05
+motivacao_limpa,EM RAZÃO DA ETNIA,4,0.05
+motivacao_limpa,EM RAZÃO DE QUAISQUER FORMAS DE DISCRIMINAÇÃO,3,0.04
+motivacao_limpa,EM PÚBLICO OU POR MEIO QUE FACILITE A DIVULGAÇÃO (EXCETO DIGITAL),3,0.04
+motivacao_limpa,EM RAZÃO DA RELIGIÃO,2,0.02
+motivacao_limpa,EM RAZÃO DE RAÇA/COR,2,0.02
+motivacao_limpa,EM RAZÃO DE ORIENTAÇÃO SEXUAL,2,0.02
+motivacao_limpa,EM RAZÃO DE DISCURSO DE ÓDIO,2,0.02
+motivacao_limpa,EM RAZÃO DE ORIENTAÇÃO SEXUAL/IDEOLOGIA DE GÊNERO,1,0.01
+motivacao_limpa,RESULTANDO EM LESÃO GRAVE,1,0.01
+motivacao_limpa,EM RAZÃO DA RELAÇÃO DE ENSINO,1,0.01
+relacao_vitima_suspeito,"FUNCIONÁRIO, VOLUNTÁRIO OU PRESTADOR DE SERVIÇO PARA INSTITUIÇÃO",9,0.71
+relacao_vitima_suspeito,LÍDER RELIGIOSO(A),6,0.48
+relacao_vitima_suspeito,DIRETOR/GESTOR DE INSTITUIÇÃO,5,0.4
+relacao_vitima_suspeito,PESSOA COM QUEM MANTÉM/MANTEVE CONVIVÊNCIA FAMILIAR,5,0.4
+relacao_vitima_suspeito,EX-NAMORADO(A),4,0.32
+relacao_vitima_suspeito,PADRASTO/MADRASTA,4,0.32
+relacao_vitima_suspeito,CUNHADO(A),3,0.24
+relacao_vitima_suspeito,OUTROS PROFISSIONAIS DA EDUCAÇÃO,3,0.24
+relacao_vitima_suspeito,MORA NA MESMA RESIDÊNCIA MAS NÃO É FAMILIAR,3,0.24
+relacao_vitima_suspeito,PRESTADOR(A) DE SERVIÇO,3,0.24
+relacao_vitima_suspeito,COMPANHEIRO(A),3,0.24
+relacao_vitima_suspeito,FAMILIARES,2,0.16
+relacao_vitima_suspeito,CUIDADOR(A),2,0.16
+relacao_vitima_suspeito,NAMORADO(A),2,0.16
+relacao_vitima_suspeito,EX-COMPANHEIRO(A),2,0.16
+relacao_vitima_suspeito,PRESTADOR DE SERVIÇO,2,0.16
+relacao_vitima_suspeito,DIRETOR(A) DE ESCOLA,1,0.08
+relacao_vitima_suspeito,NETO(A),1,0.08
+relacao_vitima_suspeito,PROFESSOR(A),1,0.08
+relacao_vitima_suspeito,PADRINHO/MADRINHA,1,0.08
+relacao_vitima_suspeito,MESMO NÍVEL HIERÁRQUICO,1,0.08
+relacao_vitima_suspeito,EMPREGADO (HIERARQUICAMENTE INFERIOR),1,0.08
+relacao_vitima_suspeito,EX-MARIDO,1,0.08
+relacao_vitima_suspeito,AMIGO(A) DA FAMÍLIA,1,0.08
+relacao_vitima_suspeito,EMPREGADOR/PATRÃO(HIERARQUICAMENTE SUPERIOR),1,0.08
+violacao_especie,ASSÉDIO MORAL,34,0.49
+violacao_especie,RACISMO,31,0.44
+violacao_especie,ASSISTÊNCIA AOS DESAMPARADOS,30,0.43
+violacao_especie,VIOLÊNCIA INSTITUCIONAL,30,0.43
+violacao_especie,IMPORTUNAÇÃO SEXUAL,29,0.42
+violacao_especie,TRABALHO INFANTIL,29,0.42
+violacao_especie,SAÚDE,28,0.4
+violacao_especie,EXTORSÃO MEDIANTE SEQUESTRO,24,0.34
+violacao_especie,DIFAMAÇÃO,21,0.3
+violacao_especie,EM RAZÃO DE SER POLICIAL/MILITAR/DEMAIS AGENTE DE SEGURANÇA PÚBLICA,21,0.3
+violacao_especie,CALÚNIA,20,0.29
+violacao_especie,ALIENAÇÃO PARENTAL,18,0.26
+violacao_especie,EDUCAÇÃO,14,0.2
+violacao_especie,VIOLÊNCIA SEXUAL MEDIANTE FRAUDE,13,0.19
+violacao_especie,HOMICÍDIO,12,0.17
+violacao_especie,PRÁTICAS INSTITUCIONAIS QUE VIOLAM DIREITOS HUMANOS,10,0.14
+violacao_especie,ACESSO À INFORMAÇÃO,10,0.14
+violacao_especie,NEGLIGÊNCIA INTITUCIONAL,9,0.13
+violacao_especie,ALIMENTAÇÃO,8,0.11
+violacao_especie,SITUAÇÃO DE RUA OU ABANDONO MATERIAL,8,0.11
+violacao_especie,PATRIMÔNIO GENÉTICO,8,0.11
+violacao_especie,PATRIMÔNIO MATERIAL,6,0.09
+violacao_especie,PARA FINS DE EXPLORAÇÃO DO TRABALHO,6,0.09
+violacao_especie,LIBERDADE DE CONSCIÊNCIA E DE PENSAMENTO,6,0.09
+violacao_especie,FALTA DE ACESSIBILIDADE,6,0.09
+violacao_especie,COLETIVO,6,0.09
+violacao_especie,MEMÓRIA E VERDADE,5,0.07
+violacao_especie,PROTEÇÃO À MATERNIDADE,5,0.07
+violacao_especie,ESTUPRO VIRTUAL,5,0.07
+violacao_especie,LIVRE EXERCÍCIO DO PODER FAMILIAR,4,0.06
+violacao_especie,CULTURAL,4,0.06
+violacao_especie,DISCRIMINAÇÃO,4,0.06
 violacao_especie,NÃO CRENÇA,3,0.04
 violacao_especie,ESTUPRO CORRETIVO,3,0.04
 violacao_especie,SUICÍDIO,3,0.04
 violacao_especie,PATRIMÔNIO IMATERIAL,3,0.04
-violacao_especie,NACIONALIDADE,2,0.02
-violacao_especie,MORADIA,2,0.02
-violacao_especie,ABORTO,2,0.02
-violacao_especie,INJÚRIA RACIAL E ÉTNICA,2,0.02
+violacao_especie,NACIONALIDADE,2,0.03
+violacao_especie,MORADIA,2,0.03
+violacao_especie,INCITAÇÃO AO SUICÍDIO,2,0.03
+violacao_especie,ABORTO,2,0.03
+violacao_especie,INJÚRIA RACIAL E ÉTNICA,2,0.03
+violacao_especie,DIREITOS DE REPRODUÇÃO,2,0.03
 violacao_especie,DE CULTO,1,0.01
 violacao_especie,IMPEDIMENTO DE TRABALHO/OFÍCIO/PROFISSÃO,1,0.01
 violacao_especie,LAZER,1,0.01
 violacao_especie,STALKING,1,0.01
 violacao_especie,VIOLÊNCIA OBSTÉTRICA,1,0.01
-uf,PB,41,0.49
-uf,MT,39,0.46
-uf,ATENDIMENTO INTERROMPIDO,18,0.21
-uf,AP,14,0.17
-uf,TO,14,0.17
-uf,AL,10,0.12
-uf,PI,3,0.04
-municipio,RIO DE JANEIRO,41,0.49
-municipio,SÃO JOSÉ DO RIO PRETO,39,0.46
-municipio,1302603 | MANAUS,39,0.46
-municipio,3506003 | BAURU,36,0.43
-municipio,4103701 | CAMBÉ,36,0.43
-municipio,292740 | SALVADOR,34,0.4
-municipio,2611606 | RECIFE,34,0.4
-municipio,3301702 | DUQUE DE CAXIAS,33,0.39
-municipio,420240 | BLUMENAU,32,0.38
-municipio,1501402 | BELÉM,32,0.38
-municipio,2604106 | CARUARU,32,0.38
-municipio,MANAUS,30,0.36
-municipio,354870 | SÃO BERNARDO DO CAMPO,30,0.36
-municipio,4106902 | CURITIBA,28,0.33
-municipio,4104006 | CAMPINA GRANDE DO SUL,28,0.33
-municipio,3548708 | SÃO BERNARDO DO CAMPO,28,0.33
-municipio,2910800 | FEIRA DE SANTANA,28,0.33
-municipio,CURITIBA,27,0.32
-municipio,GOVERNADOR VALADARES,26,0.31
-municipio,291080 | FEIRA DE SANTANA,25,0.3
-municipio,BELO HORIZONTE,24,0.29
-municipio,1100023 | ARIQUEMES,24,0.29
-municipio,CAMPOS DOS GOYTACAZES,23,0.27
-municipio,522185 | VALPARAÍSO DE GOIÁS,23,0.27
-municipio,2304202 | CRATO,23,0.27
-municipio,JANDIRA,22,0.26
-municipio,3505609 | BARRINHA,22,0.26
-municipio,410690 | CURITIBA,21,0.25
-municipio,530010 | BRASÍLIA,21,0.25
-municipio,291840 | JUAZEIRO,21,0.25
-municipio,320500 | SERRA,21,0.25
-municipio,4205407 | FLORIANÓPOLIS,21,0.25
-municipio,1100403 | ALTO PARAÍSO,21,0.25
-municipio,5102603 | CAMPINÁPOLIS,21,0.25
-municipio,3205002 | SERRA,20,0.24
-municipio,3127701 | GOVERNADOR VALADARES,20,0.24
-municipio,330455 | RIO DE JANEIRO,19,0.23
-municipio,230440 | FORTALEZA,18,0.21
-municipio,354850 | SANTOS,18,0.21
-municipio,ATENDIMENTO INTERROMPIDO,18,0.21
-municipio,3106705 | BETIM,18,0.21
-municipio,3103504 | ARAGUARI,18,0.21
-municipio,3201308 | CARIACICA,18,0.21
-municipio,CAMPINAS,17,0.2
-municipio,5005608 | MIRANDA,17,0.2
-municipio,330520 | SÃO PEDRO DA ALDEIA,16,0.19
-municipio,431215 | MATO LEITÃO,16,0.19
-municipio,3525508 | JOANÓPOLIS,16,0.19
-municipio,3303500 | NOVA IGUAÇU,16,0.19
-municipio,SÃO BERNARDO DO CAMPO,15,0.18
-municipio,350760 | BRAGANÇA PAULISTA,15,0.18
-municipio,4122404 | ROLÂNDIA,15,0.18
-municipio,IRECÊ,14,0.17
-municipio,SÃO PEDRO DA ALDEIA,14,0.17
-municipio,420420 | CHAPECÓ,14,0.17
-municipio,3504107 | ATIBAIA,14,0.17
-municipio,3303203 | NILÓPOLIS,14,0.17
-municipio,1600105 | AMAPÁ,14,0.17
-municipio,1713809 | PALMEIRAS DO TOCANTINS,14,0.17
-municipio,3515004 | EMBU DAS ARTES,14,0.17
-municipio,SALVADOR,13,0.15
-municipio,SUMARÉ,12,0.14
-municipio,330330 | NITERÓI,12,0.14
-municipio,430760 | ESTÂNCIA VELHA,12,0.14
-municipio,431490 | PORTO ALEGRE,12,0.14
-municipio,2612000 | SAIRÉ,12,0.14
-municipio,1200138 | BUJARI,12,0.14
-municipio,3203320 | MARATAÍZES,12,0.14
-municipio,3202405 | GUARAPARI,12,0.14
-municipio,3525904 | JUNDIAÍ,12,0.14
-municipio,3509502 | CAMPINAS,12,0.14
-municipio,4108403 | FRANCISCO BELTRÃO,12,0.14
-municipio,2405801 | JOÃO CÂMARA,12,0.14
-municipio,3306107 | VALENÇA,12,0.14
-municipio,3144805 | NOVA LIMA,12,0.14
-municipio,3505708 | BARUERI,12,0.14
-municipio,3203205 | LINHARES,12,0.14
-municipio,5201405 | APARECIDA DE GOIÂNIA,12,0.14
-municipio,ESPÍRITO SANTO DO TURVO,11,0.13
-municipio,CRATO,11,0.13
-municipio,421580 | SÃO BENTO DO SUL,11,0.13
-municipio,352310 | ITAQUAQUECETUBA,11,0.13
-municipio,2304400 | FORTALEZA,11,0.13
-municipio,4307906 | FARROUPILHA,11,0.13
-municipio,4209102 | JOINVILLE,11,0.13
-municipio,3170701 | VARGINHA,11,0.13
-municipio,AQUIDABÃ,10,0.12
-municipio,313670 | JUIZ DE FORA,10,0.12
-municipio,330490 | SÃO GONÇALO,10,0.12
-municipio,430310 | CACHOEIRINHA,10,0.12
-municipio,2602308 | BONITO,10,0.12
-municipio,5106828 | PORTO ESPERIDIÃO,10,0.12
-municipio,2905701 | CAMAÇARI,10,0.12
-municipio,3131307 | IPATINGA,10,0.12
-municipio,2414407 | TOUROS,10,0.12
-municipio,5201108 | ANÁPOLIS,10,0.12
-municipio,3503208 | ARARAQUARA,10,0.12
-municipio,3513801 | DIADEMA,10,0.12
-municipio,4215000 | RIO NEGRINHO,10,0.12
-municipio,2312403 | SÃO GONÇALO DO AMARANTE,10,0.12
-municipio,1400100 | BOA VISTA,10,0.12
-municipio,4204608 | CRICIÚMA,10,0.12
-municipio,4125605 | SÃO MATEUS DO SUL,10,0.12
-municipio,4312401 | MONTENEGRO,10,0.12
-municipio,BATAGUASSU,9,0.11
-municipio,CAMALAÚ,9,0.11
-municipio,ARROIO GRANDE,9,0.11
-municipio,1505700 | PONTA DE PEDRAS,9,0.11
-municipio,3205200 | VILA VELHA,9,0.11
-municipio,2914802 | ITABUNA,9,0.11
-municipio,3516200 | FRANCA,9,0.11
-municipio,5007703 | SETE QUEDAS,9,0.11
-municipio,2507507 | JOÃO PESSOA,9,0.11
-municipio,3511607 | CESÁRIO LANGE,9,0.11
-municipio,4207007 | IÇARA,9,0.11
-municipio,3547304 | SANTANA DE PARNAÍBA,9,0.11
-municipio,RIO NOVO DO SUL,8,0.1
-municipio,PARATI,8,0.1
-municipio,PAPANDUVA,8,0.1
-municipio,SÃO CAITANO,8,0.1
-municipio,250750 | JOÃO PESSOA,8,0.1
-municipio,355100 | SÃO VICENTE,8,0.1
-municipio,431740 | SANTIAGO,8,0.1
-municipio,291360 | ILHÉUS,8,0.1
-municipio,311340 | CARATINGA,8,0.1
-municipio,4113700 | LONDRINA,8,0.1
-municipio,4302105 | BENTO GONÇALVES,8,0.1
-municipio,2307601 | LIMOEIRO DO NORTE,8,0.1
-municipio,4124020 | SANTA TEREZA DO OESTE,8,0.1
-municipio,2503704 | CAJAZEIRAS,8,0.1
-municipio,3509700 | CAMPOS DO JORDÃO,8,0.1
-municipio,4109807 | IBIPORÃ,8,0.1
-municipio,3541604 | PROMISSÃO,8,0.1
-municipio,5200258 | ÁGUAS LINDAS DE GOIÁS,8,0.1
-municipio,3525300 | JAÚ,8,0.1
-municipio,2308005 | MASSAPÊ,8,0.1
-municipio,BRASÍLIA,7,0.08
-municipio,CAMPO GRANDE,7,0.08
-municipio,PORTO ALEGRE,7,0.08
-municipio,NOVA BELÉM,7,0.08
-municipio,PIRACICABA,7,0.08
-municipio,ITANHOMI,7,0.08
-municipio,2701704 | CAPELA,7,0.08
-municipio,3545407 | SALTO GRANDE,7,0.08
-municipio,3543402 | RIBEIRÃO PRETO,7,0.08
-municipio,DIVINOLÂNDIA DE MINAS,6,0.07
-municipio,320420 | PIÚMA,6,0.07
-municipio,330390 | PETRÓPOLIS,6,0.07
-municipio,350130 | ÁLVARES MACHADO,6,0.07
-municipio,150220 | CAPANEMA,6,0.07
-municipio,412402 | SANTA TEREZA DO OESTE,6,0.07
-municipio,320400 | PANCAS,6,0.07
-municipio,1501808 | BREVES,6,0.07
-municipio,4304507 | CANGUÇU,6,0.07
-municipio,2313203 | TAMBORIL,6,0.07
-municipio,1507904 | SOURE,6,0.07
-municipio,LAGES,5,0.06
-municipio,CABROBÓ,5,0.06
-municipio,MATO LEITÃO,5,0.06
-municipio,ANANINDEUA,5,0.06
-municipio,PORTO VELHO,5,0.06
-municipio,SÃO SEBASTIÃO DO PARAÍSO,5,0.06
-municipio,SÃO LUÍS,5,0.06
-municipio,PEÇANHA,5,0.06
-municipio,RIBEIRÃO PRETO,5,0.06
-municipio,JATAÚBA,5,0.06
-municipio,BERTIOGA,5,0.06
-municipio,DIONÍSIO CERQUEIRA,5,0.06
-municipio,420540 | FLORIANÓPOLIS,5,0.06
-municipio,210945 | RAPOSA,5,0.06
-municipio,420630 | GUABIRUBA,5,0.06
-municipio,351880 | GUARULHOS,5,0.06
-municipio,3201209 | CACHOEIRO DE ITAPEMIRIM,5,0.06
-municipio,5204508 | CALDAS NOVAS,5,0.06
-municipio,5105150 | JUÍNA,5,0.06
-municipio,3169307 | TRÊS CORAÇÕES,5,0.06
-municipio,3151602 | PLANURA,5,0.06
-municipio,3121605 | DIAMANTINA,5,0.06
-municipio,JOÃO PESSOA,4,0.05
-municipio,NATAL,4,0.05
-municipio,PATY DO ALFERES,4,0.05
-municipio,NOVA IGUAÇU,4,0.05
-municipio,316860 | TEÓFILO OTONI,4,0.05
-municipio,260410 | CARUARU,4,0.05
-municipio,350320 | ARARAQUARA,4,0.05
-municipio,230420 | CRATO,4,0.05
-municipio,350950 | CAMPINAS,4,0.05
-municipio,316990 | UBÁ,4,0.05
-municipio,3519709 | IBIÚNA,4,0.05
-municipio,3170107 | UBERABA,4,0.05
-municipio,3303807 | PARATY,4,0.05
-municipio,4109401 | GUARAPUAVA,4,0.05
-municipio,3546801 | SANTA ISABEL,4,0.05
-municipio,2801306 | CAPELA,4,0.05
-municipio,4118402 | PARANAVAÍ,4,0.05
-municipio,3552205 | SOROCABA,4,0.05
-municipio,2409332 | SANTA MARIA,4,0.05
-municipio,2610707 | PAULISTA,4,0.05
-municipio,2105906 | LAGO VERDE,4,0.05
-municipio,3151404 | PITANGUI,4,0.05
-municipio,2305704 | IPAUMIRIM,4,0.05
-municipio,CONCEIÇÃO DO PARÁ,3,0.04
-municipio,PIÚMA,3,0.04
-municipio,MOJI MIRIM,3,0.04
-municipio,ITAPEMIRIM,3,0.04
-municipio,BOA VISTA,3,0.04
-municipio,BELÉM,3,0.04
-municipio,ITAIPÉ,3,0.04
-municipio,CAMBORIÚ,3,0.04
-municipio,TERESINA,3,0.04
-municipio,SÃO LOURENÇO DA MATA,3,0.04
-municipio,412550 | SÃO JOSÉ DOS PINHAIS,3,0.04
-municipio,310670 | BETIM,3,0.04
-municipio,260990 | OURICURI,3,0.04
-municipio,292990 | SEABRA,3,0.04
-municipio,270140 | CAMPO ALEGRE,3,0.04
-municipio,260290 | CABO DE SANTO AGOSTINHO,3,0.04
-municipio,354980 | SÃO JOSÉ DO RIO PRETO,3,0.04
-municipio,3547809 | SANTO ANDRÉ,3,0.04
-municipio,3167202 | SETE LAGOAS,3,0.04
-municipio,4306767 | ELDORADO DO SUL,3,0.04
-municipio,2504009 | CAMPINA GRANDE,3,0.04
-municipio,3502804 | ARAÇATUBA,3,0.04
-municipio,5103403 | CUIABÁ,3,0.04
-municipio,1302900 | MAUÉS,3,0.04
-municipio,4202131 | BELA VISTA DO TOLDO,3,0.04
-municipio,3554102 | TAUBATÉ,3,0.04
-municipio,3202454 | IBATIBA,3,0.04
-municipio,5208707 | GOIÂNIA,3,0.04
-municipio,4313409 | NOVO HAMBURGO,3,0.04
-municipio,PIRAPORA,2,0.02
-municipio,GUARULHOS,2,0.02
-municipio,SÃO CARLOS,2,0.02
-municipio,CAXIAS DO SUL,2,0.02
-municipio,BONÓPOLIS,2,0.02
-municipio,354990 | SÃO JOSÉ DOS CAMPOS,2,0.02
-municipio,354580 | SANTA BÁRBARA DOESTE,2,0.02
-municipio,316292 | SÃO JOAQUIM DE BICAS,2,0.02
-municipio,412710 | TELÊMACO BORBA,2,0.02
-municipio,312770 | GOVERNADOR VALADARES,2,0.02
-municipio,412405 | SANTA TEREZINHA DE ITAIPU,2,0.02
-municipio,261260 | SANTA MARIA DA BOA VISTA,2,0.02
-municipio,314330 | MONTES CLAROS,2,0.02
-municipio,350290 | ARAÇOIABA DA SERRA,2,0.02
-municipio,2302602 | CAMOCIM,2,0.02
-municipio,5206404 | CRIXÁS,2,0.02
-municipio,5201306 | ANICUNS,2,0.02
-municipio,3304904 | SÃO GONÇALO,2,0.02
-municipio,3522307 | ITAPETININGA,2,0.02
-municipio,3525003 | JANDIRA,2,0.02
-municipio,3518800 | GUARULHOS,2,0.02
-municipio,2613305 | SÃO JOAQUIM DO MONTE,2,0.02
-municipio,3553708 | TAQUARITINGA,2,0.02
-municipio,3512407 | CORDEIRÓPOLIS,2,0.02
-municipio,2613909 | SERRA TALHADA,2,0.02
-municipio,4306106 | CRUZ ALTA,2,0.02
-municipio,SÃO DOMINGOS,1,0.01
-municipio,IBIAÍ,1,0.01
-municipio,SÃO JOSÉ DOS CAMPOS,1,0.01
-municipio,MEDIANEIRA,1,0.01
-municipio,PONTA PORÃ,1,0.01
-municipio,432180 | TRÊS DE MAIO,1,0.01
-municipio,410550 | CIANORTE,1,0.01
-municipio,520140 | APARECIDA DE GOIÂNIA,1,0.01
-municipio,293290 | VALENÇA,1,0.01
-municipio,431690 | SANTA MARIA,1,0.01
-municipio,421660 | SÃO JOSÉ,1,0.01
-municipio,412770 | TOLEDO,1,0.01
-municipio,1507003 | SANTO ANTÔNIO DO TAUÁ,1,0.01
-municipio,2412559 | SÃO MIGUEL DO GOSTOSO,1,0.01
+pais,GB | REINO UNIDO,9,0.71
+pais,BQ | PAÍSES BAIXOS CARIBENHOS,6,0.48
+pais,AR | ARGENTINA,6,0.48
+pais,PT | PORTUGAL,6,0.48
+pais,US | ESTADOS UNIDOS,6,0.48
+pais,TH | TAILÂNDIA,5,0.4
+pais,MM | MIANMAR (BIRMÂNIA),5,0.4
+pais,FR | FRANÇA,4,0.32
+pais,CH | SUÍÇA,4,0.32
+pais,NL | PAÍSES BAIXOS,3,0.24
+pais,MX | MÉXICO,3,0.24
+pais,KH | CAMBOJA,3,0.24
+pais,DE | ALEMANHA,2,0.16
+pais,ESTADOS UNIDOS,1,0.08
+pais,IN | ÍNDIA,1,0.08
+pais,PANAMÁ,1,0.08
+pais,FRANÇA,1,0.08
+pais,ALEMANHA,1,0.08
+pais,CN | CHINA,1,0.08
+pais,AU | AUSTRÁLIA,1,0.08
+pais,IT | ITÁLIA,1,0.08
+pais,ES | ESPANHA,1,0.08
+pais,CL | CHILE,1,0.08
+pais,AE | EMIRADOS ÁRABES UNIDOS,1,0.08
+pais,SR | SURINAME,1,0.08
+pais,ZA | ÁFRICA DO SUL,1,0.08
+uf,SE,9,0.71
+uf,PB,7,0.55
+uf,MT,7,0.55
+uf,RO,7,0.55
+uf,MA,6,0.48
+uf,TO,2,0.16
+uf,ATENDIMENTO INTERROMPIDO,2,0.16
+uf,AL,2,0.16
+uf,AP,1,0.08
+uf,PI,1,0.08
+municipio,1200401 | RIO BRANCO,9,0.71
+municipio,230440 | FORTALEZA,9,0.71
+municipio,3530607 | MOGI DAS CRUZES,9,0.71
+municipio,3516309 | FRANCISCO MORATO,9,0.71
+municipio,JUIZ DE FORA,9,0.71
+municipio,1302603 | MANAUS,8,0.63
+municipio,RIO DE JANEIRO,8,0.63
+municipio,GOIÂNIA,8,0.63
+municipio,2611606 | RECIFE,7,0.55
+municipio,4106902 | CURITIBA,7,0.55
+municipio,3530706 | MOGI GUAÇU,7,0.55
+municipio,140010 | BOA VISTA,7,0.55
+municipio,1501402 | BELÉM,7,0.55
+municipio,353060 | MOGI DAS CRUZES,6,0.48
+municipio,4103701 | CAMBÉ,6,0.48
+municipio,290720 | CASA NOVA,6,0.48
+municipio,320500 | SERRA,6,0.48
+municipio,4322509 | VACARIA,6,0.48
+municipio,430120 | ARROIO DO TIGRE,6,0.48
+municipio,530010 | BRASÍLIA,5,0.4
+municipio,2800308 | ARACAJU,5,0.4
+municipio,MANAUS,5,0.4
+municipio,420240 | BLUMENAU,5,0.4
+municipio,5201405 | APARECIDA DE GOIÂNIA,5,0.4
+municipio,4314902 | PORTO ALEGRE,5,0.4
+municipio,292740 | SALVADOR,5,0.4
+municipio,3205002 | SERRA,5,0.4
+municipio,354870 | SÃO BERNARDO DO CAMPO,5,0.4
+municipio,SÃO JOSÉ DO RIO PRETO,5,0.4
+municipio,4205407 | FLORIANÓPOLIS,5,0.4
+municipio,CAMPOS DOS GOYTACAZES,5,0.4
+municipio,BELO HORIZONTE,5,0.4
+municipio,410690 | CURITIBA,4,0.32
+municipio,421580 | SÃO BENTO DO SUL,4,0.32
+municipio,3506003 | BAURU,4,0.32
+municipio,3106705 | BETIM,4,0.32
+municipio,2304202 | CRATO,4,0.32
+municipio,3303500 | NOVA IGUAÇU,4,0.32
+municipio,2304400 | FORTALEZA,4,0.32
+municipio,330490 | SÃO GONÇALO,4,0.32
+municipio,4323002 | VIAMÃO,4,0.32
+municipio,4312401 | MONTENEGRO,4,0.32
+municipio,5002704 | CAMPO GRANDE,4,0.32
+municipio,2604106 | CARUARU,4,0.32
+municipio,ASSARÉ,4,0.32
+municipio,3301702 | DUQUE DE CAXIAS,4,0.32
+municipio,5208707 | GOIÂNIA,3,0.24
+municipio,291840 | JUAZEIRO,3,0.24
+municipio,CAMPINAS,3,0.24
+municipio,3201308 | CARIACICA,3,0.24
+municipio,4104006 | CAMPINA GRANDE DO SUL,3,0.24
+municipio,4304507 | CANGUÇU,3,0.24
+municipio,1100023 | ARIQUEMES,3,0.24
+municipio,GOVERNADOR VALADARES,3,0.24
+municipio,313670 | JUIZ DE FORA,3,0.24
+municipio,330455 | RIO DE JANEIRO,3,0.24
+municipio,354850 | SANTOS,3,0.24
+municipio,1100403 | ALTO PARAÍSO,3,0.24
+municipio,CRATO,3,0.24
+municipio,5102603 | CAMPINÁPOLIS,3,0.24
+municipio,3103504 | ARAGUARI,3,0.24
+municipio,3503208 | ARARAQUARA,3,0.24
+municipio,210667 | MILAGRES DO MARANHÃO,3,0.24
+municipio,3144805 | NOVA LIMA,3,0.24
+municipio,1400100 | BOA VISTA,3,0.24
+municipio,354980 | SÃO JOSÉ DO RIO PRETO,3,0.24
+municipio,CURITIBA,3,0.24
+municipio,3303203 | NILÓPOLIS,2,0.16
+municipio,3518800 | GUARULHOS,2,0.16
+municipio,BRASÍLIA,2,0.16
+municipio,2801306 | CAPELA,2,0.16
+municipio,2308005 | MASSAPÊ,2,0.16
+municipio,1200138 | BUJARI,2,0.16
+municipio,291080 | FEIRA DE SANTANA,2,0.16
+municipio,1713809 | PALMEIRAS DO TOCANTINS,2,0.16
+municipio,NOVA BELÉM,2,0.16
+municipio,350290 | ARAÇOIABA DA SERRA,2,0.16
+municipio,5201108 | ANÁPOLIS,2,0.16
+municipio,3131307 | IPATINGA,2,0.16
+municipio,430310 | CACHOEIRINHA,2,0.16
+municipio,430760 | ESTÂNCIA VELHA,2,0.16
+municipio,354580 | SANTA BÁRBARA DOESTE,2,0.16
+municipio,3203320 | MARATAÍZES,2,0.16
+municipio,CAMPO GRANDE,2,0.16
+municipio,3525508 | JOANÓPOLIS,2,0.16
+municipio,2312403 | SÃO GONÇALO DO AMARANTE,2,0.16
+municipio,150220 | CAPANEMA,2,0.16
+municipio,3505609 | BARRINHA,2,0.16
+municipio,2405801 | JOÃO CÂMARA,2,0.16
+municipio,431740 | SANTIAGO,2,0.16
+municipio,4307906 | FARROUPILHA,2,0.16
+municipio,4124020 | SANTA TEREZA DO OESTE,2,0.16
+municipio,3549805 | SÃO JOSÉ DO RIO PRETO,2,0.16
+municipio,2602308 | BONITO,2,0.16
+municipio,4113700 | LONDRINA,2,0.16
+municipio,2307601 | LIMOEIRO DO NORTE,2,0.16
+municipio,330330 | NITERÓI,2,0.16
+municipio,SALVADOR,2,0.16
+municipio,3505708 | BARUERI,2,0.16
+municipio,3515004 | EMBU DAS ARTES,2,0.16
+municipio,3509700 | CAMPOS DO JORDÃO,2,0.16
+municipio,3513801 | DIADEMA,2,0.16
+municipio,261260 | SANTA MARIA DA BOA VISTA,2,0.16
+municipio,355100 | SÃO VICENTE,2,0.16
+municipio,3306107 | VALENÇA,2,0.16
+municipio,ESPÍRITO SANTO DO TURVO,2,0.16
+municipio,ATENDIMENTO INTERROMPIDO,2,0.16
+municipio,3543402 | RIBEIRÃO PRETO,2,0.16
+municipio,2612000 | SAIRÉ,2,0.16
+municipio,4204608 | CRICIÚMA,2,0.16
+municipio,330520 | SÃO PEDRO DA ALDEIA,2,0.16
+municipio,SÃO BERNARDO DO CAMPO,2,0.16
+municipio,4108403 | FRANCISCO BELTRÃO,2,0.16
+municipio,260410 | CARUARU,2,0.16
+municipio,3202405 | GUARAPARI,2,0.16
+municipio,3548708 | SÃO BERNARDO DO CAMPO,2,0.16
+municipio,3509502 | CAMPINAS,2,0.16
+municipio,316990 | UBÁ,2,0.16
+municipio,SÃO PEDRO DA ALDEIA,2,0.16
+municipio,5103403 | CUIABÁ,2,0.16
+municipio,412402 | SANTA TEREZA DO OESTE,2,0.16
+municipio,2313203 | TAMBORIL,2,0.16
+municipio,2507507 | JOÃO PESSOA,2,0.16
+municipio,316292 | SÃO JOAQUIM DE BICAS,1,0.08
+municipio,4215000 | RIO NEGRINHO,1,0.08
+municipio,2504009 | CAMPINA GRANDE,1,0.08
+municipio,3525300 | JAÚ,1,0.08
+municipio,3170107 | UBERABA,1,0.08
+municipio,3205200 | VILA VELHA,1,0.08
+municipio,CAMALAÚ,1,0.08
+municipio,2503704 | CAJAZEIRAS,1,0.08
+municipio,GUARULHOS,1,0.08
+municipio,4313409 | NOVO HAMBURGO,1,0.08
+municipio,2905701 | CAMAÇARI,1,0.08
+municipio,IBIAÍ,1,0.08
+municipio,3151602 | PLANURA,1,0.08
+municipio,CONCEIÇÃO DO PARÁ,1,0.08
+municipio,5106828 | PORTO ESPERIDIÃO,1,0.08
+municipio,431690 | SANTA MARIA,1,0.08
+municipio,311340 | CARATINGA,1,0.08
+municipio,AQUIDABÃ,1,0.08
+municipio,PATY DO ALFERES,1,0.08
+municipio,260290 | CABO DE SANTO AGOSTINHO,1,0.08
+municipio,4122404 | ROLÂNDIA,1,0.08
+municipio,320420 | PIÚMA,1,0.08
+municipio,351880 | GUARULHOS,1,0.08
+municipio,420420 | CHAPECÓ,1,0.08
+municipio,3303807 | PARATY,1,0.08
+municipio,SÃO JOSÉ DOS CAMPOS,1,0.08
+municipio,ITAIPÉ,1,0.08
+municipio,350950 | CAMPINAS,1,0.08
+municipio,4202131 | BELA VISTA DO TOLDO,1,0.08
+municipio,412550 | SÃO JOSÉ DOS PINHAIS,1,0.08
+municipio,292990 | SEABRA,1,0.08
+municipio,NOVA IGUAÇU,1,0.08
+municipio,CAXIAS DO SUL,1,0.08
+municipio,4302105 | BENTO GONÇALVES,1,0.08
+municipio,3522307 | ITAPETININGA,1,0.08
+municipio,5201306 | ANICUNS,1,0.08
+municipio,4109807 | IBIPORÃ,1,0.08
+municipio,432180 | TRÊS DE MAIO,1,0.08
+municipio,350130 | ÁLVARES MACHADO,1,0.08
+municipio,350320 | ARARAQUARA,1,0.08
+municipio,2305704 | IPAUMIRIM,1,0.08
+municipio,293290 | VALENÇA,1,0.08
+municipio,210945 | RAPOSA,1,0.08
+municipio,SÃO CAITANO,1,0.08
+municipio,412710 | TELÊMACO BORBA,1,0.08
+municipio,3304904 | SÃO GONÇALO,1,0.08
+municipio,3516200 | FRANCA,1,0.08
+municipio,2610707 | PAULISTA,1,0.08
+municipio,4306106 | CRUZ ALTA,1,0.08
+municipio,2302602 | CAMOCIM,1,0.08
+municipio,352310 | ITAQUAQUECETUBA,1,0.08
+municipio,3203205 | LINHARES,1,0.08
+municipio,1507904 | SOURE,1,0.08
+municipio,260990 | OURICURI,1,0.08
+municipio,3504107 | ATIBAIA,1,0.08
+municipio,5007703 | SETE QUEDAS,1,0.08
+municipio,3541604 | PROMISSÃO,1,0.08
+municipio,RIBEIRÃO PRETO,1,0.08
+municipio,2409332 | SANTA MARIA,1,0.08
+municipio,SÃO DOMINGOS,1,0.08
+municipio,3201209 | CACHOEIRO DE ITAPEMIRIM,1,0.08
+municipio,CAMBORIÚ,1,0.08
+municipio,3502804 | ARAÇATUBA,1,0.08
+municipio,1600105 | AMAPÁ,1,0.08
+municipio,1505700 | PONTA DE PEDRAS,1,0.08
+municipio,SÃO LUÍS,1,0.08
+municipio,PORTO VELHO,1,0.08
+municipio,3511607 | CESÁRIO LANGE,1,0.08
+municipio,DIONÍSIO CERQUEIRA,1,0.08
+municipio,1302900 | MAUÉS,1,0.08
+municipio,PONTA PORÃ,1,0.08
+municipio,NATAL,1,0.08
+municipio,230420 | CRATO,1,0.08
+municipio,3512407 | CORDEIRÓPOLIS,1,0.08
+municipio,2105906 | LAGO VERDE,1,0.08
+municipio,ITANHOMI,1,0.08
+municipio,3553708 | TAQUARITINGA,1,0.08
+municipio,314330 | MONTES CLAROS,1,0.08
+municipio,CABROBÓ,1,0.08
+municipio,3127701 | GOVERNADOR VALADARES,1,0.08
+municipio,2910800 | FEIRA DE SANTANA,1,0.08
+municipio,BONÓPOLIS,1,0.08
+municipio,3545407 | SALTO GRANDE,1,0.08
+municipio,310670 | BETIM,1,0.08
+municipio,ANANINDEUA,1,0.08
+municipio,PIÚMA,1,0.08
+municipio,3170701 | VARGINHA,1,0.08
+municipio,4109401 | GUARAPUAVA,1,0.08
+municipio,291360 | ILHÉUS,1,0.08
+municipio,3552205 | SOROCABA,1,0.08
+municipio,PORTO ALEGRE,1,0.08
+municipio,4207007 | IÇARA,1,0.08
+municipio,SÃO LOURENÇO DA MATA,1,0.08
+municipio,2914802 | ITABUNA,1,0.08
+municipio,5200258 | ÁGUAS LINDAS DE GOIÁS,1,0.08
+municipio,3525904 | JUNDIAÍ,1,0.08
+municipio,5105150 | JUÍNA,1,0.08
+municipio,LAGES,1,0.08
+municipio,PAPANDUVA,1,0.08
+municipio,5206404 | CRIXÁS,1,0.08
+municipio,PIRACICABA,1,0.08
+municipio,MOJI MIRIM,1,0.08
+municipio,3167202 | SETE LAGOAS,1,0.08
+municipio,3202454 | IBATIBA,1,0.08
+municipio,1501808 | BREVES,1,0.08
+municipio,MEDIANEIRA,1,0.08
+municipio,BOA VISTA,1,0.08
+municipio,2414407 | TOUROS,1,0.08
+municipio,ITAPEMIRIM,1,0.08
+municipio,SÃO SEBASTIÃO DO PARAÍSO,1,0.08
+municipio,4209102 | JOINVILLE,1,0.08
+municipio,420540 | FLORIANÓPOLIS,1,0.08
+municipio,3519709 | IBIÚNA,1,0.08
+municipio,410550 | CIANORTE,1,0.08
+municipio,320400 | PANCAS,1,0.08
+municipio,2701704 | CAPELA,1,0.08
+municipio,431215 | MATO LEITÃO,1,0.08
+municipio,130380 | SÃO GABRIEL DA CACHOEIRA,1,0.08
+municipio,4306767 | ELDORADO DO SUL,1,0.08
+municipio,4125605 | SÃO MATEUS DO SUL,1,0.08
+municipio,ARROIO GRANDE,1,0.08
+municipio,PEÇANHA,1,0.08
+municipio,BERTIOGA,1,0.08
+municipio,3547809 | SANTO ANDRÉ,1,0.08
+municipio,250750 | JOÃO PESSOA,1,0.08
+municipio,431490 | PORTO ALEGRE,1,0.08
+municipio,412770 | TOLEDO,1,0.08
+municipio,4118402 | PARANAVAÍ,1,0.08
+municipio,JATAÚBA,1,0.08
+municipio,420630 | GUABIRUBA,1,0.08
+municipio,2613305 | SÃO JOAQUIM DO MONTE,1,0.08
+municipio,270140 | CAMPO ALEGRE,1,0.08
+municipio,412405 | SANTA TEREZINHA DE ITAIPU,1,0.08
+municipio,PARATI,1,0.08
+municipio,520140 | APARECIDA DE GOIÂNIA,1,0.08
+municipio,354990 | SÃO JOSÉ DOS CAMPOS,1,0.08
+municipio,JOÃO PESSOA,1,0.08
+municipio,BELÉM,1,0.08
+municipio,SUMARÉ,1,0.08
+municipio,3151404 | PITANGUI,1,0.08
+municipio,1507003 | SANTO ANTÔNIO DO TAUÁ,1,0.08
+municipio,SÃO CARLOS,1,0.08
+municipio,350760 | BRAGANÇA PAULISTA,1,0.08
+municipio,5204508 | CALDAS NOVAS,1,0.08
+municipio,2613909 | SERRA TALHADA,1,0.08
+municipio,312770 | GOVERNADOR VALADARES,1,0.08
+municipio,RIO NOVO DO SUL,1,0.08
+municipio,316860 | TEÓFILO OTONI,1,0.08
+municipio,PIRAPORA,1,0.08
+municipio,MATO LEITÃO,1,0.08
+municipio,3525003 | JANDIRA,1,0.08
+municipio,2412559 | SÃO MIGUEL DO GOSTOSO,1,0.08
+municipio,IRECÊ,1,0.08
+municipio,421660 | SÃO JOSÉ,1,0.08
+municipio,3546801 | SANTA ISABEL,1,0.08
+municipio,TERESINA,1,0.08
+municipio,3547304 | SANTANA DE PARNAÍBA,1,0.08
+municipio,DIVINOLÂNDIA DE MINAS,1,0.08
+municipio,JANDIRA,1,0.08
+municipio,5005608 | MIRANDA,1,0.08
+municipio,3169307 | TRÊS CORAÇÕES,1,0.08
+municipio,3554102 | TAUBATÉ,1,0.08
+municipio,BATAGUASSU,1,0.08
+municipio,330390 | PETRÓPOLIS,1,0.08
+municipio,3121605 | DIAMANTINA,1,0.08
 genero_da_vitima,INTERSEXO,33,0.39
-orientacao_sexual_da_vitima,PESSOA TRANS.TRANSEXUAL,36,0.43
-orientacao_sexual_da_vitima,PESSOA TRANS.TRAVESTI,32,0.38
-orientacao_sexual_da_vitima,HOMOSSEXUAL.LÉSBICA,18,0.21
-orientacao_sexual_da_vitima,PESSOA TRANS.TRANSGÊNERO,15,0.18
-orientacao_sexual_da_vitima,OUTRO,5,0.06
-faixa_etaria_da_vitima_recodificada,Pessoa idosa (60 anos ou mais),33,0.39
-faixa_etaria_da_vitima_recodificada,Vida intrauterina,13,0.15
-nacionalidade_da_vitima_nome,ARGENTINA,38,0.45
-nacionalidade_da_vitima_nome,BOLÍVIA,34,0.4
-nacionalidade_da_vitima_nome,PERU,18,0.21
-nacionalidade_da_vitima_nome,PANAMÁ,17,0.2
-nacionalidade_da_vitima_nome,ALEMANHA,15,0.18
-nacionalidade_da_vitima_nome,VENEZUELA,15,0.18
-nacionalidade_da_vitima_nome,ÁFRICA DO SUL,5,0.06
+orientacao_sexual_da_vitima,PESSOA TRANS.TRANSEXUAL,5,0.4
+orientacao_sexual_da_vitima,PESSOA TRANS.TRANSGÊNERO,5,0.4
+orientacao_sexual_da_vitima,BISSEXUAL,4,0.32
+orientacao_sexual_da_vitima,PESSOA TRANS.TRAVESTI,3,0.24
+orientacao_sexual_da_vitima,OUTRO,2,0.16
+orientacao_sexual_da_vitima,HOMOSSEXUAL.LÉSBICA,2,0.16
+faixa_etaria_da_vitima_agrupada,Pessoa idosa (60 anos ou mais),33,0.39
+faixa_etaria_da_vitima_agrupada,Vida intrauterina,13,0.15
+nacionalidade_da_vitima_nome,ARGENTINA,7,0.55
+nacionalidade_da_vitima_nome,PERU,3,0.24
+nacionalidade_da_vitima_nome,BOLÍVIA,3,0.24
+nacionalidade_da_vitima_nome,VENEZUELA,2,0.16
+nacionalidade_da_vitima_nome,PANAMÁ,1,0.08
+nacionalidade_da_vitima_nome,ÁFRICA DO SUL,1,0.08
+nacionalidade_da_vitima_nome,ALEMANHA,1,0.08
 deficiencia_da_vitima,NÃO INFORMADO,34,0.4
 deficiencia_da_vitima,MENTAL/INTELECTUAL,32,0.38
 deficiencia_da_vitima,AUTISMO,12,0.14
 deficiencia_da_vitima,FÍSICA/MOTORA,3,0.04
 deficiencia_da_vitima,AUDITIVA/SURDEZ,2,0.02
 genero_do_suspeito,INTERSEXO,38,0.45
-orientacao_sexual_do_suspeito,HOMOSSEXUAL.LÉSBICA,39,0.46
-orientacao_sexual_do_suspeito,HOMOSSEXUAL.GAY,35,0.42
-orientacao_sexual_do_suspeito,BISSEXUAL,26,0.31
-orientacao_sexual_do_suspeito,PESSOA TRANS.TRAVESTI,18,0.21
-orientacao_sexual_do_suspeito,OUTRO,9,0.11
-orientacao_sexual_do_suspeito,HOMOSSEXUAL,4,0.05
-orientacao_sexual_do_suspeito,PESSOA TRANS.TRANSGÊNERO,4,0.05
-orientacao_sexual_do_suspeito,PESSOA TRANS.TRANSEXUAL,3,0.04
-faixa_etaria_do_suspeito,75 A 79 ANOS,28,0.33
-faixa_etaria_do_suspeito,IDOSO IDADE NÃO INFORMADA,23,0.27
-faixa_etaria_do_suspeito,18 A 19 ANOS,20,0.24
-faixa_etaria_do_suspeito,16 ANOS,12,0.14
-faixa_etaria_do_suspeito,80 A 84 ANOS,10,0.12
-faixa_etaria_do_suspeito,CRIANÇA/ADOLESCENTE IDADE NÃO INFORMADA,8,0.1
-suspeito_nacionalidade_nome,MIANMAR (BIRMÂNIA),41,0.49
-suspeito_nacionalidade_nome,FRANÇA,26,0.31
-suspeito_nacionalidade_nome,ARGENTINA,24,0.29
-suspeito_nacionalidade_nome,CHINA,24,0.29
-suspeito_nacionalidade_nome,PANAMÁ,20,0.24
-suspeito_nacionalidade_nome,REINO UNIDO,19,0.23
-suspeito_nacionalidade_nome,PERU,6,0.07
-suspeito_nacionalidade_nome,ESTADOS UNIDOS,5,0.06
-suspeito_nacionalidade_nome,ARMÊNIA,5,0.06
-suspeito_nacionalidade_nome,PAÍSES BAIXOS,5,0.06
-suspeito_nacionalidade_nome,ALEMANHA,4,0.05
-suspeito_nacionalidade_nome,NIGÉRIA,3,0.04
-suspeito_nacionalidade_nome,HAITI,3,0.04
-suspeito_nacionalidade_nome,BOLÍVIA,2,0.02
-suspeito_nacionalidade_nome,VENEZUELA,2,0.02
-suspeito_nacionalidade_nome,GUINÉ-BISSAU,1,0.01
+orientacao_sexual_do_suspeito,HOMOSSEXUAL.LÉSBICA,7,0.55
+orientacao_sexual_do_suspeito,HOMOSSEXUAL.GAY,5,0.4
+orientacao_sexual_do_suspeito,BISSEXUAL,3,0.24
+orientacao_sexual_do_suspeito,PESSOA TRANS.TRAVESTI,2,0.16
+orientacao_sexual_do_suspeito,HOMOSSEXUAL,1,0.08
+orientacao_sexual_do_suspeito,PESSOA TRANS.TRANSGÊNERO,1,0.08
+orientacao_sexual_do_suspeito,PESSOA TRANS.TRANSEXUAL,1,0.08
+orientacao_sexual_do_suspeito,OUTRO,1,0.08
+faixa_etaria_do_suspeito_agrupada,Adolescente (12 a 17 anos),12,0.14
+faixa_etaria_do_suspeito_agrupada,Criança ou adolescente (idade não informada),8,0.1
+suspeito_nacionalidade_nome,ITÁLIA,6,0.48
+suspeito_nacionalidade_nome,ARGENTINA,6,0.48
+suspeito_nacionalidade_nome,MIANMAR (BIRMÂNIA),4,0.32
+suspeito_nacionalidade_nome,ALEMANHA,2,0.16
+suspeito_nacionalidade_nome,FRANÇA,2,0.16
+suspeito_nacionalidade_nome,PANAMÁ,2,0.16
+suspeito_nacionalidade_nome,VENEZUELA,1,0.08
+suspeito_nacionalidade_nome,GUINÉ-BISSAU,1,0.08
+suspeito_nacionalidade_nome,NIGÉRIA,1,0.08
+suspeito_nacionalidade_nome,ARMÊNIA,1,0.08
+suspeito_nacionalidade_nome,HAITI,1,0.08
+suspeito_nacionalidade_nome,ESTADOS UNIDOS,1,0.08
+suspeito_nacionalidade_nome,BOLÍVIA,1,0.08
+suspeito_nacionalidade_nome,PERU,1,0.08
+suspeito_nacionalidade_nome,PAÍSES BAIXOS,1,0.08
+suspeito_nacionalidade_nome,REINO UNIDO,1,0.08
+suspeito_nacionalidade_nome,CHINA,1,0.08
 deficiencia_do_suspeito,NÃO INFORMADO,26,0.31
 deficiencia_do_suspeito,FÍSICA/MOTORA,3,0.04
 deficiencia_do_suspeito,MENTAL/INTELECTUAL,2,0.02
@@ -496,7 +508,8 @@ suspeito_preso,TEMPORÁRIA,30,0.36
 suspeito_preso,PREVENTIVA,10,0.12
 suspeito_preso,PENA,4,0.05
 suspeito_preso,PENA (SEMI-ABERTO),4,0.05
-natureza_juridica_do_suspeito,FAMÍLIA,12,0.14
+natureza_juridica_do_suspeito,COMUNIDADE,9,0.71
+natureza_juridica_do_suspeito,FAMÍLIA,2,0.16
 violacao_subespecie,RESTRINGIR A LOCOMOÇÃO DE TRABALHADOR EM RAZÃO DE DÍVIDA,36,0.43
 violacao_subespecie,ABUSO/IMPORTUNAÇÃO SEXUAL PSÍQUICA,14,0.17
 violacao_subespecie,INCITAÇÃO OU CONSTRANGIMENTO A COMPORTAMENTOS NÃO COERENTES COM OS DIREITOS HUMANOS,13,0.15

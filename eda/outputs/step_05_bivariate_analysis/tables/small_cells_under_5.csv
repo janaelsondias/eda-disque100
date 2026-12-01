@@ -1,25 +1,23 @@
 ﻿pair,row_category,column_category,count
-violacao_especie × faixa_etaria_da_vitima,AMEAÇA OU COAÇÃO,17 ANOS,2
-violacao_especie × faixa_etaria_da_vitima,AMEAÇA OU COAÇÃO,MENOS DE 01 ANO,1
-violacao_especie × faixa_etaria_da_vitima,CONDIÇÃO ANÁLOGA À DE ESCRAVO,12 ANOS,3
-violacao_especie × faixa_etaria_da_vitima,CONDIÇÃO ANÁLOGA À DE ESCRAVO,13 ANOS,4
-violacao_especie × faixa_etaria_da_vitima,CONSTRANGIMENTO,17 ANOS,4
-violacao_especie × faixa_etaria_da_vitima,CONSTRANGIMENTO,45 A 49 ANOS,2
-violacao_especie × faixa_etaria_da_vitima,CONSTRANGIMENTO,MENOS DE 01 ANO,3
-violacao_especie × faixa_etaria_da_vitima,EXPOSIÇÃO,18 A 19 ANOS,2
-violacao_especie × faixa_etaria_da_vitima,EXPOSIÇÃO,45 A 49 ANOS,4
-violacao_especie × faixa_etaria_da_vitima,FÍSICA,45 A 49 ANOS,1
-violacao_especie × faixa_etaria_da_vitima,MAUS TRATOS,13 ANOS,1
-violacao_especie × faixa_etaria_da_vitima,MAUS TRATOS,18 A 19 ANOS,1
-violacao_especie × faixa_etaria_da_vitima,NEGLIGÊNCIA,13 ANOS,3
-violacao_especie × faixa_etaria_da_vitima,NEGLIGÊNCIA,45 A 49 ANOS,4
-violacao_especie × faixa_etaria_da_vitima,OUTROS,12 ANOS,3
-violacao_especie × faixa_etaria_da_vitima,OUTROS,14 ANOS,4
-violacao_especie × faixa_etaria_da_vitima,OUTROS,16 ANOS,1
-violacao_especie × faixa_etaria_da_vitima,SEQUESTRO,MENOS DE 01 ANO,3
-violacao_especie × faixa_etaria_da_vitima,TRÁFICO DE CRIANÇAS,20 A 24 ANOS,4
-violacao_especie × faixa_etaria_da_vitima,TRÁFICO DE MULHERES,15 ANOS,4
-violacao_especie × faixa_etaria_da_vitima,TRÁFICO DE MULHERES,45 A 49 ANOS,1
+violacao_especie × faixa_etaria_da_vitima_recodificada,AMEAÇA OU COAÇÃO,Pessoa idosa (60 anos ou mais),2
+violacao_especie × faixa_etaria_da_vitima_recodificada,AMEAÇA OU COAÇÃO,Vida intrauterina,2
+violacao_especie × faixa_etaria_da_vitima_recodificada,CONDIÇÃO ANÁLOGA À DE ESCRAVO,Criança (7 a 11 anos),2
+violacao_especie × faixa_etaria_da_vitima_recodificada,CONDIÇÃO ANÁLOGA À DE ESCRAVO,Pessoa idosa (60 anos ou mais),4
+violacao_especie × faixa_etaria_da_vitima_recodificada,CONDIÇÃO ANÁLOGA À DE ESCRAVO,Primeira infância (0 a 6 anos),1
+violacao_especie × faixa_etaria_da_vitima_recodificada,CONSTRANGIMENTO,Pessoa idosa (60 anos ou mais),1
+violacao_especie × faixa_etaria_da_vitima_recodificada,CONSTRANGIMENTO,Vida intrauterina,1
+violacao_especie × faixa_etaria_da_vitima_recodificada,EXPOSIÇÃO,Pessoa idosa (60 anos ou mais),2
+violacao_especie × faixa_etaria_da_vitima_recodificada,EXPOSIÇÃO DE RISCO À SAÚDE,Pessoa idosa (60 anos ou mais),2
+violacao_especie × faixa_etaria_da_vitima_recodificada,MAUS TRATOS,Pessoa idosa (60 anos ou mais),1
+violacao_especie × faixa_etaria_da_vitima_recodificada,NEGLIGÊNCIA,Pessoa idosa (60 anos ou mais),2
+violacao_especie × faixa_etaria_da_vitima_recodificada,OTHER,Vida intrauterina,4
+violacao_especie × faixa_etaria_da_vitima_recodificada,OUTROS,Pessoa idosa (60 anos ou mais),1
+violacao_especie × faixa_etaria_da_vitima_recodificada,OUTROS,Vida intrauterina,1
+violacao_especie × faixa_etaria_da_vitima_recodificada,TORTURA PSÍQUICA,Pessoa idosa (60 anos ou mais),2
+violacao_especie × faixa_etaria_da_vitima_recodificada,TRÁFICO DE MULHERES,Criança (7 a 11 anos),2
+violacao_especie × faixa_etaria_da_vitima_recodificada,TRÁFICO DE MULHERES,Pessoa idosa (60 anos ou mais),3
+violacao_especie × faixa_etaria_da_vitima_recodificada,TRÁFICO DE PESSOAS,Pessoa idosa (60 anos ou mais),2
+violacao_especie × faixa_etaria_da_vitima_recodificada,TRÁFICO DE PESSOAS,Vida intrauterina,4
 violacao_especie × genero_da_vitima,CONSTRANGIMENTO,INTERSEXO,1
 violacao_especie × genero_da_vitima,EXPOSIÇÃO DE RISCO À SAÚDE,INTERSEXO,1
 violacao_especie × genero_da_vitima,FÍSICA,INTERSEXO,3
@@ -62,30 +60,15 @@ violacao_especie × grupo_vulneravel,TRÁFICO DE MULHERES,VIOLÊNCIA CONTRA PESS
 violacao_especie × grupo_vulneravel,TRÁFICO DE MULHERES,VIOLÊNCIA CONTRA POPULAÇÃO LGBTQIA+,3
 violacao_especie × grupo_vulneravel,TRÁFICO DE PESSOAS,VIOLÊNCIA CONTRA PESSOA EM SITUAÇÃO DE RUA,4
 violacao_especie × grupo_vulneravel,TRÁFICO DE PESSOAS,VIOLÊNCIA CONTRA PESSOA IDOSA,4
-violacao_especie × relacao_vitima_suspeito,AMEAÇA OU COAÇÃO,AVÔ(Ó),2
-violacao_especie × relacao_vitima_suspeito,AMEAÇA OU COAÇÃO,LÍDER RELIGIOSO(A),1
-violacao_especie × relacao_vitima_suspeito,AMEAÇA OU COAÇÃO,NÃO INFORMADO,3
-violacao_especie × relacao_vitima_suspeito,AMEAÇA OU COAÇÃO,OUTROS FAMILIARES,3
-violacao_especie × relacao_vitima_suspeito,AMEAÇA OU COAÇÃO,PAI,1
-violacao_especie × relacao_vitima_suspeito,CONSTRANGIMENTO,AMIGO(A),2
-violacao_especie × relacao_vitima_suspeito,CONSTRANGIMENTO,PAI,4
-violacao_especie × relacao_vitima_suspeito,EXPOSIÇÃO,AMIGO(A),4
-violacao_especie × relacao_vitima_suspeito,EXPOSIÇÃO,OUTROS FAMILIARES,3
-violacao_especie × relacao_vitima_suspeito,EXPOSIÇÃO DE RISCO À SAÚDE,AVÔ(Ó),4
-violacao_especie × relacao_vitima_suspeito,MAUS TRATOS,AMIGO(A),2
-violacao_especie × relacao_vitima_suspeito,MAUS TRATOS,LÍDER RELIGIOSO(A),1
-violacao_especie × relacao_vitima_suspeito,MAUS TRATOS,VIZINHO(A),3
-violacao_especie × relacao_vitima_suspeito,OUTROS,AMIGO(A),2
-violacao_especie × relacao_vitima_suspeito,OUTROS,NÃO SE APLICA,4
-violacao_especie × relacao_vitima_suspeito,OUTROS,VIZINHO(A),3
-violacao_especie × relacao_vitima_suspeito,SEQUESTRO,EMPREGADOR/PATRÃO (HIERARQUICAMENTE SUPERIOR),2
-violacao_especie × relacao_vitima_suspeito,SEQUESTRO,IRMÃO(Ã),4
-violacao_especie × relacao_vitima_suspeito,SEQUESTRO,VIZINHO(A),1
-violacao_especie × relacao_vitima_suspeito,TRÁFICO DE CRIANÇAS,AMIGO(A),2
-violacao_especie × relacao_vitima_suspeito,TRÁFICO DE CRIANÇAS,EMPREGADOR/PATRÃO (HIERARQUICAMENTE SUPERIOR),2
-violacao_especie × relacao_vitima_suspeito,TRÁFICO DE CRIANÇAS,OUTROS FAMILIARES,4
-violacao_especie × relacao_vitima_suspeito,TRÁFICO DE MULHERES,OUTROS FAMILIARES,3
-violacao_especie × relacao_vitima_suspeito,TRÁFICO DE PESSOAS,CUNHADO(A),1
+violacao_especie × relacao_vitima_suspeito_agrupada,AMEAÇA OU COAÇÃO,PARCEIRO ÍNTIMO,1
+violacao_especie × relacao_vitima_suspeito_agrupada,AMEAÇA OU COAÇÃO,RELAÇÃO INSTITUCIONAL,2
+violacao_especie × relacao_vitima_suspeito_agrupada,EXPOSIÇÃO DE RISCO À SAÚDE,PARCEIRO ÍNTIMO,4
+violacao_especie × relacao_vitima_suspeito_agrupada,FÍSICA,PARCEIRO ÍNTIMO,2
+violacao_especie × relacao_vitima_suspeito_agrupada,MAUS TRATOS,PARCEIRO ÍNTIMO,1
+violacao_especie × relacao_vitima_suspeito_agrupada,NEGLIGÊNCIA,RELAÇÃO INSTITUCIONAL,1
+violacao_especie × relacao_vitima_suspeito_agrupada,SEQUESTRO,AMIGO/CONHECIDO,1
+violacao_especie × relacao_vitima_suspeito_agrupada,SEQUESTRO,PARCEIRO ÍNTIMO,1
+violacao_especie × relacao_vitima_suspeito_agrupada,TRÁFICO DE CRIANÇAS,PARCEIRO ÍNTIMO,1
 violacao_especie × denuncia_emergencial,AMEAÇA OU COAÇÃO,SITUAÇÃO FLAGRANTE,3
 violacao_especie × denuncia_emergencial,CONDIÇÃO ANÁLOGA À DE ESCRAVO,SITUAÇÃO FLAGRANTE,2
 violacao_especie × denuncia_emergencial,CONSTRANGIMENTO,SITUAÇÃO FLAGRANTE,2
@@ -124,38 +107,19 @@ violacao_especie × uf,SEQUESTRO,MS,4
 violacao_especie × uf,TRÁFICO DE CRIANÇAS,MS,3
 violacao_especie × uf,TRÁFICO DE MULHERES,GO,1
 violacao_especie × uf,TRÁFICO DE MULHERES,MS,4
-grupo_vulneravel × faixa_etaria_da_vitima,VIOLAÇÃO DE DIREITOS HUMANOS,18 A 19 ANOS,2
-grupo_vulneravel × faixa_etaria_da_vitima,"VIOLÊNCIA CONTRA CIDADÃO, FAMÍLIA OU COMUNIDADE",CRIANÇA/ADOLESCENTE IDADE NÃO INFORMADA,3
-grupo_vulneravel × faixa_etaria_da_vitima,VIOLÊNCIA CONTRA PESSOA COM DEFICIÊNCIA,12 ANOS,1
-grupo_vulneravel × faixa_etaria_da_vitima,VIOLÊNCIA CONTRA PESSOA COM DEFICIÊNCIA,18 A 19 ANOS,1
-grupo_vulneravel × faixa_etaria_da_vitima,VIOLÊNCIA CONTRA PESSOA EM SITUAÇÃO DE RUA,OTHER,2
-grupo_vulneravel × faixa_etaria_da_vitima,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,18 A 19 ANOS,3
-grupo_vulneravel × faixa_etaria_da_vitima,VIOLÊNCIA CONTRA PESSOA SOCIALMENTE VULNERÁVEL,35 A 39 ANOS,4
-grupo_vulneravel × faixa_etaria_da_vitima,VIOLÊNCIA CONTRA POPULAÇÃO LGBTQIA+,30 A 34 ANOS,3
+grupo_vulneravel × faixa_etaria_da_vitima_recodificada,"VIOLÊNCIA CONTRA CIDADÃO, FAMÍLIA OU COMUNIDADE",Criança ou adolescente (0 a 17 anos),3
+grupo_vulneravel × faixa_etaria_da_vitima_recodificada,VIOLÊNCIA CONTRA PESSOA EM SITUAÇÃO DE RUA,Primeira infância (0 a 6 anos),2
 relacao_vitima_suspeito_agrupada × genero_da_vitima,OUTROS,INTERSEXO,1
-relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,AMIGO/CONHECIDO,16 ANOS,2
-relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,AMIGO/CONHECIDO,18 A 19 ANOS,2
-relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,AMIGO/CONHECIDO,30 A 34 ANOS,2
-relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,AMIGO/CONHECIDO,MENOS DE 01 ANO,4
-relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,PARCEIRO ÍNTIMO,16 ANOS,1
-relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,PARCEIRO ÍNTIMO,30 A 34 ANOS,3
-relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,PARCEIRO ÍNTIMO,CRIANÇA/ADOLESCENTE IDADE NÃO INFORMADA,1
-relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,RELAÇÃO PROFISSIONAL,14 ANOS,2
-relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima,RELAÇÃO PROFISSIONAL,MENOS DE 01 ANO,4
+relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima_recodificada,AMIGO/CONHECIDO,Adolescente (12 a 17 anos),2
+relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima_recodificada,DESCONHECIDO/NÃO INFORMADO,Pessoa idosa (60 anos ou mais),3
+relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima_recodificada,PARCEIRO ÍNTIMO,Adolescente (12 a 17 anos),1
+relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima_recodificada,PARCEIRO ÍNTIMO,Criança ou adolescente (0 a 17 anos),1
+relacao_vitima_suspeito_agrupada × faixa_etaria_da_vitima_recodificada,PARCEIRO ÍNTIMO,Primeira infância (0 a 6 anos),2
 genero_da_vitima × genero_do_suspeito,NÃO SE APLICA,NÃO INFORMADO,1
-faixa_etaria_da_vitima × faixa_etaria_do_suspeito,12 ANOS,20 A 24 ANOS,4
-faixa_etaria_da_vitima × faixa_etaria_do_suspeito,14 ANOS,20 A 24 ANOS,2
-faixa_etaria_da_vitima × faixa_etaria_do_suspeito,14 ANOS,45 A 49 ANOS,3
-faixa_etaria_da_vitima × faixa_etaria_do_suspeito,15 ANOS,45 A 49 ANOS,4
-faixa_etaria_da_vitima × faixa_etaria_do_suspeito,15 ANOS,65 A 69 ANOS,4
-faixa_etaria_da_vitima × faixa_etaria_do_suspeito,16 ANOS,20 A 24 ANOS,2
-faixa_etaria_da_vitima × faixa_etaria_do_suspeito,18 A 19 ANOS,55 A 59 ANOS,4
-faixa_etaria_da_vitima × faixa_etaria_do_suspeito,20 A 24 ANOS,35 A 39 ANOS,1
-faixa_etaria_da_vitima × faixa_etaria_do_suspeito,20 A 24 ANOS,OTHER,4
-faixa_etaria_da_vitima × faixa_etaria_do_suspeito,30 A 34 ANOS,50 A 54 ANOS,3
-faixa_etaria_da_vitima × faixa_etaria_do_suspeito,45 A 49 ANOS,35 A 39 ANOS,1
-faixa_etaria_da_vitima × faixa_etaria_do_suspeito,CRIANÇA/ADOLESCENTE IDADE NÃO INFORMADA,75 A 79 ANOS,4
-faixa_etaria_da_vitima × faixa_etaria_do_suspeito,MENOS DE 01 ANO,60 A 64 ANOS,4
+faixa_etaria_da_vitima_recodificada × faixa_etaria_do_suspeito,Criança (7 a 11 anos),75 A 79 ANOS,4
+faixa_etaria_da_vitima_recodificada × faixa_etaria_do_suspeito,Criança ou adolescente (0 a 17 anos),75 A 79 ANOS,4
+faixa_etaria_da_vitima_recodificada × faixa_etaria_do_suspeito,Jovem (18 a 29 anos),OTHER,4
+faixa_etaria_da_vitima_recodificada × faixa_etaria_do_suspeito,Vida intrauterina,40 A 44 ANOS,3
 denuncia_emergencial × cenario_da_violacao,SITUAÇÃO FLAGRANTE,CASA DA VÍTIMA,1
 denuncia_emergencial × cenario_da_violacao,SITUAÇÃO FLAGRANTE,NÃO INFORMADO,2
 denuncia_emergencial × cenario_da_violacao,SITUAÇÃO FLAGRANTE,ÓRGÃOS PÚBLICOS,3

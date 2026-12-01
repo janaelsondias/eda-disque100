@@ -51,8 +51,8 @@ uf_suspeito_valida,geographic,uf_do_suspeito,UF belongs to 27 official codes,boo
 regiao_suspeito,geographic,uf_do_suspeito,Brazilian macro-region derived from UF,categorical,low
 localizacao_suspeito_brasil,geographic,pais_do_suspeito,Country indicates Brazil,boolean,low
 completude_localizacao_suspeito,geographic,"pais_do_suspeito, uf_do_suspeito, sl_suspeito_municipio","Count of populated country, UF, municipality fields",integer,low
-faixa_etaria_da_vitima_recodificada,victim,faixa_etaria_da_vitima,Research age-group recoding,ordered categorical,low
-faixa_etaria_da_vitima_ordinal,victim,faixa_etaria_da_vitima_recodificada,Ordinal code for recoded age group,integer,low
+faixa_etaria_da_vitima_agrupada,victim,faixa_etaria_da_vitima,Research age-group recoding,ordered categorical,low
+faixa_etaria_da_vitima_ordinal,victim,faixa_etaria_da_vitima_agrupada,Ordinal code for recoded age group,integer,low
 campos_perfil_vitima_preenchidos,victim,"genero_da_vitima, orientacao_sexual_da_vitima, faixa_etaria_da_vitima, nacionalidade_da_vitima, deficiencia_da_vitima, doenca_rara_da_vitima, vitima_preso_a, profissao_da_vitima, grau_de_instrucao_da_vitima, religiao_da_vitima, raca_cor_da_vitima, etnia_da_vitima, faixa_de_renda_da_vitima",Number of populated victim profile fields,integer,low
 pct_perfil_vitima_preenchido,victim,"genero_da_vitima, orientacao_sexual_da_vitima, faixa_etaria_da_vitima, nacionalidade_da_vitima, deficiencia_da_vitima, doenca_rara_da_vitima, vitima_preso_a, profissao_da_vitima, grau_de_instrucao_da_vitima, religiao_da_vitima, raca_cor_da_vitima, etnia_da_vitima, faixa_de_renda_da_vitima",Percentage of populated victim profile fields,numeric,low
 vitima_com_deficiencia,victim,deficiencia_da_vitima,Positive-response indicator,boolean,low
@@ -60,8 +60,8 @@ vitima_com_doenca_rara,victim,doenca_rara_da_vitima,Positive-response indicator,
 vitima_em_privacao_liberdade,victim,vitima_preso_a,Positive-response indicator,boolean,low
 vitima_crianca_adolescente,victim,faixa_etaria_da_vitima,Broad child/adolescent label indicator; review against official age domain,boolean,low
 vitima_idosa,victim,faixa_etaria_da_vitima,Broad older-person label indicator; review against official age domain,boolean,low
-faixa_etaria_do_suspeito_recodificada,suspect,faixa_etaria_do_suspeito,Research age-group recoding,ordered categorical,low
-faixa_etaria_do_suspeito_ordinal,suspect,faixa_etaria_do_suspeito_recodificada,Ordinal code for recoded age group,integer,low
+faixa_etaria_do_suspeito_agrupada,suspect,faixa_etaria_do_suspeito,Research age-group recoding,ordered categorical,low
+faixa_etaria_do_suspeito_ordinal,suspect,faixa_etaria_do_suspeito_agrupada,Ordinal code for recoded age group,integer,low
 suspeito_com_deficiencia,suspect,deficiencia_do_suspeito,Positive-response indicator,boolean,low
 suspeito_com_doenca_rara,suspect,doenca_rara_do_suspeito,Positive-response indicator,boolean,low
 suspeito_em_privacao_liberdade,suspect,suspeito_preso,Positive-response indicator,boolean,low
