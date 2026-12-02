@@ -21,6 +21,7 @@ dependencies = [
     "seaborn>=0.13.2",
     "semopy>=2.3.11",
     "statsmodels>=0.15.0",
+    "wordcloud>=1.9.6",
 ]
 
 [tool.uv]
