@@ -1,20 +1,13 @@
 ﻿column,finding_type,finding,implication
-deficiencia_do_suspeito,very_high_missingness,86.36% missing,Restrict interpretation to the observed subset and assess conditional applicability.
-deficiencia_do_suspeito,dominant_category,Top category represents 97.21% of valid observations,"Verify whether this reflects the phenomenon, a default response, or collection design."
 violacao_subespecie,very_high_missingness,86.17% missing,Restrict interpretation to the observed subset and assess conditional applicability.
-deficiencia_da_vitima,very_high_missingness,86.06% missing,Restrict interpretation to the observed subset and assess conditional applicability.
-deficiencia_da_vitima,dominant_category,Top category represents 92.91% of valid observations,"Verify whether this reflects the phenomenon, a default response, or collection design."
-motivacao_limpa,high_missingness,67.68% missing,Report the denominator and evaluate missingness mechanisms before subgroup analysis.
+deficiencia_do_suspeito,high_missingness,76.82% missing,Report the denominator and evaluate missingness mechanisms before subgroup analysis.
+deficiencia_da_vitima,high_missingness,76.34% missing,Report the denominator and evaluate missingness mechanisms before subgroup analysis.
+motivacao_limpa,high_missingness,65.05% missing,Report the denominator and evaluate missingness mechanisms before subgroup analysis.
 faixa_etaria_do_suspeito_agrupada,high_missingness,49.60% missing,Report the denominator and evaluate missingness mechanisms before subgroup analysis.
-raca_cor_do_suspeito,high_missingness,48.66% missing,Report the denominator and evaluate missingness mechanisms before subgroup analysis.
-orientacao_sexual_da_vitima,high_missingness,46.00% missing,Report the denominator and evaluate missingness mechanisms before subgroup analysis.
-vitima_preso_a,high_missingness,43.71% missing,Report the denominator and evaluate missingness mechanisms before subgroup analysis.
-vitima_preso_a,dominant_category,Top category represents 90.44% of valid observations,"Verify whether this reflects the phenomenon, a default response, or collection design."
-suspeito_preso,high_missingness,42.29% missing,Report the denominator and evaluate missingness mechanisms before subgroup analysis.
-orientacao_sexual_do_suspeito,dominant_category,Top category represents 96.12% of valid observations,"Verify whether this reflects the phenomenon, a default response, or collection design."
-doenca_rara_da_vitima,dominant_category,Top category represents 100.00% of valid observations,"Verify whether this reflects the phenomenon, a default response, or collection design."
-doenca_rara_do_suspeito,dominant_category,Top category represents 100.00% of valid observations,"Verify whether this reflects the phenomenon, a default response, or collection design."
-municipio,high_cardinality,312 valid categories,"Use top-N charts and review grouping, hierarchy, spelling, and disclosure risk."
-suspeito_nacionalidade_nome,dominant_category,Top category represents 97.34% of valid observations,"Verify whether this reflects the phenomenon, a default response, or collection design."
-nacionalidade_da_vitima_nome,dominant_category,Top category represents 98.55% of valid observations,"Verify whether this reflects the phenomenon, a default response, or collection design."
-denuncia_emergencial,dominant_category,Top category represents 91.20% of valid observations,"Verify whether this reflects the phenomenon, a default response, or collection design."
+raca_cor_do_suspeito,high_missingness,43.57% missing,Report the denominator and evaluate missingness mechanisms before subgroup analysis.
+doenca_rara_da_vitima,dominant_category,Top category represents 96.04% of valid observations,"Verify whether this reflects the phenomenon, a default response, or collection design."
+doenca_rara_do_suspeito,dominant_category,Top category represents 97.99% of valid observations,"Verify whether this reflects the phenomenon, a default response, or collection design."
+municipio,high_cardinality,311 valid categories,"Use top-N charts and review grouping, hierarchy, spelling, and disclosure risk."
+suspeito_nacionalidade_nome,dominant_category,Top category represents 95.64% of valid observations,"Verify whether this reflects the phenomenon, a default response, or collection design."
+nacionalidade_da_vitima_nome,dominant_category,Top category represents 97.15% of valid observations,"Verify whether this reflects the phenomenon, a default response, or collection design."
+denuncia_emergencial,dominant_category,Top category represents 91.13% of valid observations,"Verify whether this reflects the phenomenon, a default response, or collection design."

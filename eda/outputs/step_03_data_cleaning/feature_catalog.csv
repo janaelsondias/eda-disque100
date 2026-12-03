@@ -60,15 +60,21 @@ vitima_com_doenca_rara,victim,doenca_rara_da_vitima,Positive-response indicator,
 vitima_em_privacao_liberdade,victim,vitima_preso_a,Positive-response indicator,boolean,low
 vitima_crianca_adolescente,victim,faixa_etaria_da_vitima,Broad child/adolescent label indicator; review against official age domain,boolean,low
 vitima_idosa,victim,faixa_etaria_da_vitima,Broad older-person label indicator; review against official age domain,boolean,low
+vitima_possui_deficiencia,victim,deficiencia_da_vitima,Check if the suspect has a disability,categorical,low
 faixa_etaria_do_suspeito_agrupada,suspect,faixa_etaria_do_suspeito,Research age-group recoding,ordered categorical,low
 faixa_etaria_do_suspeito_ordinal,suspect,faixa_etaria_do_suspeito_agrupada,Ordinal code for recoded age group,integer,low
 suspeito_com_deficiencia,suspect,deficiencia_do_suspeito,Positive-response indicator,boolean,low
 suspeito_com_doenca_rara,suspect,doenca_rara_do_suspeito,Positive-response indicator,boolean,low
 suspeito_em_privacao_liberdade,suspect,suspeito_preso,Positive-response indicator,boolean,low
 suspeito_pessoa_juridica,suspect,natureza_juridica_do_suspeito,Legal-entity or institution label indicator,boolean,low
+natureza_juridica_do_suspeito_agrupada,suspect,natureza_juridica_do_suspeito,Check if the suspect legal nature,categorical,low
+suspeito_possui_deficiencia,suspect,deficiencia_do_suspeito,Check if the suspect has a disability,categorical,low
+suspeito_preso_agrupado,suspect,suspeito_preso,Classification of the suspect's arrest status,categorical,low
+suspeito_foi_preso,suspect,suspeito_preso,Indicates whether the suspect was arrested,categorical,low
 denuncia_coletiva,report,sl_quantidade_vitimas,More than one victim,boolean,low
 faixa_quantidade_vitimas,report,sl_quantidade_vitimas,Victim-count band,ordinal categorical,low
 log1p_quantidade_vitimas,report,sl_quantidade_vitimas,Natural log of 1 plus victim count,numeric,low
+cenario_da_violacao_agrupado,report,cenario_da_violacao,Violation scenario (grouped),categorical,low
 violacao_nivel_1,violation,violacao,Direitos a serem tutelados sob a perspectiva dos direitos humanos,categorical,low
 violacao_nivel_2,violation,violacao,Bem jurídico em sentido estrito,categorical,low
 violacao_nivel_3,violation,violacao,Espécies de violações a determinado bem jurídico protegido,categorical,low
@@ -76,6 +82,10 @@ violacao_nivel_4,violation,violacao,Detalhamento de violações a determinada es
 violacao_nivel_3_originalmente_ausente,violation,violacao_nivel_3,Flags level-3 backfill,boolean,low
 violacao_numero_niveis_informados,violation,violacao,"Number of source hierarchy chunks, capped at four",integer,low
 violacao_numero_niveis_gerados,violation,violacao,Number of generated hierarchy columns,integer,low
+violacao_classe,violation,violacao,Contains a violation class,categorical,low
+violacao_subclasse,violation,violacao,Contains a violation subclass,categorical,low
+violacao_especie,violation,violacao,Contains a violation species,categorical,low
+violacao_subespecie,violation,violacao,Contains a violation subspecies,categorical,low
 campos_fonte_preenchidos,quality,"canal_de_atendimento, cenario_da_violacao, deficiencia_da_vitima, deficiencia_do_suspeito, deficiencia_relacionada_a_doenca_rara, deficiencia_relacionada_a_doenca_rara_suspeito, denuncia_emergencial, denunciante, doenca_rara_da_vitima, doenca_rara_do_suspeito, etnia_da_vitima, faixa_de_renda_da_vitima, faixa_de_renda_do_suspeito, faixa_etaria_da_vitima, faixa_etaria_do_suspeito, frequencia, genero_da_vitima, genero_do_suspeito, grau_de_instrucao_da_vitima, grau_de_instrucao_do_suspeito, grupo_vulneravel, inicio_das_violacoes, motivacao, municipio, municipio_da_vitima, nacionalidade_da_vitima, natureza_juridica_do_suspeito, orientacao_sexual_da_vitima, orientacao_sexual_do_suspeito, pais, pais_da_vitima, pais_do_suspeito, profissao_da_vitima, profissao_do_suspeito, raca_cor_da_vitima, raca_cor_do_suspeito, relacao_vitima_suspeito, religiao_da_vitima, religiao_do_suspeito, sl_quantidade_vitimas, sl_suspeito_municipio, sl_suspeito_naturalidade, sl_suspeito_naturalizado_municipio, sl_suspeito_naturalizado_uf, sl_suspeito_ramo, sl_vitima_cadastro, sl_vitima_naturalizado_municipio, sl_vitima_naturalizado_uf, suspeito_especificacao_etnia, suspeito_etnia, suspeito_nacionalidade, suspeito_preso, uf, uf_da_vitima, uf_do_suspeito, vinculo_orgao_pj_do_suspeito, violacao, vitima_especificacao_etnia, vitima_preso_a",Number of non-missing original source fields,integer,low
 pct_campos_fonte_preenchidos,quality,"canal_de_atendimento, cenario_da_violacao, deficiencia_da_vitima, deficiencia_do_suspeito, deficiencia_relacionada_a_doenca_rara, deficiencia_relacionada_a_doenca_rara_suspeito, denuncia_emergencial, denunciante, doenca_rara_da_vitima, doenca_rara_do_suspeito, etnia_da_vitima, faixa_de_renda_da_vitima, faixa_de_renda_do_suspeito, faixa_etaria_da_vitima, faixa_etaria_do_suspeito, frequencia, genero_da_vitima, genero_do_suspeito, grau_de_instrucao_da_vitima, grau_de_instrucao_do_suspeito, grupo_vulneravel, inicio_das_violacoes, motivacao, municipio, municipio_da_vitima, nacionalidade_da_vitima, natureza_juridica_do_suspeito, orientacao_sexual_da_vitima, orientacao_sexual_do_suspeito, pais, pais_da_vitima, pais_do_suspeito, profissao_da_vitima, profissao_do_suspeito, raca_cor_da_vitima, raca_cor_do_suspeito, relacao_vitima_suspeito, religiao_da_vitima, religiao_do_suspeito, sl_quantidade_vitimas, sl_suspeito_municipio, sl_suspeito_naturalidade, sl_suspeito_naturalizado_municipio, sl_suspeito_naturalizado_uf, sl_suspeito_ramo, sl_vitima_cadastro, sl_vitima_naturalizado_municipio, sl_vitima_naturalizado_uf, suspeito_especificacao_etnia, suspeito_etnia, suspeito_nacionalidade, suspeito_preso, uf, uf_da_vitima, uf_do_suspeito, vinculo_orgao_pj_do_suspeito, violacao, vitima_especificacao_etnia, vitima_preso_a",Percentage of non-missing original source fields,numeric,low
 registro_baixa_completude,quality,pct_campos_fonte_preenchidos,Source-field completeness below 50%,boolean,low

@@ -3,6 +3,7 @@ canal_de_atendimento,WEBCHAT,9,0.71
 canal_de_atendimento,PORTAL,8,0.63
 canal_de_atendimento,TELEGRAM,3,0.24
 canal_de_atendimento,CARTA,1,0.08
+denuncia_emergencial,NÃO INFORMADO,1,0.08
 denuncia_emergencial,VÍTIMA EM SANGRAMENTO,1,0.08
 denunciante,PESSOA COM DEFICIÊNCIA MENTAL,2,0.16
 denunciante,PESSOA EM SOFRIMENTO PSÍQUICO,2,0.16
@@ -158,7 +159,6 @@ uf,MT,7,0.55
 uf,RO,7,0.55
 uf,MA,6,0.48
 uf,TO,2,0.16
-uf,ATENDIMENTO INTERROMPIDO,2,0.16
 uf,AL,2,0.16
 uf,AP,1,0.08
 uf,PI,1,0.08
@@ -268,7 +268,6 @@ municipio,261260 | SANTA MARIA DA BOA VISTA,2,0.16
 municipio,355100 | SÃO VICENTE,2,0.16
 municipio,3306107 | VALENÇA,2,0.16
 municipio,ESPÍRITO SANTO DO TURVO,2,0.16
-municipio,ATENDIMENTO INTERROMPIDO,2,0.16
 municipio,3543402 | RIBEIRÃO PRETO,2,0.16
 municipio,2612000 | SAIRÉ,2,0.16
 municipio,4204608 | CRICIÚMA,2,0.16
@@ -453,7 +452,7 @@ municipio,3121605 | DIAMANTINA,1,0.08
 genero_da_vitima,INTERSEXO,33,0.39
 orientacao_sexual_da_vitima,PESSOA TRANS.TRANSEXUAL,5,0.4
 orientacao_sexual_da_vitima,PESSOA TRANS.TRANSGÊNERO,5,0.4
-orientacao_sexual_da_vitima,BISSEXUAL,4,0.32
+orientacao_sexual_da_vitima,BISSEXUAL,3,0.24
 orientacao_sexual_da_vitima,PESSOA TRANS.TRAVESTI,3,0.24
 orientacao_sexual_da_vitima,OUTRO,2,0.16
 orientacao_sexual_da_vitima,HOMOSSEXUAL.LÉSBICA,2,0.16
@@ -466,11 +465,11 @@ nacionalidade_da_vitima_nome,VENEZUELA,2,0.16
 nacionalidade_da_vitima_nome,PANAMÁ,1,0.08
 nacionalidade_da_vitima_nome,ÁFRICA DO SUL,1,0.08
 nacionalidade_da_vitima_nome,ALEMANHA,1,0.08
-deficiencia_da_vitima,NÃO INFORMADO,34,0.4
 deficiencia_da_vitima,MENTAL/INTELECTUAL,32,0.38
 deficiencia_da_vitima,AUTISMO,12,0.14
 deficiencia_da_vitima,FÍSICA/MOTORA,3,0.04
 deficiencia_da_vitima,AUDITIVA/SURDEZ,2,0.02
+deficiencia_da_vitima,NÃO ESPECIFICADA,2,0.02
 genero_do_suspeito,INTERSEXO,38,0.45
 orientacao_sexual_do_suspeito,HOMOSSEXUAL.LÉSBICA,7,0.55
 orientacao_sexual_do_suspeito,HOMOSSEXUAL.GAY,5,0.4
@@ -499,7 +498,6 @@ suspeito_nacionalidade_nome,PERU,1,0.08
 suspeito_nacionalidade_nome,PAÍSES BAIXOS,1,0.08
 suspeito_nacionalidade_nome,REINO UNIDO,1,0.08
 suspeito_nacionalidade_nome,CHINA,1,0.08
-deficiencia_do_suspeito,NÃO INFORMADO,26,0.31
 deficiencia_do_suspeito,FÍSICA/MOTORA,3,0.04
 deficiencia_do_suspeito,MENTAL/INTELECTUAL,2,0.02
 deficiencia_do_suspeito,VISUAL,1,0.01
