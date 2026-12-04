@@ -3,7 +3,6 @@ canal_de_atendimento,WEBCHAT,9,0.71
 canal_de_atendimento,PORTAL,8,0.63
 canal_de_atendimento,TELEGRAM,3,0.24
 canal_de_atendimento,CARTA,1,0.08
-denuncia_emergencial,NÃO INFORMADO,1,0.08
 denuncia_emergencial,VÍTIMA EM SANGRAMENTO,1,0.08
 denunciante,PESSOA COM DEFICIÊNCIA MENTAL,2,0.16
 denunciante,PESSOA EM SOFRIMENTO PSÍQUICO,2,0.16
@@ -23,18 +22,20 @@ cenario_da_violacao,TAXI/TRANSPORTE APLICATIVO,1,0.08
 cenario_da_violacao,UNIDADE PRISIONAL,1,0.08
 grupo_vulneravel,VIOLÊNCIA CONTRA PESSOA IDOSA,5,0.38
 grupo_vulneravel,VIOLÊNCIA CONTRA PESSOA EM SITUAÇÃO DE RUA,3,0.23
-motivacao_limpa,PARA FINS DE REMOÇÃO DE ÓRGÃOS/TRÁFICO DE ÓRGÃOS,36,0.43
+motivacao_limpa,DA COABITAÇÃO/ CONVIVÊNCIA FAMILIAR/ RELAÇÃO AFETIVA,27,0.32
 motivacao_limpa,EM RAZÃO DE SER MULHER,25,0.3
+motivacao_limpa,DA COABITAÇÃO/CONVIVÊNCIA FAMILIAR/RELAÇÃO AFETIVA,25,0.3
 motivacao_limpa,"EM MEIO DIGITAL (INTERNET, REDES SOCIAIS, WHATSAPP, ETC)",24,0.29
 motivacao_limpa,EM RAZÃO DE CONFLITO DE IDEIAS,19,0.23
 motivacao_limpa,"EM RAZÃO DE CONDIÇÕES FÍSICAS, SENSORIAIS, INTELECTUAIS OU MENTAIS",19,0.23
+motivacao_limpa,PARA FINS DE REMOÇÃO DE ÓRGÃOS/TRÁFICO DE ÓRGÃOS,19,0.23
+motivacao_limpa,PARA FINS DE REMOÇÃO DE ÓRGÃOS/ TRÁFICO DE ÓRGÃOS,17,0.2
 motivacao_limpa,POR VIOLÊNCIA INSTITUCIONAL,16,0.19
 motivacao_limpa,NA FORMA DE AUXÍLIO/INSTIGAÇÃO/INDUZIMENTO/INCITAÇÃO,14,0.17
 motivacao_limpa,EM RAZÃO DO SEXO BIOLÓGICO,14,0.17
-motivacao_limpa,EM PÚBLICO OU POR MEIO QUE FACILITE A DIVULGAÇÃO/NO ÂMBITO DA INTERNET,14,0.17
+motivacao_limpa,EM PÚBLICO OU POR MEIO QUE FACILITE A DIVULGAÇÃO/ NO ÂMBITO DA INTERNET,14,0.17
 motivacao_limpa,EM RAZÃO DE SER POLICIAL/MILITAR/DEMAIS AGENTE DE SEGURANÇA PÚBLICA,14,0.17
 motivacao_limpa,COM RESULTADO MORTE,11,0.13
-motivacao_limpa,FALTA DE ACESSIBILIDADE,9,0.11
 motivacao_limpa,NA FORMA CULPOSA,7,0.08
 motivacao_limpa,EM RAZÃO DA PROFISSÃO,6,0.07
 motivacao_limpa,RESULTANDO EM LESÃO SEGUIDA DE MORTE,6,0.07
@@ -45,14 +46,18 @@ motivacao_limpa,COM VÍTIMA EM SITUAÇÃO DE RUA,5,0.06
 motivacao_limpa,EM RAZÃO DE SER COMUNICADOR SOCIAL,5,0.06
 motivacao_limpa,RESULTANDO EM LESÃO GRAVÍSSIMA,4,0.05
 motivacao_limpa,VALENDO-SE DA HOSPITALIDADE,4,0.05
+motivacao_limpa,FALTA DE ACESSIBILIDADE.NA COMUNICAÇÃO,4,0.05
 motivacao_limpa,EM RAZÃO DA ETNIA,4,0.05
 motivacao_limpa,EM RAZÃO DE QUAISQUER FORMAS DE DISCRIMINAÇÃO,3,0.04
 motivacao_limpa,EM PÚBLICO OU POR MEIO QUE FACILITE A DIVULGAÇÃO (EXCETO DIGITAL),3,0.04
 motivacao_limpa,EM RAZÃO DA RELIGIÃO,2,0.02
+motivacao_limpa,FALTA DE ACESSIBILIDADE.NOS MEIOS DE TRANSPORTE,2,0.02
+motivacao_limpa,FALTA DE ACESSIBILIDADE.NO ESPAÇO URBANO,2,0.02
 motivacao_limpa,EM RAZÃO DE RAÇA/COR,2,0.02
 motivacao_limpa,EM RAZÃO DE ORIENTAÇÃO SEXUAL,2,0.02
 motivacao_limpa,EM RAZÃO DE DISCURSO DE ÓDIO,2,0.02
-motivacao_limpa,EM RAZÃO DE ORIENTAÇÃO SEXUAL/IDEOLOGIA DE GÊNERO,1,0.01
+motivacao_limpa,FALTA DE ACESSIBILIDADE.NO ESPAÇO EDIFICADO,1,0.01
+motivacao_limpa,EM RAZÃO DE ORIENTAÇÃO SEXUAL/ IDEOLOGIA DE GÊNERO,1,0.01
 motivacao_limpa,RESULTANDO EM LESÃO GRAVE,1,0.01
 motivacao_limpa,EM RAZÃO DA RELAÇÃO DE ENSINO,1,0.01
 relacao_vitima_suspeito,"FUNCIONÁRIO, VOLUNTÁRIO OU PRESTADOR DE SERVIÇO PARA INSTITUIÇÃO",9,0.71
@@ -80,53 +85,6 @@ relacao_vitima_suspeito,EMPREGADO (HIERARQUICAMENTE INFERIOR),1,0.08
 relacao_vitima_suspeito,EX-MARIDO,1,0.08
 relacao_vitima_suspeito,AMIGO(A) DA FAMÍLIA,1,0.08
 relacao_vitima_suspeito,EMPREGADOR/PATRÃO(HIERARQUICAMENTE SUPERIOR),1,0.08
-violacao_especie,ASSÉDIO MORAL,34,0.49
-violacao_especie,RACISMO,31,0.44
-violacao_especie,ASSISTÊNCIA AOS DESAMPARADOS,30,0.43
-violacao_especie,VIOLÊNCIA INSTITUCIONAL,30,0.43
-violacao_especie,IMPORTUNAÇÃO SEXUAL,29,0.42
-violacao_especie,TRABALHO INFANTIL,29,0.42
-violacao_especie,SAÚDE,28,0.4
-violacao_especie,EXTORSÃO MEDIANTE SEQUESTRO,24,0.34
-violacao_especie,DIFAMAÇÃO,21,0.3
-violacao_especie,EM RAZÃO DE SER POLICIAL/MILITAR/DEMAIS AGENTE DE SEGURANÇA PÚBLICA,21,0.3
-violacao_especie,CALÚNIA,20,0.29
-violacao_especie,ALIENAÇÃO PARENTAL,18,0.26
-violacao_especie,EDUCAÇÃO,14,0.2
-violacao_especie,VIOLÊNCIA SEXUAL MEDIANTE FRAUDE,13,0.19
-violacao_especie,HOMICÍDIO,12,0.17
-violacao_especie,PRÁTICAS INSTITUCIONAIS QUE VIOLAM DIREITOS HUMANOS,10,0.14
-violacao_especie,ACESSO À INFORMAÇÃO,10,0.14
-violacao_especie,NEGLIGÊNCIA INTITUCIONAL,9,0.13
-violacao_especie,ALIMENTAÇÃO,8,0.11
-violacao_especie,SITUAÇÃO DE RUA OU ABANDONO MATERIAL,8,0.11
-violacao_especie,PATRIMÔNIO GENÉTICO,8,0.11
-violacao_especie,PATRIMÔNIO MATERIAL,6,0.09
-violacao_especie,PARA FINS DE EXPLORAÇÃO DO TRABALHO,6,0.09
-violacao_especie,LIBERDADE DE CONSCIÊNCIA E DE PENSAMENTO,6,0.09
-violacao_especie,FALTA DE ACESSIBILIDADE,6,0.09
-violacao_especie,COLETIVO,6,0.09
-violacao_especie,MEMÓRIA E VERDADE,5,0.07
-violacao_especie,PROTEÇÃO À MATERNIDADE,5,0.07
-violacao_especie,ESTUPRO VIRTUAL,5,0.07
-violacao_especie,LIVRE EXERCÍCIO DO PODER FAMILIAR,4,0.06
-violacao_especie,CULTURAL,4,0.06
-violacao_especie,DISCRIMINAÇÃO,4,0.06
-violacao_especie,NÃO CRENÇA,3,0.04
-violacao_especie,ESTUPRO CORRETIVO,3,0.04
-violacao_especie,SUICÍDIO,3,0.04
-violacao_especie,PATRIMÔNIO IMATERIAL,3,0.04
-violacao_especie,NACIONALIDADE,2,0.03
-violacao_especie,MORADIA,2,0.03
-violacao_especie,INCITAÇÃO AO SUICÍDIO,2,0.03
-violacao_especie,ABORTO,2,0.03
-violacao_especie,INJÚRIA RACIAL E ÉTNICA,2,0.03
-violacao_especie,DIREITOS DE REPRODUÇÃO,2,0.03
-violacao_especie,DE CULTO,1,0.01
-violacao_especie,IMPEDIMENTO DE TRABALHO/OFÍCIO/PROFISSÃO,1,0.01
-violacao_especie,LAZER,1,0.01
-violacao_especie,STALKING,1,0.01
-violacao_especie,VIOLÊNCIA OBSTÉTRICA,1,0.01
 pais,GB | REINO UNIDO,9,0.71
 pais,BQ | PAÍSES BAIXOS CARIBENHOS,6,0.48
 pais,AR | ARGENTINA,6,0.48
@@ -452,24 +410,16 @@ municipio,3121605 | DIAMANTINA,1,0.08
 genero_da_vitima,INTERSEXO,33,0.39
 orientacao_sexual_da_vitima,PESSOA TRANS.TRANSEXUAL,5,0.4
 orientacao_sexual_da_vitima,PESSOA TRANS.TRANSGÊNERO,5,0.4
-orientacao_sexual_da_vitima,BISSEXUAL,3,0.24
+orientacao_sexual_da_vitima,BISSEXUAL,4,0.32
 orientacao_sexual_da_vitima,PESSOA TRANS.TRAVESTI,3,0.24
 orientacao_sexual_da_vitima,OUTRO,2,0.16
 orientacao_sexual_da_vitima,HOMOSSEXUAL.LÉSBICA,2,0.16
-faixa_etaria_da_vitima_agrupada,Pessoa idosa (60 anos ou mais),33,0.39
-faixa_etaria_da_vitima_agrupada,Vida intrauterina,13,0.15
-nacionalidade_da_vitima_nome,ARGENTINA,7,0.55
-nacionalidade_da_vitima_nome,PERU,3,0.24
-nacionalidade_da_vitima_nome,BOLÍVIA,3,0.24
-nacionalidade_da_vitima_nome,VENEZUELA,2,0.16
-nacionalidade_da_vitima_nome,PANAMÁ,1,0.08
-nacionalidade_da_vitima_nome,ÁFRICA DO SUL,1,0.08
-nacionalidade_da_vitima_nome,ALEMANHA,1,0.08
 deficiencia_da_vitima,MENTAL/INTELECTUAL,32,0.38
+deficiencia_da_vitima,NÃO INFORMADO,32,0.38
 deficiencia_da_vitima,AUTISMO,12,0.14
 deficiencia_da_vitima,FÍSICA/MOTORA,3,0.04
 deficiencia_da_vitima,AUDITIVA/SURDEZ,2,0.02
-deficiencia_da_vitima,NÃO ESPECIFICADA,2,0.02
+deficiencia_da_vitima,TEM DEFICIÊNCIA MAS NÃO SABE QUAL,2,0.02
 genero_do_suspeito,INTERSEXO,38,0.45
 orientacao_sexual_do_suspeito,HOMOSSEXUAL.LÉSBICA,7,0.55
 orientacao_sexual_do_suspeito,HOMOSSEXUAL.GAY,5,0.4
@@ -479,25 +429,7 @@ orientacao_sexual_do_suspeito,HOMOSSEXUAL,1,0.08
 orientacao_sexual_do_suspeito,PESSOA TRANS.TRANSGÊNERO,1,0.08
 orientacao_sexual_do_suspeito,PESSOA TRANS.TRANSEXUAL,1,0.08
 orientacao_sexual_do_suspeito,OUTRO,1,0.08
-faixa_etaria_do_suspeito_agrupada,Adolescente (12 a 17 anos),12,0.14
-faixa_etaria_do_suspeito_agrupada,Criança ou adolescente (idade não informada),8,0.1
-suspeito_nacionalidade_nome,ITÁLIA,6,0.48
-suspeito_nacionalidade_nome,ARGENTINA,6,0.48
-suspeito_nacionalidade_nome,MIANMAR (BIRMÂNIA),4,0.32
-suspeito_nacionalidade_nome,ALEMANHA,2,0.16
-suspeito_nacionalidade_nome,FRANÇA,2,0.16
-suspeito_nacionalidade_nome,PANAMÁ,2,0.16
-suspeito_nacionalidade_nome,VENEZUELA,1,0.08
-suspeito_nacionalidade_nome,GUINÉ-BISSAU,1,0.08
-suspeito_nacionalidade_nome,NIGÉRIA,1,0.08
-suspeito_nacionalidade_nome,ARMÊNIA,1,0.08
-suspeito_nacionalidade_nome,HAITI,1,0.08
-suspeito_nacionalidade_nome,ESTADOS UNIDOS,1,0.08
-suspeito_nacionalidade_nome,BOLÍVIA,1,0.08
-suspeito_nacionalidade_nome,PERU,1,0.08
-suspeito_nacionalidade_nome,PAÍSES BAIXOS,1,0.08
-suspeito_nacionalidade_nome,REINO UNIDO,1,0.08
-suspeito_nacionalidade_nome,CHINA,1,0.08
+deficiencia_do_suspeito,NÃO INFORMADO,26,0.31
 deficiencia_do_suspeito,FÍSICA/MOTORA,3,0.04
 deficiencia_do_suspeito,MENTAL/INTELECTUAL,2,0.02
 deficiencia_do_suspeito,VISUAL,1,0.01
@@ -508,16 +440,3 @@ suspeito_preso,PENA,4,0.05
 suspeito_preso,PENA (SEMI-ABERTO),4,0.05
 natureza_juridica_do_suspeito,COMUNIDADE,9,0.71
 natureza_juridica_do_suspeito,FAMÍLIA,2,0.16
-violacao_subespecie,RESTRINGIR A LOCOMOÇÃO DE TRABALHADOR EM RAZÃO DE DÍVIDA,36,0.43
-violacao_subespecie,ABUSO/IMPORTUNAÇÃO SEXUAL PSÍQUICA,14,0.17
-violacao_subespecie,INCITAÇÃO OU CONSTRANGIMENTO A COMPORTAMENTOS NÃO COERENTES COM OS DIREITOS HUMANOS,13,0.15
-violacao_subespecie,PROCEDIMENTOS EXPLÍCITOS EM PROTOCOLOS OU MANUAIS NÃO COERENTES COM OS DIREITOS HUMANOS,11,0.13
-violacao_subespecie,ABUSO/IMPORTUNAÇÃO SEXUAL FÍSICA,8,0.1
-violacao_subespecie,NA COMUNICAÇÃO,8,0.1
-violacao_subespecie,NO ESPAÇO EDIFICADO,8,0.1
-violacao_subespecie,NO ESPAÇO URBANO,8,0.1
-violacao_subespecie,CONDIÇÕES DE TRABALHO INDIGNAS OU DEGRADANTES,7,0.08
-violacao_subespecie,DOMÉSTICO,7,0.08
-violacao_subespecie,OMISSÃO DE ATENDIMENTO A SOFRIMENTO PSÍQUICO,5,0.06
-violacao_subespecie,NOS SISTEMAS DE COMUNICAÇÃO OU DE TECNOLOGIA DA INFORMAÇÃO,4,0.05
-violacao_subespecie,RESTRIGIR A LOCOMOÇÃO DE TRABALHADOR EM RAZÃO DE DÍVIDA,2,0.02

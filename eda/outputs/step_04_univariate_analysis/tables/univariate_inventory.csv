@@ -1,34 +1,27 @@
 ﻿column,analysis_unit,total_n,valid_n,missing_n,missing_pct,unique_valid,mode,mode_n,mode_pct_valid,normalized_entropy
-violacao_subespecie,record,8401,1162,7239,86.17,23,EXPLORAÇÃO SEXUAL,352,30.29,0.7686
-deficiencia_do_suspeito,record,8401,1947,6454,76.82,5,NÃO,1114,57.22,0.4375
-deficiencia_da_vitima,record,8401,1988,6413,76.34,7,NÃO,1088,54.73,0.4184
-motivacao_limpa,record,8401,2936,5465,65.05,49,OUTRO(S) ELEMENTO(S),773,26.33,0.7404
-faixa_etaria_do_suspeito_agrupada,record,8401,4234,4167,49.6,5,Adulto (30 a 59 anos),2913,68.8,0.5348
-raca_cor_do_suspeito,record,8401,4741,3660,43.57,5,BRANCA,1715,36.17,0.8371
-suspeito_preso,record,8401,5513,2888,34.38,8,NÃO,3121,56.61,0.4231
-vitima_preso_a,report,1263,842,421,33.33,2,NÃO,643,76.37,0.7889
-orientacao_sexual_da_vitima,report,1263,846,417,33.02,9,NÃO,590,69.74,0.3624
-genero_do_suspeito,record,8401,6738,1663,19.8,5,MASCULINO,3127,46.41,0.6
+deficiencia_do_suspeito,record,8401,1146,7255,86.36,5,NÃO,1114,97.21,0.0909
+deficiencia_da_vitima,record,8401,1171,7230,86.06,7,NÃO,1088,92.91,0.1794
+motivacao_limpa,record,8401,2715,5686,67.68,55,OUTRO(S) ELEMENTO(S),773,28.47,0.7295
+raca_cor_do_suspeito,record,8401,4313,4088,48.66,5,BRANCA,1715,39.76,0.8393
+orientacao_sexual_da_vitima,report,1263,682,581,46.0,9,NÃO,590,86.51,0.2598
+vitima_preso_a,report,1263,711,552,43.71,2,NÃO,643,90.44,0.455
+suspeito_preso,record,8401,4848,3553,42.29,8,NÃO,3121,64.38,0.4114
+orientacao_sexual_do_suspeito,report,1263,928,335,26.52,10,NÃO,892,96.12,0.1003
+genero_do_suspeito,record,8401,6486,1915,22.79,5,MASCULINO,3127,48.21,0.5514
+doenca_rara_da_vitima,report,1263,1019,244,19.32,1,NÃO,1019,100.0,0.0
 regiao_denuncia,record,8401,6901,1500,17.86,5,SUDESTE,3521,51.02,0.837
-doenca_rara_da_vitima,report,1263,1061,202,15.99,2,NÃO,1019,96.04,0.2404
-orientacao_sexual_do_suspeito,report,1263,1090,173,13.7,10,NÃO,892,81.83,0.2475
-genero_da_vitima,record,8401,7267,1134,13.5,5,FEMININO,4100,56.42,0.666
-doenca_rara_do_suspeito,report,1263,1094,169,13.38,2,NÃO,1072,97.99,0.1421
-faixa_etaria_da_vitima_agrupada,record,8401,7926,475,5.65,8,Adolescente (12 a 17 anos),2179,27.49,0.8433
-municipio,report,1263,1208,55,4.35,311,NÃO INFORMADO,142,11.75,0.8378
-uf,report,1263,1211,52,4.12,28,SP,245,20.23,0.8049
-raca_cor_da_vitima,report,1263,1234,29,2.3,6,NÃO INFORMADO,571,46.27,0.7412
-suspeito_nacionalidade_nome,report,1263,1262,1,0.08,19,BRASIL,1207,95.64,0.0935
-violacao_especie,report,6975,6975,0,0.0,80,TRÁFICO DE PESSOAS,607,8.7,0.7907
-relacao_vitima_suspeito,report,1263,1263,0,0.0,39,OUTROS,500,39.59,0.5883
+genero_da_vitima,record,8401,6913,1488,17.71,5,FEMININO,4100,59.31,0.6148
+doenca_rara_do_suspeito,report,1263,1072,191,15.12,1,NÃO,1072,100.0,0.0
+raca_cor_da_vitima,report,1263,1139,124,9.82,6,NÃO INFORMADO,476,41.79,0.7648
+municipio,report,1263,1186,77,6.1,311,DENUNCIANTE NÃO SOUBE INFORMAR,120,10.12,0.8462
+uf,report,1263,1189,74,5.86,28,SP,245,20.61,0.8074
+relacao_vitima_suspeito,report,1263,1259,4,0.32,39,OUTROS,501,39.79,0.5874
+inicio_das_violacoes,report,1263,1259,4,0.32,8,HÁ MAIS DE UM ANO,331,26.29,0.9307
+frequencia,report,1263,1260,3,0.24,6,DIARIAMENTE,775,61.51,0.6415
+denuncia_emergencial,report,1263,1262,1,0.08,4,NÃO,1151,91.2,0.2555
 pais,report,1263,1263,0,0.0,29,BR | BRASIL,1004,79.49,0.2555
 cenario_da_violacao,report,1267,1267,0,0.0,28,CASA ONDE RESIDE A VÍTIMA E O SUSPEITO,334,26.36,0.6892
 grupo_vulneravel,report,1316,1316,0,0.0,9,VIOLÊNCIA CONTRA CRIANÇA OU ADOLESCENTE,889,67.55,0.4969
-nacionalidade_da_vitima_nome,report,1263,1263,0,0.0,9,BRASIL,1227,97.15,0.0789
 canal_de_atendimento,report,1263,1263,0,0.0,8,TELEFÔNICO,963,76.25,0.3843
-inicio_das_violacoes,report,1263,1263,0,0.0,8,HÁ MAIS DE UM ANO,331,26.21,0.9303
 denunciante,report,1263,1263,0,0.0,6,TERCEIRO,1036,82.03,0.3382
-frequencia,report,1263,1263,0,0.0,6,DIARIAMENTE,775,61.36,0.6421
 natureza_juridica_do_suspeito,report,1263,1263,0,0.0,6,PESSOA FÍSICA,1071,84.8,0.3341
-denuncia_emergencial,report,1263,1263,0,0.0,5,NÃO,1151,91.13,0.2239
-violacao_abrangencia,report,1464,1464,0,0.0,2,NACIONAL,879,60.04,0.9707
