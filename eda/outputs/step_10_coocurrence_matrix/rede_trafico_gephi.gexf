@@ -1,0 +1,636 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-04">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="comunidade" type="long" />
+      <attribute id="1" title="categoria_alvo" type="boolean" />
+      <attribute id="2" title="forca" type="long" />
+    </attributes>
+    <nodes>
+      <node id="TRÁFICO DE PESSOAS" label="TRÁFICO DE PESSOAS">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="true" />
+          <attvalue for="2" value="2327" />
+        </attvalues>
+      </node>
+      <node id="EXPOSIÇÃO DE RISCO À SAÚDE" label="EXPOSIÇÃO DE RISCO À SAÚDE">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="455" />
+        </attvalues>
+      </node>
+      <node id="TORTURA PSÍQUICA" label="TORTURA PSÍQUICA">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="472" />
+        </attvalues>
+      </node>
+      <node id="FÍSICA" label="FÍSICA">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="381" />
+        </attvalues>
+      </node>
+      <node id="AMEAÇA OU COAÇÃO" label="AMEAÇA OU COAÇÃO">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="302" />
+        </attvalues>
+      </node>
+      <node id="NEGLIGÊNCIA" label="NEGLIGÊNCIA">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="479" />
+        </attvalues>
+      </node>
+      <node id="CONSTRANGIMENTO" label="CONSTRANGIMENTO">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="274" />
+        </attvalues>
+      </node>
+      <node id="MAUS TRATOS" label="MAUS TRATOS">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="270" />
+        </attvalues>
+      </node>
+      <node id="EXPOSIÇÃO" label="EXPOSIÇÃO">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="256" />
+        </attvalues>
+      </node>
+      <node id="OUTROS" label="OUTROS">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="158" />
+        </attvalues>
+      </node>
+      <node id="CONDIÇÃO ANÁLOGA À DE ESCRAVO" label="CONDIÇÃO ANÁLOGA À DE ESCRAVO">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="114" />
+        </attvalues>
+      </node>
+      <node id="SEQUESTRO" label="SEQUESTRO">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="201" />
+        </attvalues>
+      </node>
+      <node id="CÁRCERE PRIVADO" label="CÁRCERE PRIVADO">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="118" />
+        </attvalues>
+      </node>
+      <node id="PSÍQUICA" label="PSÍQUICA">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="103" />
+        </attvalues>
+      </node>
+      <node id="AUTONOMIA DE VONTADE" label="AUTONOMIA DE VONTADE">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="97" />
+        </attvalues>
+      </node>
+      <node id="EXPLORAÇÃO DO TRABALHO" label="EXPLORAÇÃO DO TRABALHO">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="79" />
+        </attvalues>
+      </node>
+      <node id="AGRESSÃO OU VIAS DE FATO" label="AGRESSÃO OU VIAS DE FATO">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="127" />
+        </attvalues>
+      </node>
+      <node id="LIBERDADE DE IR VIR PERMANECER" label="LIBERDADE DE IR VIR PERMANECER">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="101" />
+        </attvalues>
+      </node>
+      <node id="INSUBSISTÊNCIA AFETIVA" label="INSUBSISTÊNCIA AFETIVA">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="138" />
+        </attvalues>
+      </node>
+      <node id="TORTURA FÍSICA" label="TORTURA FÍSICA">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="97" />
+        </attvalues>
+      </node>
+      <node id="PROTEÇÃO À INFÂNCIA" label="PROTEÇÃO À INFÂNCIA">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="92" />
+        </attvalues>
+      </node>
+      <node id="LESÃO CORPORAL" label="LESÃO CORPORAL">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="88" />
+        </attvalues>
+      </node>
+      <node id="EXPOSIÇÃO (EROTIZAÇÃO)" label="EXPOSIÇÃO (EROTIZAÇÃO)">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="95" />
+        </attvalues>
+      </node>
+      <node id="INDIVIDUAL" label="INDIVIDUAL">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="49" />
+        </attvalues>
+      </node>
+      <node id="INSUBSISTÊNCIA MATERIAL" label="INSUBSISTÊNCIA MATERIAL">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="68" />
+        </attvalues>
+      </node>
+      <node id="INJÚRIA" label="INJÚRIA">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="41" />
+        </attvalues>
+      </node>
+      <node id="RETENÇÃO DE DOCUMENTOS" label="RETENÇÃO DE DOCUMENTOS">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="41" />
+        </attvalues>
+      </node>
+      <node id="SEGURANÇA" label="SEGURANÇA">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="81" />
+        </attvalues>
+      </node>
+      <node id="RACISMO" label="RACISMO">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="22" />
+        </attvalues>
+      </node>
+      <node id="EXTORSÃO MEDIANTE SEQUESTRO" label="EXTORSÃO MEDIANTE SEQUESTRO">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="ABANDONO" label="ABANDONO">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="44" />
+        </attvalues>
+      </node>
+      <node id="INSUBSISTÊNCIA INTELECTUAL" label="INSUBSISTÊNCIA INTELECTUAL">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="43" />
+        </attvalues>
+      </node>
+      <node id="ESTUPRO DE VULNERÁVEL" label="ESTUPRO DE VULNERÁVEL">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="143" />
+        </attvalues>
+      </node>
+      <node id="ALIENAÇÃO PARENTAL" label="ALIENAÇÃO PARENTAL">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="16" />
+        </attvalues>
+      </node>
+      <node id="DIFAMAÇÃO" label="DIFAMAÇÃO">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="16" />
+        </attvalues>
+      </node>
+      <node id="SAÚDE" label="SAÚDE">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="33" />
+        </attvalues>
+      </node>
+      <node id="ASSÉDIO MORAL" label="ASSÉDIO MORAL">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="27" />
+        </attvalues>
+      </node>
+      <node id="HOMICÍDIO" label="HOMICÍDIO">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="IMPORTUNAÇÃO SEXUAL" label="IMPORTUNAÇÃO SEXUAL">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="38" />
+        </attvalues>
+      </node>
+      <node id="SITUAÇÃO DE RUA OU ABANDONO MATERIAL" label="SITUAÇÃO DE RUA OU ABANDONO MATERIAL">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="ACESSO À INFORMAÇÃO" label="ACESSO À INFORMAÇÃO">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="ASSISTÊNCIA AOS DESAMPARADOS" label="ASSISTÊNCIA AOS DESAMPARADOS">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="34" />
+        </attvalues>
+      </node>
+      <node id="NEGLIGÊNCIA INTITUCIONAL" label="NEGLIGÊNCIA INTITUCIONAL">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="PRÁTICAS INSTITUCIONAIS QUE VIOLAM DIREITOS HUMANOS" label="PRÁTICAS INSTITUCIONAIS QUE VIOLAM DIREITOS HUMANOS">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="ALIMENTAÇÃO" label="ALIMENTAÇÃO">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="EM RAZÃO DE SER POLICIAL/MILITAR/DEMAIS AGENTE DE SEGURANÇA PÚBLICA" label="EM RAZÃO DE SER POLICIAL/MILITAR/DEMAIS AGENTE DE SEGURANÇA PÚBLICA">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="29" />
+        </attvalues>
+      </node>
+      <node id="LIBERDADE DE CONSCIÊNCIA E DE PENSAMENTO" label="LIBERDADE DE CONSCIÊNCIA E DE PENSAMENTO">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="PATRIMÔNIO GENÉTICO" label="PATRIMÔNIO GENÉTICO">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="PATRIMÔNIO MATERIAL" label="PATRIMÔNIO MATERIAL">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="VIOLÊNCIA INSTITUCIONAL" label="VIOLÊNCIA INSTITUCIONAL">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="31" />
+        </attvalues>
+      </node>
+      <node id="MEMÓRIA E VERDADE" label="MEMÓRIA E VERDADE">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="TRÁFICO DE MULHERES" label="TRÁFICO DE MULHERES">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="true" />
+          <attvalue for="2" value="1018" />
+        </attvalues>
+      </node>
+      <node id="VIOLÊNCIA SEXUAL MEDIANTE FRAUDE" label="VIOLÊNCIA SEXUAL MEDIANTE FRAUDE">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="EDUCAÇÃO" label="EDUCAÇÃO">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="16" />
+        </attvalues>
+      </node>
+      <node id="CALÚNIA" label="CALÚNIA">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="COLETIVO" label="COLETIVO">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="ESTUPRO CORRETIVO" label="ESTUPRO CORRETIVO">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="ESTUPRO VIRTUAL" label="ESTUPRO VIRTUAL">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="FALTA DE ACESSIBILIDADE" label="FALTA DE ACESSIBILIDADE">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="PARA FINS DE EXPLORAÇÃO DO TRABALHO" label="PARA FINS DE EXPLORAÇÃO DO TRABALHO">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="SUICÍDIO" label="SUICÍDIO">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="DISCRIMINAÇÃO" label="DISCRIMINAÇÃO">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="PATRIMÔNIO IMATERIAL" label="PATRIMÔNIO IMATERIAL">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="TRÁFICO DE CRIANÇAS" label="TRÁFICO DE CRIANÇAS">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="true" />
+          <attvalue for="2" value="2100" />
+        </attvalues>
+      </node>
+      <node id="TRABALHO INFANTIL" label="TRABALHO INFANTIL">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="18" />
+        </attvalues>
+      </node>
+      <node id="PROTEÇÃO À MATERNIDADE" label="PROTEÇÃO À MATERNIDADE">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="LIVRE EXERCÍCIO DO PODER FAMILIAR" label="LIVRE EXERCÍCIO DO PODER FAMILIAR">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="false" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="TRÁFICO DE PESSOAS" target="EXPOSIÇÃO DE RISCO À SAÚDE" id="0" weight="179" />
+      <edge source="TRÁFICO DE PESSOAS" target="TORTURA PSÍQUICA" id="1" weight="174" />
+      <edge source="TRÁFICO DE PESSOAS" target="FÍSICA" id="2" weight="168" />
+      <edge source="TRÁFICO DE PESSOAS" target="AMEAÇA OU COAÇÃO" id="3" weight="156" />
+      <edge source="TRÁFICO DE PESSOAS" target="NEGLIGÊNCIA" id="4" weight="145" />
+      <edge source="TRÁFICO DE PESSOAS" target="CONSTRANGIMENTO" id="5" weight="122" />
+      <edge source="TRÁFICO DE PESSOAS" target="MAUS TRATOS" id="6" weight="120" />
+      <edge source="TRÁFICO DE PESSOAS" target="EXPOSIÇÃO" id="7" weight="101" />
+      <edge source="TRÁFICO DE PESSOAS" target="OUTROS" id="8" weight="95" />
+      <edge source="TRÁFICO DE PESSOAS" target="CONDIÇÃO ANÁLOGA À DE ESCRAVO" id="9" weight="74" />
+      <edge source="TRÁFICO DE PESSOAS" target="SEQUESTRO" id="10" weight="74" />
+      <edge source="TRÁFICO DE PESSOAS" target="CÁRCERE PRIVADO" id="11" weight="69" />
+      <edge source="TRÁFICO DE PESSOAS" target="PSÍQUICA" id="12" weight="64" />
+      <edge source="TRÁFICO DE PESSOAS" target="AUTONOMIA DE VONTADE" id="13" weight="55" />
+      <edge source="TRÁFICO DE PESSOAS" target="EXPLORAÇÃO DO TRABALHO" id="14" weight="53" />
+      <edge source="TRÁFICO DE PESSOAS" target="AGRESSÃO OU VIAS DE FATO" id="15" weight="52" />
+      <edge source="TRÁFICO DE PESSOAS" target="LIBERDADE DE IR VIR PERMANECER" id="16" weight="50" />
+      <edge source="TRÁFICO DE PESSOAS" target="INSUBSISTÊNCIA AFETIVA" id="17" weight="49" />
+      <edge source="TRÁFICO DE PESSOAS" target="TORTURA FÍSICA" id="18" weight="49" />
+      <edge source="TRÁFICO DE PESSOAS" target="PROTEÇÃO À INFÂNCIA" id="19" weight="47" />
+      <edge source="TRÁFICO DE PESSOAS" target="LESÃO CORPORAL" id="20" weight="44" />
+      <edge source="TRÁFICO DE PESSOAS" target="EXPOSIÇÃO (EROTIZAÇÃO)" id="21" weight="40" />
+      <edge source="TRÁFICO DE PESSOAS" target="INDIVIDUAL" id="22" weight="27" />
+      <edge source="TRÁFICO DE PESSOAS" target="INSUBSISTÊNCIA MATERIAL" id="23" weight="26" />
+      <edge source="TRÁFICO DE PESSOAS" target="INJÚRIA" id="24" weight="25" />
+      <edge source="TRÁFICO DE PESSOAS" target="RETENÇÃO DE DOCUMENTOS" id="25" weight="25" />
+      <edge source="TRÁFICO DE PESSOAS" target="SEGURANÇA" id="26" weight="25" />
+      <edge source="TRÁFICO DE PESSOAS" target="RACISMO" id="27" weight="22" />
+      <edge source="TRÁFICO DE PESSOAS" target="EXTORSÃO MEDIANTE SEQUESTRO" id="28" weight="20" />
+      <edge source="TRÁFICO DE PESSOAS" target="ABANDONO" id="29" weight="19" />
+      <edge source="TRÁFICO DE PESSOAS" target="INSUBSISTÊNCIA INTELECTUAL" id="30" weight="19" />
+      <edge source="TRÁFICO DE PESSOAS" target="ESTUPRO DE VULNERÁVEL" id="31" weight="17" />
+      <edge source="TRÁFICO DE PESSOAS" target="ALIENAÇÃO PARENTAL" id="32" weight="11" />
+      <edge source="TRÁFICO DE PESSOAS" target="DIFAMAÇÃO" id="33" weight="10" />
+      <edge source="TRÁFICO DE PESSOAS" target="SAÚDE" id="34" weight="10" />
+      <edge source="TRÁFICO DE PESSOAS" target="ASSÉDIO MORAL" id="35" weight="9" />
+      <edge source="TRÁFICO DE PESSOAS" target="HOMICÍDIO" id="36" weight="8" />
+      <edge source="TRÁFICO DE PESSOAS" target="IMPORTUNAÇÃO SEXUAL" id="37" weight="8" />
+      <edge source="TRÁFICO DE PESSOAS" target="SITUAÇÃO DE RUA OU ABANDONO MATERIAL" id="38" weight="8" />
+      <edge source="TRÁFICO DE PESSOAS" target="ACESSO À INFORMAÇÃO" id="39" weight="7" />
+      <edge source="TRÁFICO DE PESSOAS" target="ASSISTÊNCIA AOS DESAMPARADOS" id="40" weight="7" />
+      <edge source="TRÁFICO DE PESSOAS" target="NEGLIGÊNCIA INTITUCIONAL" id="41" weight="7" />
+      <edge source="TRÁFICO DE PESSOAS" target="PRÁTICAS INSTITUCIONAIS QUE VIOLAM DIREITOS HUMANOS" id="42" weight="7" />
+      <edge source="TRÁFICO DE PESSOAS" target="ALIMENTAÇÃO" id="43" weight="6" />
+      <edge source="TRÁFICO DE PESSOAS" target="EM RAZÃO DE SER POLICIAL/MILITAR/DEMAIS AGENTE DE SEGURANÇA PÚBLICA" id="44" weight="5" />
+      <edge source="TRÁFICO DE PESSOAS" target="LIBERDADE DE CONSCIÊNCIA E DE PENSAMENTO" id="45" weight="4" />
+      <edge source="TRÁFICO DE PESSOAS" target="PATRIMÔNIO GENÉTICO" id="46" weight="4" />
+      <edge source="TRÁFICO DE PESSOAS" target="PATRIMÔNIO MATERIAL" id="47" weight="4" />
+      <edge source="TRÁFICO DE PESSOAS" target="VIOLÊNCIA INSTITUCIONAL" id="48" weight="4" />
+      <edge source="TRÁFICO DE PESSOAS" target="MEMÓRIA E VERDADE" id="49" weight="3" />
+      <edge source="EXPOSIÇÃO DE RISCO À SAÚDE" target="TRÁFICO DE MULHERES" id="50" weight="80" />
+      <edge source="EXPOSIÇÃO DE RISCO À SAÚDE" target="TRÁFICO DE CRIANÇAS" id="51" weight="196" />
+      <edge source="TORTURA PSÍQUICA" target="TRÁFICO DE MULHERES" id="52" weight="88" />
+      <edge source="TORTURA PSÍQUICA" target="TRÁFICO DE CRIANÇAS" id="53" weight="210" />
+      <edge source="FÍSICA" target="TRÁFICO DE MULHERES" id="54" weight="87" />
+      <edge source="FÍSICA" target="TRÁFICO DE CRIANÇAS" id="55" weight="126" />
+      <edge source="AMEAÇA OU COAÇÃO" target="TRÁFICO DE MULHERES" id="56" weight="76" />
+      <edge source="AMEAÇA OU COAÇÃO" target="TRÁFICO DE CRIANÇAS" id="57" weight="70" />
+      <edge source="NEGLIGÊNCIA" target="TRÁFICO DE MULHERES" id="58" weight="69" />
+      <edge source="NEGLIGÊNCIA" target="TRÁFICO DE CRIANÇAS" id="59" weight="265" />
+      <edge source="CONSTRANGIMENTO" target="TRÁFICO DE MULHERES" id="60" weight="42" />
+      <edge source="CONSTRANGIMENTO" target="TRÁFICO DE CRIANÇAS" id="61" weight="110" />
+      <edge source="MAUS TRATOS" target="TRÁFICO DE MULHERES" id="62" weight="38" />
+      <edge source="MAUS TRATOS" target="TRÁFICO DE CRIANÇAS" id="63" weight="112" />
+      <edge source="EXPOSIÇÃO" target="TRÁFICO DE MULHERES" id="64" weight="31" />
+      <edge source="EXPOSIÇÃO" target="TRÁFICO DE CRIANÇAS" id="65" weight="124" />
+      <edge source="OUTROS" target="TRÁFICO DE MULHERES" id="66" weight="33" />
+      <edge source="OUTROS" target="TRÁFICO DE CRIANÇAS" id="67" weight="30" />
+      <edge source="CONDIÇÃO ANÁLOGA À DE ESCRAVO" target="TRÁFICO DE MULHERES" id="68" weight="24" />
+      <edge source="CONDIÇÃO ANÁLOGA À DE ESCRAVO" target="TRÁFICO DE CRIANÇAS" id="69" weight="16" />
+      <edge source="SEQUESTRO" target="TRÁFICO DE MULHERES" id="70" weight="34" />
+      <edge source="SEQUESTRO" target="TRÁFICO DE CRIANÇAS" id="71" weight="93" />
+      <edge source="CÁRCERE PRIVADO" target="TRÁFICO DE MULHERES" id="72" weight="24" />
+      <edge source="CÁRCERE PRIVADO" target="TRÁFICO DE CRIANÇAS" id="73" weight="25" />
+      <edge source="PSÍQUICA" target="TRÁFICO DE MULHERES" id="74" weight="14" />
+      <edge source="PSÍQUICA" target="TRÁFICO DE CRIANÇAS" id="75" weight="25" />
+      <edge source="AUTONOMIA DE VONTADE" target="TRÁFICO DE MULHERES" id="76" weight="10" />
+      <edge source="AUTONOMIA DE VONTADE" target="TRÁFICO DE CRIANÇAS" id="77" weight="32" />
+      <edge source="EXPLORAÇÃO DO TRABALHO" target="TRÁFICO DE MULHERES" id="78" weight="13" />
+      <edge source="EXPLORAÇÃO DO TRABALHO" target="TRÁFICO DE CRIANÇAS" id="79" weight="13" />
+      <edge source="AGRESSÃO OU VIAS DE FATO" target="TRÁFICO DE MULHERES" id="80" weight="33" />
+      <edge source="AGRESSÃO OU VIAS DE FATO" target="TRÁFICO DE CRIANÇAS" id="81" weight="42" />
+      <edge source="LIBERDADE DE IR VIR PERMANECER" target="TRÁFICO DE MULHERES" id="82" weight="31" />
+      <edge source="LIBERDADE DE IR VIR PERMANECER" target="TRÁFICO DE CRIANÇAS" id="83" weight="20" />
+      <edge source="INSUBSISTÊNCIA AFETIVA" target="TRÁFICO DE MULHERES" id="84" weight="3" />
+      <edge source="INSUBSISTÊNCIA AFETIVA" target="TRÁFICO DE CRIANÇAS" id="85" weight="86" />
+      <edge source="TORTURA FÍSICA" target="TRÁFICO DE MULHERES" id="86" weight="15" />
+      <edge source="TORTURA FÍSICA" target="TRÁFICO DE CRIANÇAS" id="87" weight="33" />
+      <edge source="PROTEÇÃO À INFÂNCIA" target="TRÁFICO DE MULHERES" id="88" weight="6" />
+      <edge source="PROTEÇÃO À INFÂNCIA" target="TRÁFICO DE CRIANÇAS" id="89" weight="39" />
+      <edge source="LESÃO CORPORAL" target="TRÁFICO DE MULHERES" id="90" weight="15" />
+      <edge source="LESÃO CORPORAL" target="TRÁFICO DE CRIANÇAS" id="91" weight="29" />
+      <edge source="EXPOSIÇÃO (EROTIZAÇÃO)" target="TRÁFICO DE MULHERES" id="92" weight="21" />
+      <edge source="EXPOSIÇÃO (EROTIZAÇÃO)" target="TRÁFICO DE CRIANÇAS" id="93" weight="34" />
+      <edge source="INDIVIDUAL" target="TRÁFICO DE MULHERES" id="94" weight="22" />
+      <edge source="INSUBSISTÊNCIA MATERIAL" target="TRÁFICO DE MULHERES" id="95" weight="23" />
+      <edge source="INSUBSISTÊNCIA MATERIAL" target="TRÁFICO DE CRIANÇAS" id="96" weight="19" />
+      <edge source="INJÚRIA" target="TRÁFICO DE MULHERES" id="97" weight="9" />
+      <edge source="INJÚRIA" target="TRÁFICO DE CRIANÇAS" id="98" weight="7" />
+      <edge source="RETENÇÃO DE DOCUMENTOS" target="TRÁFICO DE MULHERES" id="99" weight="8" />
+      <edge source="RETENÇÃO DE DOCUMENTOS" target="TRÁFICO DE CRIANÇAS" id="100" weight="8" />
+      <edge source="SEGURANÇA" target="TRÁFICO DE MULHERES" id="101" weight="20" />
+      <edge source="SEGURANÇA" target="TRÁFICO DE CRIANÇAS" id="102" weight="36" />
+      <edge source="EXTORSÃO MEDIANTE SEQUESTRO" target="TRÁFICO DE MULHERES" id="103" weight="4" />
+      <edge source="EXTORSÃO MEDIANTE SEQUESTRO" target="TRÁFICO DE CRIANÇAS" id="104" weight="4" />
+      <edge source="ABANDONO" target="TRÁFICO DE CRIANÇAS" id="105" weight="25" />
+      <edge source="INSUBSISTÊNCIA INTELECTUAL" target="TRÁFICO DE MULHERES" id="106" weight="5" />
+      <edge source="INSUBSISTÊNCIA INTELECTUAL" target="TRÁFICO DE CRIANÇAS" id="107" weight="19" />
+      <edge source="ESTUPRO DE VULNERÁVEL" target="TRÁFICO DE MULHERES" id="108" weight="31" />
+      <edge source="ESTUPRO DE VULNERÁVEL" target="TRÁFICO DE CRIANÇAS" id="109" weight="95" />
+      <edge source="ALIENAÇÃO PARENTAL" target="TRÁFICO DE CRIANÇAS" id="110" weight="5" />
+      <edge source="DIFAMAÇÃO" target="TRÁFICO DE CRIANÇAS" id="111" weight="6" />
+      <edge source="SAÚDE" target="TRÁFICO DE MULHERES" id="112" weight="8" />
+      <edge source="SAÚDE" target="TRÁFICO DE CRIANÇAS" id="113" weight="15" />
+      <edge source="ASSÉDIO MORAL" target="TRÁFICO DE MULHERES" id="114" weight="12" />
+      <edge source="ASSÉDIO MORAL" target="TRÁFICO DE CRIANÇAS" id="115" weight="6" />
+      <edge source="HOMICÍDIO" target="TRÁFICO DE MULHERES" id="116" weight="3" />
+      <edge source="IMPORTUNAÇÃO SEXUAL" target="TRÁFICO DE MULHERES" id="117" weight="17" />
+      <edge source="IMPORTUNAÇÃO SEXUAL" target="TRÁFICO DE CRIANÇAS" id="118" weight="13" />
+      <edge source="ACESSO À INFORMAÇÃO" target="TRÁFICO DE CRIANÇAS" id="119" weight="4" />
+      <edge source="ASSISTÊNCIA AOS DESAMPARADOS" target="TRÁFICO DE MULHERES" id="120" weight="8" />
+      <edge source="ASSISTÊNCIA AOS DESAMPARADOS" target="TRÁFICO DE CRIANÇAS" id="121" weight="19" />
+      <edge source="PRÁTICAS INSTITUCIONAIS QUE VIOLAM DIREITOS HUMANOS" target="TRÁFICO DE MULHERES" id="122" weight="3" />
+      <edge source="ALIMENTAÇÃO" target="TRÁFICO DE CRIANÇAS" id="123" weight="3" />
+      <edge source="EM RAZÃO DE SER POLICIAL/MILITAR/DEMAIS AGENTE DE SEGURANÇA PÚBLICA" target="TRÁFICO DE MULHERES" id="124" weight="11" />
+      <edge source="EM RAZÃO DE SER POLICIAL/MILITAR/DEMAIS AGENTE DE SEGURANÇA PÚBLICA" target="TRÁFICO DE CRIANÇAS" id="125" weight="13" />
+      <edge source="LIBERDADE DE CONSCIÊNCIA E DE PENSAMENTO" target="TRÁFICO DE MULHERES" id="126" weight="1" />
+      <edge source="LIBERDADE DE CONSCIÊNCIA E DE PENSAMENTO" target="TRÁFICO DE CRIANÇAS" id="127" weight="3" />
+      <edge source="VIOLÊNCIA INSTITUCIONAL" target="TRÁFICO DE MULHERES" id="128" weight="10" />
+      <edge source="VIOLÊNCIA INSTITUCIONAL" target="TRÁFICO DE CRIANÇAS" id="129" weight="17" />
+      <edge source="TRÁFICO DE MULHERES" target="VIOLÊNCIA SEXUAL MEDIANTE FRAUDE" id="130" weight="9" />
+      <edge source="TRÁFICO DE MULHERES" target="EDUCAÇÃO" id="131" weight="8" />
+      <edge source="TRÁFICO DE MULHERES" target="CALÚNIA" id="132" weight="4" />
+      <edge source="TRÁFICO DE MULHERES" target="COLETIVO" id="133" weight="3" />
+      <edge source="TRÁFICO DE MULHERES" target="ESTUPRO CORRETIVO" id="134" weight="2" />
+      <edge source="TRÁFICO DE MULHERES" target="ESTUPRO VIRTUAL" id="135" weight="2" />
+      <edge source="TRÁFICO DE MULHERES" target="FALTA DE ACESSIBILIDADE" id="136" weight="2" />
+      <edge source="TRÁFICO DE MULHERES" target="PARA FINS DE EXPLORAÇÃO DO TRABALHO" id="137" weight="2" />
+      <edge source="TRÁFICO DE MULHERES" target="SUICÍDIO" id="138" weight="2" />
+      <edge source="TRÁFICO DE MULHERES" target="DISCRIMINAÇÃO" id="139" weight="1" />
+      <edge source="TRÁFICO DE MULHERES" target="PATRIMÔNIO IMATERIAL" id="140" weight="1" />
+      <edge source="EDUCAÇÃO" target="TRÁFICO DE CRIANÇAS" id="141" weight="8" />
+      <edge source="CALÚNIA" target="TRÁFICO DE CRIANÇAS" id="142" weight="5" />
+      <edge source="COLETIVO" target="TRÁFICO DE CRIANÇAS" id="143" weight="3" />
+      <edge source="ESTUPRO VIRTUAL" target="TRÁFICO DE CRIANÇAS" id="144" weight="3" />
+      <edge source="FALTA DE ACESSIBILIDADE" target="TRÁFICO DE CRIANÇAS" id="145" weight="5" />
+      <edge source="PARA FINS DE EXPLORAÇÃO DO TRABALHO" target="TRÁFICO DE CRIANÇAS" id="146" weight="3" />
+      <edge source="TRÁFICO DE CRIANÇAS" target="TRABALHO INFANTIL" id="147" weight="18" />
+      <edge source="TRÁFICO DE CRIANÇAS" target="PROTEÇÃO À MATERNIDADE" id="148" weight="5" />
+      <edge source="TRÁFICO DE CRIANÇAS" target="LIVRE EXERCÍCIO DO PODER FAMILIAR" id="149" weight="3" />
+    </edges>
+  </graph>
+</gexf>
